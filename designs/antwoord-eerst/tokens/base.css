@@ -1,0 +1,13 @@
+/* Minimal base rules so consumers get correct defaults */
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  color: var(--text-body);
+  background: var(--surface-page);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--green-600); text-decoration-color: rgba(46,92,63,0.4); text-underline-offset: 2px; }
+a:hover { color: var(--green-800); text-decoration-color: currentColor; }
+::selection { background: var(--yellow-300); color: var(--ink-900); }

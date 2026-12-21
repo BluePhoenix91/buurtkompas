@@ -1,0 +1,31 @@
+/* Buurtkompas — typography tokens
+   Display: Bricolage Grotesque (warm, characterful).
+   Body: Instrument Sans. Data: Spline Sans Mono. */
+:root {
+  --font-display: "Bricolage Grotesque", "Arial Black", sans-serif;
+  --font-body: "Instrument Sans", "Helvetica Neue", sans-serif;
+  --font-data: "Spline Sans Mono", "Courier New", monospace;
+
+  /* Scale (mobile-first; step up display sizes at >=768px in layouts) */
+  --text-xs: 12px;
+  --text-sm: 13.5px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-4xl: 48px;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-body: 1.55;
+
+  --tracking-tight: -0.02em;
+  --tracking-wide: 0.08em; /* uppercase labels */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-display: 700; /* headings */
+  --weight-heavy: 800;   /* hero / numbers */
+}

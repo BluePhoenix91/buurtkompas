@@ -1,0 +1,32 @@
+/* Buurtkompas — spacing, radii, borders, shadows, motion */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;   /* inputs, buttons */
+  --radius-lg: 14px;   /* cards */
+  --radius-pill: 999px;
+
+  --border-width: 1px;
+  --border-width-strong: 1.5px;
+
+  /* Flat field-guide look: borders over shadows. One soft lift for popovers. */
+  --shadow-card: none;
+  --shadow-lift: 0 4px 16px rgba(31, 42, 35, 0.12);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --duration-fast: 120ms; /* @kind other */
+  --duration-base: 200ms; /* @kind other */
+
+  --container-max: 1080px;
+  --container-pad: 20px;
+}

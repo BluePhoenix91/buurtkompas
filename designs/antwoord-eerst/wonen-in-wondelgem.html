@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonen in Wondelgem met een hond — Buurtkompas</title>
+<link rel="stylesheet" href="_ds/buurtkompas-design-system-348a35e9-e4e8-4d75-aadd-e885cdd71c1e/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/buurtkompas-design-system-348a35e9-e4e8-4d75-aadd-e885cdd71c1e/tokens/colors.css">
+<link rel="stylesheet" href="_ds/buurtkompas-design-system-348a35e9-e4e8-4d75-aadd-e885cdd71c1e/tokens/typography.css">
+<link rel="stylesheet" href="_ds/buurtkompas-design-system-348a35e9-e4e8-4d75-aadd-e885cdd71c1e/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/buurtkompas-design-system-348a35e9-e4e8-4d75-aadd-e885cdd71c1e/tokens/base.css">
+<link rel="stylesheet" href="_ds/buurtkompas-design-system-348a35e9-e4e8-4d75-aadd-e885cdd71c1e/styles.css">
+<link rel="stylesheet" href="verdict/verdict.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="_ds/buurtkompas-design-system-348a35e9-e4e8-4d75-aadd-e885cdd71c1e/_ds_bundle.js"></script>
+<script src="verdict/verdict-data.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" src="gids/tweaks-panel.jsx"></script>
+<script type="text/babel" src="verdict/verdict-chrome.jsx"></script>
+<script type="text/babel" src="verdict/verdict-claims.jsx"></script>
+<script type="text/babel" src="verdict/verdict-areas.jsx"></script>
+<script type="text/babel">
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "losloop": 1,
+  "zorg": 1,
+  "winkels": 1
+}/*EDITMODE-END*/;
+
+function App() {
+  const [t, setTweak] = useTweaks(TWEAK_DEFAULTS);
+  const [area, setArea] = React.useState("verdict");
+  const b = window.VERDICT_WONDELGEM;
+  const switchArea = (id) => { setArea(id); window.scrollTo({ top: 0 }); };
+  const counts = { losloop: t.losloop, zorg: t.zorg, winkels: t.winkels };
+
+  return (
+    <div>
+      <VaHeader></VaHeader>
+      <VaAreaNav area={area} onArea={switchArea}></VaAreaNav>
+      {area === "verdict" && (
+        <div className="va-container va-grid">
+          <div className="va-rail">
+            <VaVerdictPanel b={b} onHuizen={() => switchArea("huizen")}></VaVerdictPanel>
+            <VaFit b={b}></VaFit>
+          </div>
+          <div className="va-main">
+            <VaClaims b={b} counts={counts}></VaClaims>
+            <VaVergelijk b={b}></VaVergelijk>
+            <VaCommunity b={b}></VaCommunity>
+          </div>
+        </div>
+      )}
+      {area === "huizen" && <VaHuizen b={b}></VaHuizen>}
+      {area === "bewoners" && <VaBewoners b={b}></VaBewoners>}
+      <VaFooter b={b}></VaFooter>
+      <TweaksPanel>
+        <TweakSection label="Aantallen (test variabele data)"></TweakSection>
+        <TweakSlider label="Losloopweides" value={t.losloop} min={0} max={3} step={1} onChange={(v) => setTweak("losloop", v)}></TweakSlider>
+        <TweakSlider label="Dierenartsen" value={t.zorg} min={0} max={3} step={1} onChange={(v) => setTweak("zorg", v)}></TweakSlider>
+        <TweakSlider label="Dierenwinkels" value={t.winkels} min={0} max={4} step={1} onChange={(v) => setTweak("winkels", v)}></TweakSlider>
+      </TweaksPanel>
+    </div>
+  );
+}
+
+(function mount(tries) {
+  if (window.BuurtkompasDesignSystem_348a35 && window.VERDICT_WONDELGEM && window.VaClaims && window.VaHuizen && window.VaHeader && window.useTweaks) {
+    ReactDOM.createRoot(document.getElementById("root")).render(<App></App>);
+  } else if (tries < 100) {
+    setTimeout(() => mount(tries + 1), 100);
+  } else {
+    document.getElementById("root").innerHTML = '<p style="padding:24px;font-family:sans-serif">Kon de pagina niet laden.</p>';
+  }
+})(0);
+</script>
+</body>
+</html>
