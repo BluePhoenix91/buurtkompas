@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Rustige woonwijk",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Buitengebied",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "Bugten is een rustige buitenwijk in het zuidwesten van Gent, met een kleinschalig karakter en een lage bevolkingsdichtheid van 747 inwoners per km². Voor wie rust en ruimte zoekt buiten het drukke stadscentrum, maar toch binnen de Gentse grenzen wil blijven, biedt deze wijk een interessante balans. Met 2267 inwoners is Bugten een van de kleinere wijken van Gent, wat direct voelbaar is in het karakter: meer ruimte om te ademen, minder drukte op straat.\n\nVoor wie een hond heeft, is de wijk een gemengd verhaal. Het goede nieuws: je hebt direct toegang tot groen. Rondom de wijk liggen verschillende kleine parken en groene plekken, waarvan de dichtstbijzijnde al op 6 minuten wandelen ligt. In totaal zijn er 4 parken binnen de wijk zelf, wat voldoende variatie biedt voor je dagelijkse rondjes. Het Natuurpark Overmeers, op ongeveer 15 minuten wandelen, is een grotere groene long waar je langere uitstaptjes kunt maken.\n\nHet minder goede nieuws: gespecialiseerde voorzieningen liggen niet direct om de hoek. In de wijk zelf vind je geen dierenarts, dierenwinkel of officiële hondenspeelweide. De dichtstbijzijnde dierenarts, Jana Meyers op de Kortrijksesteenweg, ligt op 15 minuten wandelen — dat is haalbaar voor controles, maar voor spoedgevallen moet je waarschijnlijk de auto pakken. Voor een hondenspeelweide ben je aangewezen op de omliggende wijken, met de dichtstbijzijnde op 24 minuten te voet.\n\nWat transport betreft, is Bugten redelijk aangesloten met 28 bushaltes verspreid over de wijk. Een treinstation is er niet in de directe omgeving, maar met de bus kom je makkelijk bij Gent-Sint-Pieters of het centrum. Voor de dagelijkse boodschappen is er 1 supermarkt in de wijk, dus je basisbehoeften zijn gedekt zonder ver te hoeven reizen.\n\nDe wijk is praktisch voor wie bereid is een stukje gemak in te ruilen voor rust en ruimte. Als je vooral behoefte hebt aan groene wandelruimte zonder omheining, en je vindt het niet erg om voor gespecialiseerde zorg wat verder te reizen, dan kan Bugten prima werken. Voor wie regelmatig naar de dierenarts moet, of voor wie een omheinde speelweide essentieel is, vraagt deze wijk meer planning en mobiliteit. De mediane huizenprijs van €353.000 ligt in lijn met het Gentse gemiddelde, wat Bugten ook financieel toegankelijker maakt dan sommige centrumwijken.\n\nBugten vraagt dus om bewuste keuzes: je krijgt rust, groen en ruimte, maar moet accepteren dat niet alles direct voor de deur ligt. Het is een wijk voor wie zelfstandigheid waardeert en bereid is daar wat extra inspanning voor te leveren.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 parken in de wijk",
       "detail": "Dichtstbijzijnde op 6 minuten"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "24 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen in de wijk zelf",
       "detail": "Dichtstbijzijnde op 24 minuten"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "15 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen in de wijk zelf",
       "detail": "Jana Meyers op 15 minuten"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "35 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co op 35 minuten",
       "detail": "Supermarkt met basisassortiment"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "direct",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "28 bushaltes in de wijk",
       "detail": "Goede aansluiting op centrum"
     }
@@ -77,10 +77,10 @@
     "intro": "In Bugten zelf vind je geen officiële hondenspeelweide. De dichtstbijzijnde omheinde speelterreinen liggen in de aangrenzende wijken, op 24 tot 30 minuten wandelen. Dat is een flink stuk lopen voor een bezoek aan een hondenspeelweide. Gelukkig heb je wel toegang tot verschillende groene plekken en parken waar je je viervoeter vrij kunt laten bewegen, zij het zonder hekken.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0413171,
           "lon": 3.7006241
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0152033,
           "lon": 3.6622439
@@ -99,15 +99,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide",
         "distance": "30 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.033781,
           "lon": 3.7181814
@@ -115,10 +115,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0464956,
           "lon": 3.7000542
@@ -126,19 +126,19 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Drinkwater aanwezig",
-            "icon": "fa-solid fa-droplet"
+            "icon": "droplet"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide",
         "distance": "35 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0207354,
           "lon": 3.7259168
@@ -151,56 +151,56 @@
     "intro": "In Bugten zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Jana Meyers op de Kortrijksesteenweg in Sint-Denijs-Westrem, op 15 minuten wandelen. Voor spoedgevallen of als je auto nodig hebt, liggen er ook praktijken op 23 tot 27 minuten in de richting van het Gentse centrum.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Jana Meyers",
         "street": "Kortrijksesteenweg",
         "streetNumber": "1132",
         "municipality": "Gent",
         "postalCode": "9051",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0188576,
           "lon": 3.6745676
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Kat&Ko",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0339439,
           "lon": 3.7101744
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr. Paul Panis",
         "street": "Koning Albertlaan",
         "streetNumber": "25",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "27 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0378647,
           "lon": 3.7106911
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Marty",
         "street": "Heerweg-Noord",
         "streetNumber": "88",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "38 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0066818,
           "lon": 3.7173101
@@ -212,14 +212,14 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in Bugten. De dichtstbijzijnde Tom & Co ligt op de Martelaarslaan, op 35 minuten wandelen — dat is realistisch gezien alleen haalbaar met de fiets of auto. Voor dagelijkse spullen heeft de lokale supermarkt in de wijk wel een basisassortiment voer en accessoires.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "35 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601

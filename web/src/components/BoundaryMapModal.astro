@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 import NeighborhoodBoundaryMap from "./NeighborhoodBoundaryMap.astro";
 
 interface Props {
@@ -36,7 +37,7 @@ const modalId = `map-modal-${id}`;
         data-close-modal={modalId}
         aria-label="Sluit kaart"
       >
-        <i class="fa-regular fa-xmark"></i>
+        <Icon name="x" />
       </button>
     </header>
     <div class="map-modal-body">

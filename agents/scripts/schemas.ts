@@ -146,25 +146,25 @@ export type ResearcherOutput = z.infer<typeof researcherOutputSchema>;
 
 const labelSchema = z.object({
   text: z.string().describe("Label text, e.g., 'Historisch centrum'"),
-  icon: z.string().describe("FontAwesome icon class, e.g., 'fa-regular fa-monument'"),
+  icon: z.string().describe("Lucide icon name, e.g., 'landmark'"),
 });
 
 const valueCardSchema = z.object({
-  icon: z.string().describe("FontAwesome icon class"),
+  icon: z.string().describe("Lucide icon name"),
   title: z.string().describe("Card title, e.g., 'Hondenparken'"),
   distance: z.string().describe("Formatted distance, e.g., '9 mins'"),
-  distanceIcon: z.string().optional().describe("Icon for distance type, e.g., 'fa-regular fa-person-walking'"),
+  distanceIcon: z.string().optional().describe("Icon for distance type, e.g., 'person-walking'"),
   description: z.string().describe("Brief description of the amenity situation"),
   detail: z.string().describe("Additional detail or context"),
 });
 
 const featureSchema = z.object({
   text: z.string().describe("Feature description"),
-  icon: z.string().describe("FontAwesome icon class"),
+  icon: z.string().describe("Lucide icon name"),
 });
 
 const writerDogParkSchema = z.object({
-  icon: z.string().describe("FontAwesome icon class"),
+  icon: z.string().describe("Lucide icon name"),
   name: z.string(),
   distance: z.string().describe("Formatted distance, e.g., '5 mins'"),
   distanceIcon: z.string().optional(),
@@ -173,7 +173,7 @@ const writerDogParkSchema = z.object({
 });
 
 const writerVetSchema = z.object({
-  icon: z.string().describe("FontAwesome icon class"),
+  icon: z.string().describe("Lucide icon name"),
   name: z.string(),
   street: z.string(),
   streetNumber: z.string(),
@@ -186,7 +186,7 @@ const writerVetSchema = z.object({
 });
 
 const writerPetStoreSchema = z.object({
-  icon: z.string().describe("FontAwesome icon class"),
+  icon: z.string().describe("Lucide icon name"),
   name: z.string(),
   street: z.string(),
   streetNumber: z.string(),

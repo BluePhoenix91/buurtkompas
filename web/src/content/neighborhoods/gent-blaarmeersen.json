@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Groene stadsrand",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Sportwijk",
-      "icon": "fa-solid fa-person-running"
+      "icon": "person-running"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     }
   ],
   "intro": "Blaarmeersen is een wijk die zijn naam dankt aan het bekende sport- en recreatiedomein aan de westelijke rand van Gent. Met 7.807 inwoners op een oppervlakte van iets meer dan 4 km² woon je hier in een relatief rustige omgeving die het beste van twee werelden combineert: de nabijheid van het Gentse stadscentrum en directe toegang tot natuur en recreatie.\n\nDe wijk grenst aan het uitgestrekte Blaarmeersen-domein, een groen long met meerplas, sporthallen en wandelpaden die lokaal erg geliefd is. Met 17 parken binnen handbereik en 3 hondenspeelweiden in de nabije omgeving is de keuze aan groene plekken ruim. De dichtstbijzijnde hondenspeelweide ligt op slechts 7 minuten wandelen — een omheind terrein met grasondergrond en drinkwater. Voor dagelijkse wandelingen en beweging heb je hier meer dan voldoende variatie.\n\nWat opvalt aan Blaarmeersen is het sportieve karakter. Naast het recreatiedomein vind je hier het Olympiadepark en verschillende sportfaciliteiten. De wijk trekt dan ook vooral mensen die van buitenactiviteiten houden en graag in beweging zijn. Het buurtgevoel is minder uitgesproken dan in de dichtere stadswijken, maar de rust en ruimte wegen daar tegenover op.\n\nEen belangrijk aandachtspunt is de afstand tot voorzieningen. Je vindt hier geen dierenarts of gespecialiseerde dierenwinkel in de wijk zelf. De dichtstbijzijnde dierenarts ligt op 21 minuten wandelen in de richting van het centrum, en voor een dierenwinkel moet je naar Tom & Co op de Martelaarslaan — goed voor 15 minuten te voet. Voor dagelijkse boodschappen is er binnen de wijk slechts 1 supermarkt, wat betekent dat je voor meer keuze naar aangrenzende wijken moet. Met 42 bushaltes is het openbaar vervoer wel goed geregeld, hoewel er geen treinstation in de buurt ligt.\n\nDe mediaanprijs van een woning ligt hier op €353.000, wat vergelijkbaar is met andere Gentse wijken aan de stadsrand. Met een bevolkingsdichtheid van 1.826 inwoners per km² is het hier beduidend rustiger dan in het centrum, maar wel levendiger dan echt landelijke gebieden.\n\nBlaarmeersen is bij uitstek geschikt voor wie prioriteit geeft aan groen en beweging boven stedelijk gemak. Als je dagelijks graag lange wandelingen maakt, houdt van afwisseling in je routes en weinig waarde hecht aan een bruisend winkelaanbod vlakbij, dan zit je hier goed. Minder geschikt als je regelmatig snel bij de dierenarts moet kunnen zijn of als je graag meerdere gespecialiseerde dierenwinkels in de buurt hebt. Hetzelfde geldt als je afhankelijk bent van een treinstation — de dichtstbijzijnde is Gent-Sint-Pieters, op iets meer dan 3 km.\n\nDe combinatie van relatieve rust, veel groen en toch redelijke bereikbaarheid van het stadscentrum maakt Blaarmeersen tot een fijne uitvalsbasis voor actieve mensen die van ruimte houden. De trade-off is duidelijk: je ruilt stedelijk gemak in voor groen en lucht.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 hondenspeelweiden in de buurt",
       "detail": "Dichtstbijzijnde omheind met drinkwater"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "17 parken en groenzones",
       "detail": "Blaarmeersen-domein op wandelafstand"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "21 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde buiten de wijk",
       "detail": "Dr. Paul Panis op Koning Albertlaan"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "15 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co op Martelaarslaan",
       "detail": "Gespecialiseerd assortiment"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "42 bushaltes in de wijk",
       "detail": "Goed verbonden met centrum"
     }
@@ -77,10 +77,10 @@
     "intro": "De wijk en directe omgeving tellen 3 hondenspeelweiden, waarvan de dichtstbijzijnde op slechts 7 minuten wandelen ligt. Dit omheinde terrein heeft grasondergrond en drinkwater — fijn voor sociale contacten tussen viervoeters. Op 11 en 16 minuten vind je nog twee andere speelweiden, wat betekent dat je kunt afwisselen afhankelijk van je route.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Blaarmeersen",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0464956,
           "lon": 3.7000542
@@ -88,23 +88,23 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Drinkwater aanwezig",
-            "icon": "fa-solid fa-droplet"
+            "icon": "droplet"
           },
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Olympiadepark",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0413171,
           "lon": 3.7006241
@@ -112,10 +112,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Noord",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0549021,
           "lon": 3.7033851
@@ -123,7 +123,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -133,56 +133,56 @@
     "intro": "In Blaarmeersen zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Dr. Paul Panis op de Koning Albertlaan, op 21 minuten wandelen richting het stadscentrum. Binnen een straal van 30 minuten lopen vind je in totaal 4 praktijken, wat voldoende keuze biedt voor routine-afspraken. Voor spoedgevallen betekent dit wel dat je sneller moet handelen of gebruik moet maken van de auto.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr. Paul Panis",
         "street": "Koning Albertlaan",
         "streetNumber": "25",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0378647,
           "lon": 3.7106911
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Kat&Ko",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0339439,
           "lon": 3.7101744
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Heughebaert Anne",
         "street": "Recollettenlei",
         "streetNumber": "18",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0497844,
           "lon": 3.7195429
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Jan-Pieter Vandenbussche",
         "street": "Brugsesteenweg",
         "streetNumber": "330-334",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "30 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.06805,
           "lon": 3.6863284
@@ -194,56 +194,56 @@
     "intro": "Voor gespecialiseerde dierenbenodigdheden is Tom & Co op de Martelaarslaan de dichtstbijzijnde optie, op 15 minuten wandelen. Dat is goed te doen voor een regelmatige voorraadrun. Heb je specifieke producten nodig of wil je meer keuze, dan liggen er nog drie andere Tom & Co-vestigingen binnen fietsafstand. De supermarkt in de wijk heeft doorgaans een basisassortiment voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "46 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aleashop",
         "street": "Dendermondesteenweg",
         "streetNumber": "28",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "60 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0515972,
           "lon": 3.7594452
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Botestraat",
         "streetNumber": "14",
         "municipality": "Gent",
         "postalCode": "9032",
         "distance": "61 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0891227,
           "lon": 3.7079612

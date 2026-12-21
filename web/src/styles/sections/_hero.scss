@@ -81,7 +81,7 @@
   gap: $spacing-xs;
   align-items: center;
 
-  i {
+  .icon {
     flex-shrink: 0;
     font-size: $size-body;
     color: $primary;

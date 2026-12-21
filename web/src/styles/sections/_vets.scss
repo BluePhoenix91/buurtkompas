@@ -39,7 +39,7 @@
       justify-content: center;
       width: 100%;
 
-      i {
+      .icon {
         font-size: $size-body;
       }
     }
@@ -83,7 +83,7 @@
   @include base-card($primary);
 
   header {
-    @include card-header($primary, $font-weight-normal, true, true);
+    @include card-header($primary, true, true);
   }
 
   .vet-address {

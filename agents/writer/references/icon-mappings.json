@@ -1,59 +1,59 @@
 {
-  "$comment": "FontAwesome 6 icon mappings for Writer agent. Use these exact classes for consistency.",
+  "$comment": "Lucide icon names for the Writer agent. Use these exact names: the site build fails on a name that does not exist.",
   "version": "1.0.0",
 
   "poiIcons": {
-    "vet": "fa-solid fa-stethoscope",
-    "petStore": "fa-solid fa-bone",
-    "dogPark": "fa-solid fa-dog",
-    "park": "fa-solid fa-tree"
+    "vet": "stethoscope",
+    "petStore": "bone",
+    "dogPark": "dog",
+    "park": "tree-deciduous"
   },
 
   "distanceIcons": {
-    "walking": "fa-solid fa-person-walking",
-    "driving": "fa-solid fa-car"
+    "walking": "person-walking",
+    "driving": "car"
   },
 
   "featureIcons": {
-    "fenced": "fa-solid fa-fence",
-    "water": "fa-solid fa-droplet",
-    "grass": "fa-solid fa-seedling",
-    "gravel": "fa-solid fa-circle-dot",
-    "mixed": "fa-solid fa-layer-group",
-    "lighting": "fa-solid fa-lightbulb",
-    "bench": "fa-solid fa-couch",
-    "shade": "fa-solid fa-umbrella-beach"
+    "fenced": "fence",
+    "water": "droplet",
+    "grass": "sprout",
+    "gravel": "circle-dot",
+    "mixed": "layers",
+    "lighting": "lightbulb",
+    "bench": "sofa",
+    "shade": "umbrella"
   },
 
   "labelIcons": {
-    "historic": "fa-solid fa-landmark",
-    "urban": "fa-solid fa-city",
-    "suburban": "fa-solid fa-house",
-    "rural": "fa-solid fa-tractor",
-    "green": "fa-solid fa-leaf",
-    "family": "fa-solid fa-people-roof",
-    "quiet": "fa-solid fa-volume-off",
-    "lively": "fa-solid fa-champagne-glasses",
-    "waterside": "fa-solid fa-water",
-    "transport": "fa-solid fa-train",
-    "shopping": "fa-solid fa-bag-shopping",
-    "student": "fa-solid fa-graduation-cap",
-    "residential": "fa-solid fa-house-chimney",
-    "industrial": "fa-solid fa-industry",
-    "mixed-use": "fa-solid fa-building"
+    "historic": "landmark",
+    "urban": "building-complex",
+    "suburban": "house",
+    "rural": "tractor",
+    "green": "leaf",
+    "family": "users-round",
+    "quiet": "volume-off",
+    "lively": "party-popper",
+    "waterside": "waves-horizontal",
+    "transport": "train-front",
+    "shopping": "shopping-bag",
+    "student": "graduation-cap",
+    "residential": "houses",
+    "industrial": "factory",
+    "mixed-use": "building"
   },
 
   "valueCardIcons": {
-    "dogParks": "fa-solid fa-dog",
-    "vets": "fa-solid fa-stethoscope",
-    "petStores": "fa-solid fa-bone",
-    "parks": "fa-solid fa-tree",
-    "supermarkets": "fa-solid fa-cart-shopping",
-    "pharmacies": "fa-solid fa-prescription-bottle-medical",
-    "transport": "fa-solid fa-bus",
-    "trainStations": "fa-solid fa-train",
-    "schools": "fa-solid fa-school",
-    "greenSpace": "fa-solid fa-leaf"
+    "dogParks": "dog",
+    "vets": "stethoscope",
+    "petStores": "bone",
+    "parks": "tree-deciduous",
+    "supermarkets": "shopping-cart",
+    "pharmacies": "pill",
+    "transport": "bus",
+    "trainStations": "train-front",
+    "schools": "school",
+    "greenSpace": "leaf"
   },
 
   "usageNotes": {

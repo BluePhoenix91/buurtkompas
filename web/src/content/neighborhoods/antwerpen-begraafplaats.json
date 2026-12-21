@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Compact",
-      "icon": "fa-solid fa-building"
+      "icon": "building"
     }
   ],
   "intro": "Begraafplaats is een dichtbevolkte stadswijk in Antwerpen-Noord waar je compact en stedelijk woont. Met 8375 inwoners per vierkante kilometer is dit een van de drukkere wijken van de stad, maar de ligging zorgt voor goede bereikbaarheid en praktische voorzieningen binnen handbereik. Voor wie hier woont betekent dit een stadse omgeving waar je meer moet letten op je wandelroutes, maar waar alles wat je dagelijks nodig hebt wel dichtbij is.\n\nWat direct opvalt is de beperkte groene ruimte. De wijk telt slechts 3 kleine parken, met de Hollebeekvallei als dichtstbijzijnde optie op 7 minuten wandelen. Voor wie dagelijks naar buiten gaat, is dit een belangrijk aandachtspunt. Gelukkig zijn er wel 2 hondenloopzones in de directe omgeving: de Hondenloopzone Aartselaarstraat ligt op 7 minuten lopen, en een tweede zone vind je op 8 minuten. Beide zijn niet omheind en zonder drinkwater, dus verwacht geen luxe hondenspeelweide met faciliteiten. Maar voor een snelle uitlaatronde of om even los te laten rennen zijn ze praktisch genoeg.\n\nDe praktische voorzieningen zijn beter geregeld. Maxi Zoo ligt op slechts 8 minuten wandelen voor je hondenvoeding en speelgoed, en met 5 supermarkten in de wijk kun je gemakkelijk boodschappen doen. Ook apotheken (3 stuks) en scholen (8) zijn ruim vertegenwoordigd, wat de wijk geschikt maakt voor gezinnen die niet per se veel groen nodig hebben maar wel alles dichtbij willen.\n\nWat wel een struikelblok is: er is geen dierenarts in de wijk zelf. De dichtstbijzijnde praktijk is Veterinarian Animoretus in aangrenzend stadsdeel, op 25 minuten wandelen of een korte autorit. Voor spoedgevallen of reguliere controles moet je dus de wijk uit, wat minder handig is bij plotse ziekte. Plan dit vooraf in en zorg dat je de dichtstbijzijnde opties kent.\n\nDe bereikbaarheid is een sterk punt. Met 25 bushaltes verspreid over de wijk ben je goed aangesloten op het Antwerpse openbaar vervoer. Een treinstation ontbreekt, maar voor wie met de bus reist of een auto heeft, is Begraafplaats makkelijk toegankelijk. De compacte structuur betekent ook dat je nergens ver van hoeft te lopen — alles is binnen 10-15 minuten te bereiken, inclusief de belangrijkste voorzieningen.\n\nDe woningmarkt ligt rond de mediaan voor Antwerpen, met een gemiddelde verkoopprijs van €353.000. Dat is betaalbaar voor stedelijk wonen, maar je krijgt wel een dichtbebouwde omgeving zonder uitgebreide groene zones. Voor wie een kleine viervoeter heeft of niet dagelijks lange wandelingen nodig heeft, kan dit prima werken. Maar bij een actieve, grote hond of veel behoefte aan natuur, zal je waarschijnlijk beter af zijn in een wijkje met meer groen.\n\nBegraafplaats is geschikt voor wie stedelijke compactheid waardeert, voorzieningen belangrijk vindt, en zich kan vinden in beperkte groene ruimte. Het is geen wijk voor wie elke dag uitgebreide boswandelingen wil, maar wel een praktische keuze als een korte uitlaatronde voldoende is en je liever alles binnen handbereik hebt.",
@@ -30,50 +30,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenloopzones",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 hondenloopzones in de buurt",
       "detail": "Dichtstbijzijnde op 7 minuten"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Maxi Zoo op loopafstand",
       "detail": "Voor voeding en speelgoed"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "25 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen praktijk in de wijk",
       "detail": "Dichtstbijzijnde op 25 minuten"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 kleine parken",
       "detail": "Hollebeekvallei het dichtst"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 supermarkten aanwezig",
       "detail": "Praktisch voor dagelijkse boodschappen"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "25 bushaltes in de wijk",
       "detail": "Goede verbindingen met Antwerpen"
     }
@@ -85,10 +85,10 @@
     "intro": "De wijk heeft 2 hondenloopzones in de directe omgeving. Beide liggen binnen 10 minuten lopen, maar zijn vrij basic: geen omheining, geen drinkwater, en zonder naam. Verwacht dus geen luxe speelweide, maar voor een snelle uitlaatronde of om even los te laten zijn ze praktisch genoeg. Met slechts 3 kleine parken in de wijk moet je wel creatief zijn met je wandelroutes als je afwisseling zoekt.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenloopzone Aartselaarstraat",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1764806,
           "lon": 4.3632851
@@ -96,10 +96,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenloopzone (zonder naam)",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1761987,
           "lon": 4.3682754
@@ -112,42 +112,42 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd, wat een belangrijk nadeel is. De dichtstbijzijnde optie is Veterinarian Animoretus in een aangrenzend stadsdeel, op 25 minuten wandelen of een korte rit met de auto. Voor spoedgevallen of reguliere controles moet je dus altijd de wijk uit. Plan vooraf en bewaar de contactgegevens van de dichtstbijzijnde praktijken in je telefoon.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Veterinarian Animoretus",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1724075,
           "lon": 4.3895987
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Luc Lambrechts",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1700502,
           "lon": 4.3963095
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Pieter Clevers",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Zwijndrecht",
         "postalCode": "2070",
         "distance": "41 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2080229,
           "lon": 4.345327
@@ -159,14 +159,14 @@
     "intro": "Voor je hondenboodschappen zit je goed in Begraafplaats. Maxi Zoo ligt op slechts 8 minuten wandelen en biedt een volledig assortiment hondenvoeding, speelgoed en accessoires. Daarnaast hebben de 5 supermarkten in de wijk meestal ook een basisassortiment, handig voor een snelle aanvulling.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2660",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1847222,
           "lon": 4.3727753

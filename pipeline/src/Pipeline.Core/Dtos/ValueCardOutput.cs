@@ -9,7 +9,7 @@ namespace Pipeline.Core.Dtos;
 public class ValueCardOutput
 {
     /// <summary>
-    /// Font Awesome icon class (e.g., "fa-solid fa-dog").
+    /// Lucide icon name (e.g., "dog").
     /// </summary>
     [JsonPropertyName("icon")]
     public required string Icon { get; set; }
@@ -28,7 +28,7 @@ public class ValueCardOutput
     public required string Distance { get; set; }
 
     /// <summary>
-    /// Distance icon (e.g., "fa-solid fa-person-walking").
+    /// Distance icon (e.g., "person-walking").
     /// Null if distance is not shown.
     /// </summary>
     [JsonPropertyName("distanceIcon")]

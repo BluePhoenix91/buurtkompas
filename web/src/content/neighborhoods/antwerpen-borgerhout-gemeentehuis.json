@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Dichtbevolkt",
-      "icon": "fa-solid fa-people-roof"
+      "icon": "users-round"
     },
     {
       "text": "Groene plekken",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "Borgerhout - Gemeentehuis is een dichtbevolkte stadswijk in het hart van Antwerpen, met bijna 21.000 inwoners op een compacte oppervlakte. Met 19.453 inwoners per vierkante kilometer is dit één van de meer levendige wijken van de stad, waar stedelijk gemak en lokale voorzieningen bij elkaar komen. De wijk ligt op wandelafstand van groen zoals het Krugerpark, en het openbaar vervoer brengt je snel naar andere stadsdelen. De smalle straten en kleine pleinen ademen een authentiek stadskarakter, met een mix van winkels en woningen die typisch Antwerps is.\n\nVoor wie hier met een hond woont, biedt de wijk een verrassend goede toegang tot groene ruimte. Het Krugerpark ligt op nauwelijks 6 minuten wandelen en is een populaire plek voor de dagelijkse wandeling met je viervoeter. Daarnaast zijn er meerdere hondenparken binnen handbereik: de dichtstbijzijnde hondenspeelweide ligt op 6 minuten, en binnen een straal van 10 minuten vind je er nog drie extra. Voor een wijk met deze bevolkingsdichtheid is dat een luxe die je niet overal tegenkomt.\n\nDe keerzijde van deze stedelijke compactheid is dat bepaalde voorzieningen net buiten de wijk zelf liggen. De dichtstbijzijnde dierenarts, AniCura, vind je op 19 minuten wandelen in de richting van Berchem. Voor gespecialiseerde dierenwinkels moet je ook even verder: Tom & Co ligt op 21 minuten in de nabijgelegen wijk. De meeste supermarkten in Borgerhout hebben wel een basisassortiment voor je viervoeter, wat het dagelijkse gemak verhoogt.\n\nDe wijk trekt vooral mensen aan die stedelijk gemak waarderen zonder de rust en groen volledig op te geven. Met 13 scholen, 7 apotheken en 4 supermarkten binnen de wijkgrenzen heb je alles wat je dagelijks nodig hebt binnen handbereik. Het openbaar vervoer is goed geregeld met 14 bushaltes verspreid over de wijk, wat je snel naar het Antwerpse centrum of andere stadsdelen brengt.\n\nDe huizenmarkt in de grotere regio Antwerpen laat een medianprijs zien van ongeveer 353.000 euro, wat vergelijkbaar is met andere wijken in de stad. De wijk heeft zijn eigen postcode (2140), wat het zoeken naar een woning iets makkelijker maakt. De meeste woningen zijn rijtjeshuizen of appartementen, passend bij het stedelijke karakter.\n\nWie hier zou thuishoren? Wie van de stadse drukte houdt, maar ook waarde hecht aan toegankelijk groen voor de dagelijkse wandeling. Je moet wel bereid zijn om voor gespecialiseerde voorzieningen zoals een dierenarts even buiten de wijk te kijken. Voor jonge honden of puppies die regelmatig naar de dierenarts moeten, kan die extra afstand een overweging zijn. Maar met de juiste planning en een auto of fiets in de buurt is het goed te doen.\n\nBorgerhout - Gemeentehuis is geen wijk voor wie rust en ruimte zoekt. Hier woon je compact, levendig en midden in de stedelijke dynamiek. Maar voor wie dat omarmt en van korte afstanden houdt, biedt de wijk een fijne balans tussen stadsleven en groene ademruimte voor je dagelijkse routine met je hond.",
@@ -30,50 +30,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere hondenparken binnen 10 minuten",
       "detail": "Dichtstbijzijnde op 6 min wandelen"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Krugerpark",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Groene plek voor dagelijkse wandeling",
       "detail": "Populair bij lokale baasjes"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "19 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde buiten de wijk",
       "detail": "AniCura op 19 min wandelen"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "21 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co in nabijgelegen wijk",
       "detail": "Supermarkten hebben basisassortiment"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "In de wijk",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 supermarkten in de wijk",
       "detail": "Met basisassortiment voor honden"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "In de wijk",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "14 bushaltes in de wijk",
       "detail": "Goede verbinding met centrum"
     }
@@ -85,10 +85,10 @@
     "intro": "De wijk scoort goed op het gebied van hondenparken. Met meerdere speelweiden binnen 10 minuten wandelen heb je verschillende opties voor sociale contacten en beweging. De dichtstbijzijnde hondenspeelweide ligt op slechts 6 minuten, ideaal voor een snelle uitlaatsessie. Eén van de nabijgelegen parken heeft omheining, wat fijn is voor baasjes met jonge of speelse honden.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Borgerhout Noord",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.216655,
           "lon": 4.4404228
@@ -96,10 +96,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Borgerhout Zuid",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2089408,
           "lon": 4.4384917
@@ -107,15 +107,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Borgerhout Oost",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2150439,
           "lon": 4.444237
@@ -123,10 +123,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Deurne",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2057609,
           "lon": 4.4443902
@@ -139,56 +139,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is AniCura in Berchem, op 19 minuten wandelen. Voor spoedgevallen is het handig om de auto of fiets te gebruiken. Binnen een straal van 30 minuten zijn er vijf praktijken beschikbaar, wat voldoende keuze biedt voor reguliere controles en behandelingen.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts praktijk",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2262093,
           "lon": 4.4174961
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsencentrum De Merode",
         "street": "Grotesteenweg",
         "streetNumber": "78",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "28 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1975816,
           "lon": 4.4171474
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Eddy Janssens",
         "street": "Generaal Eisenhowerlei",
         "streetNumber": "291",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "30 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1930795,
           "lon": 4.4461398
@@ -200,56 +200,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. Tom & Co op de Diksmuidelaan is de dichtstbijzijnde optie, op 21 minuten wandelen. Voor wie regelmatig producten nodig heeft, is het handig om een voorraad aan te leggen of online te bestellen. De meeste supermarkten in Borgerhout hebben een basisassortiment voor je viervoeter, wat het dagelijkse gemak verhoogt.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Diksmuidelaan",
         "streetNumber": "79-83",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Schrijnwerkersstraat",
         "streetNumber": "19",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "28 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2176989,
           "lon": 4.4038982
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Pawlov",
         "street": "Kasteelpleinstraat",
         "streetNumber": "57",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2100286,
           "lon": 4.402138

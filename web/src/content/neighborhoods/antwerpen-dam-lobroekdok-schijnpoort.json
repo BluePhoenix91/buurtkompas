@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Waterfront",
-      "icon": "fa-solid fa-water"
+      "icon": "waves-horizontal"
     },
     {
       "text": "Rustig wonen",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Industriële sfeer",
-      "icon": "fa-solid fa-industry"
+      "icon": "factory"
     }
   ],
   "intro": "Dam- Lobroekdok (Schijnpoort) is een kleinschalige woonwijk in het Antwerpse havengebied, waar je langs oude dokken en groene doorgangen woont. Met 4201 inwoners blijft het hier overzichtelijk en rustig — fijn als je de hectiek van het stadscentrum wilt vermijden zonder volledig naar de rand te verhuizen. Je woont hier tussen water en industrie, met een lokaal gevoel dat je niet snel vindt in drukkere wijken.\n\nVoor baasjes biedt deze wijk een praktische balans. Er zijn 4 kleine parken in de directe omgeving, waarvan enkele naamloze groenzones die je binnen een paar minuten wandelen bereikt. Officiële hondenspeelweiden zijn schaars: de dichtstbijzijnde omheinde terreinen liggen op 6 tot 8 minuten lopen, niet in de wijk zelf. Dat betekent dat je voor de dagelijkse wandeling vooral gebruik maakt van de havenomgeving en de groene doorgangen — fijn voor rustige rondes, maar zonder de levendigheid van een groot stadspark.\n\nEen belangrijk aandachtspunt is de afstand tot voorzieningen. Binnen de wijk vind je geen dierenarts of dierenwinkel. De dichtstbijzijnde dierenartspraktijk ligt op 15 minuten wandelen, richting het centrum. Voor medische spoedgevallen is dat iets om rekening mee te houden. Dierenwinkels zoals Antwerps Cichliden Center bereik je op 24 minuten te voet — voor de wekelijkse boodschappen is dat haalbaar, voor snelle aankopen minder praktisch. De drie lokale supermarkten hebben wel een beperkt aanbod, wat dagelijkse zaken vergemakkelijkt.\n\nDeze wijk past bij baasjes die van rust en ruimte houden, en die het niet erg vinden om iets verder te lopen voor gespecialiseerde zorg. De populatiedichtheid van 5991 inwoners per km² ligt hoger dan gemiddeld, maar doordat het gebied compact is en veel wateroppervlak kent, voelt het minder druk aan. Je woont hier met een gevoel van afzondering, ook al ligt het centrum relatief dichtbij.\n\nDe beperkte bereikbaarheid met openbaar vervoer is een ander punt: met 9 bushaltes en geen treinstation blijf je afhankelijker van de fiets of auto dan in meer centrale wijken. Voor wie een auto heeft en graag even de stad uit wil voor een uitgebreide wandeling, biedt dat juist flexibiliteit. De Sportpaleiswijk ligt op 505 meter afstand en heeft meer voorzieningen — handig als je combinatie zoekt.\n\nAls je kiest voor Schijnpoort, kies je bewust voor een rustige, compacte woonomgeving met industrieel karakter. Je accepteert dat niet alles binnen handbereik ligt, maar wint daarmee ruimte, overzicht en een unieke waterfront-sfeer die je elders in Antwerpen niet snel vindt.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 omheinde terreinen nabij",
       "detail": "Dichtstbijzijnde op 6 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "15 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde buiten wijk",
       "detail": "Praktijk op 15 min lopen"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "24 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Gespecialiseerde winkels verder",
       "detail": "Antwerps Cichliden Center"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "1 min",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 kleine groenzones nabij",
       "detail": "Naamloos park op 90 meter"
     }
@@ -69,10 +69,10 @@
     "intro": "Officiële hondenspeelweiden zijn niet direct in de wijk zelf te vinden. De dichtstbijzijnde omheinde terreinen liggen op 6 tot 8 minuten wandelen. Deze speelweiden zijn vaak naamloos en bieden ruimte voor loslopende honden, hoewel voorzieningen zoals drinkwater ontbreken. Voor de dagelijkse wandeling maak je vooral gebruik van de havenomgeving en de kleine groenzones.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Unnamed",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2271939,
           "lon": 4.4327765
@@ -80,15 +80,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Unnamed",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2264241,
           "lon": 4.4290142
@@ -96,15 +96,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Unnamed",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2289177,
           "lon": 4.4309176
@@ -117,56 +117,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie ligt op 15 minuten wandelen richting het centrum. Voor medische spoedgevallen is het verstandig om de afstand en bereikbaarheid van tevoren te checken, zodat je snel ter plaatse kunt zijn als dat nodig is.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts praktijk",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2262093,
           "lon": 4.4174961
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts DAS",
         "street": "Nassaustraat",
         "streetNumber": "18A",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.230521,
           "lon": 4.4050374
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Sinjan",
         "street": "Ringlaan",
         "streetNumber": "180",
         "municipality": "Antwerpen",
         "postalCode": "2170",
         "distance": "35 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2543585,
           "lon": 4.4495427
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "44 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
@@ -178,56 +178,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk, maar Antwerps Cichliden Center ligt op 24 minuten te voet. Voor de wekelijkse voorraad is dat haalbaar, maar voor snelle aankopen kun je beter terecht bij de supermarkten in de wijk, die ook een basisassortiment hebben.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Antwerps Cichliden Center",
         "street": "Annuntiatenstraat",
         "streetNumber": "16",
         "municipality": "Antwerpen",
         "postalCode": "2170",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.24693,
           "lon": 4.4463608
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "KATshop",
         "street": "Lange Koepoortstraat",
         "streetNumber": "54",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "30 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2221272,
           "lon": 4.4022574
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Schrijnwerkersstraat",
         "streetNumber": "19",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "32 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2176989,
           "lon": 4.4038982
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "32 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113

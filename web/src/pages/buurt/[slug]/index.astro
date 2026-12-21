@@ -1,5 +1,6 @@
 ---
 import BoundaryMapModal from "../../../components/BoundaryMapModal.astro";
+import Icon from "../../../components/Icon.astro";
 import InteractiveMap from "../../../components/InteractiveMap.astro";
 import MapModal from "../../../components/MapModal.astro";
 import NeighborhoodBoundaryMap from "../../../components/NeighborhoodBoundaryMap.astro";
@@ -155,7 +156,7 @@ const ogImage = `${siteUrl}/og/${slug}.png`;
                 class="btn btn-secondary-outline"
                 data-open-modal="map-modal-dog-parks"
               >
-                <i class="fa-regular fa-map"></i>
+                <Icon name="map" />
                 Bekijk op kaart
               </button>
             </div>
@@ -199,7 +200,7 @@ const ogImage = `${siteUrl}/og/${slug}.png`;
                 class="btn btn-primary-outline"
                 data-open-modal="map-modal-vets"
               >
-                <i class="fa-regular fa-map"></i>
+                <Icon name="map" />
                 Bekijk op kaart
               </button>
             </div>
@@ -243,7 +244,7 @@ const ogImage = `${siteUrl}/og/${slug}.png`;
                 class="btn btn-accent-2-outline"
                 data-open-modal="map-modal-pet-stores"
               >
-                <i class="fa-regular fa-map"></i>
+                <Icon name="map" />
                 Bekijk op kaart
               </button>
             </div>
@@ -289,23 +290,23 @@ const ogImage = `${siteUrl}/og/${slug}.png`;
             label="Mediaan woningprijs"
             value={neighborhood.statistics.medianPrice}
             unit="€"
-            icon="fa-regular fa-coins"
+            icon="coins"
           />
           <StatisticCard
             label="Aantal inwoners"
             value={neighborhood.statistics.inhabitants}
-            icon="fa-regular fa-users"
+            icon="users"
           />
           <StatisticCard
             label="Beschikbare woningen"
             value={neighborhood.statistics.availableHomes}
-            icon="fa-regular fa-house"
+            icon="house"
           />
           <StatisticCard
             label="Prijs per m²"
             value={neighborhood.statistics.pricePerSqm}
             unit="€/m²"
-            icon="fa-regular fa-ruler-combined"
+            icon="ruler"
           />
         </div>
       </section>
@@ -322,7 +323,7 @@ const ogImage = `${siteUrl}/og/${slug}.png`;
               class="btn btn-accent-2-outline neighboring-map-btn"
               data-open-modal="map-modal-neighboring"
             >
-              <i class="fa-regular fa-map"></i>
+              <Icon name="map" />
               Bekijk op kaart
             </button>
             <div id="neighboring" class="neighboring-map">

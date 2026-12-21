@@ -49,23 +49,23 @@ const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://www.buurtk
             label="Mediaan woningprijs"
             value={neighborhood.statistics.medianPrice}
             unit="€"
-            icon="fa-regular fa-coins"
+            icon="coins"
           />
           <StatisticCard
             label="Aantal inwoners"
             value={neighborhood.statistics.inhabitants}
-            icon="fa-regular fa-users"
+            icon="users"
           />
           <StatisticCard
             label="Beschikbare woningen"
             value={neighborhood.statistics.availableHomes}
-            icon="fa-regular fa-house"
+            icon="house"
           />
           <StatisticCard
             label="Prijs per m²"
             value={neighborhood.statistics.pricePerSqm}
             unit="€/m²"
-            icon="fa-regular fa-ruler-combined"
+            icon="ruler"
           />
         </div>
       </section>

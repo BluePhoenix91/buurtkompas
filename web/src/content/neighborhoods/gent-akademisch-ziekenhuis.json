@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Ziekenhuisdomein",
-      "icon": "fa-solid fa-building"
+      "icon": "building"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Veel groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     }
   ],
   "intro": "Akademisch Ziekenhuis is een bijzondere wijk in Gent die zijn karakter ontleent aan het universitair ziekenhuis dat er het hart van vormt. Dit is geen typische woonwijk, maar eerder een gespecialiseerd gebied waar wonen en werken samenkomen. Met 7.603 inwoners verspreid over het domein vind je hier een unieke mix van medisch personeel, studenten en gezinnen die de rust en centrale ligging waarderen. De wijk ligt aan de zuidwestelijke rand van Gent en combineert een parkachtige setting met uitstekende bereikbaarheid — 43 bushaltes zorgen ervoor dat je overal snel bent.\n\nWat direct opvalt is het groen. Met 16 parken en groenzones binnen handbereik heb je meer dan genoeg ruimte voor de dagelijkse wandeling. Het Vosmeerspark ligt op slechts 6 minuten wandelen en biedt schaduwrijke paden die in de zomer prettig zijn. De parkachtige structuur van het ziekenhuisdomein zelf draagt bij aan een rustige, groene uitstraling die je niet verwacht in een zo'n stedelijke omgeving. Voor wie van wandelen houdt zonder ver te moeten reizen, is dit een fijne opstap.\n\nMaar er zijn ook duidelijke trade-offs. Dit is geen wijk voor wie alle voorzieningen om de hoek wil hebben. In de wijk zelf is geen dierenarts gevestigd — de dichtstbijzijnde praktijk ligt op 20 minuten wandelen in het nabijgelegen Gentbrugge. Ook voor een dierenwinkel moet je verder kijken: de Maxi Zoo in Melle ligt op 37 minuten te voet. Dat betekent dat je voor specifieke hondengerelateerde zaken moet plannen of de auto moet pakken. De dagelijkse basis — wandelingen, boodschappen, bereikbaarheid — is uitstekend geregeld, maar voor gespecialiseerde zorg ben je afhankelijk van de omliggende wijken.\n\nEen ander punt is het karakter van de wijk. Dit is geen levendige wijk met cafés en winkels op elke hoek. De wijk draait om het ziekenhuis, met de bijbehorende rust en functionele opzet. Voor wie rust en groen zoekt en niet dagelijks cafés of winkels nodig heeft, is dat perfect. Voor wie juist die levendigheid zoekt, voelt dit misschien te gericht op één functie. Er zijn 2 supermarkten voor je boodschappen en 6 scholen in de buurt, dus voor de basis zit je goed. Maar voor sociale voorzieningen en horecagelegenheden ben je aangewezen op de omliggende wijken.\n\nEen belangrijk pluspunt is de mobiliteit. Met 43 bushaltes verspreid over het gebied is het openbaar vervoer uitstekend geregeld. Naar het Gentse centrum is het een kort ritje, en richting de randgemeenten ben je ook snel. Dat compenseert het gebrek aan directe voorzieningen en maakt de wijk praktisch voor wie veel onderweg is — denk aan medisch personeel met wisselende diensten of gezinnen met kinderen op verschillende scholen.\n\nVoor wie een viervoeter heeft, is er één hondenspeelweide in de wijk, op 3 minuten wandelen. Deze is niet omheind en heeft geen speciale voorzieningen, maar biedt wel een plek waar je andere baasjes tegenkomt. Voor een omheinde speelweide moet je uitwijken naar andere delen van Gent. De vele reguliere parken compenseren dit deels — voor een ontspannen wandeling of een uitgebreide ronde heb je keuze genoeg.\n\nDe bevolkingsdichtheid ligt met 1.912 inwoners per km² lager dan in veel andere Gentse wijken, wat bijdraagt aan het rustige karakter. De mediaan huizenprijs ligt op €353.000, vergelijkbaar met het Gentse gemiddelde. Wie hier komt wonen, kiest bewust voor rust, groen en mobiliteit, en accepteert dat je voor gespecialiseerde voorzieningen een stukje verder moet kijken.\n\nAkademisch Ziekenhuis is een wijk die past bij mensen die de combinatie van stedelijke bereikbaarheid en groene rust waarderen, en die niet dagelijks behoefte hebben aan winkels en cafés om de hoek. Voor wie een flexibele agenda heeft en toegang tot een auto, werkt dit goed. Voor wie alles te voet wil kunnen doen, kan het beperkte aanbod aan specifieke voorzieningen een uitdaging zijn. Het is geen typische stadswijk, maar juist daardoor heeft het zijn eigen charme.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 speelweide in de wijk",
       "detail": "Niet omheind, dichtbij"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "16 parken en groenzones",
       "detail": "Vosmeerspark op 6 minuten"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "20 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen praktijk in de wijk",
       "detail": "Botermarkt op 20 minuten"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "37 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen winkel in de wijk",
       "detail": "Maxi Zoo op 37 minuten"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "43 bushaltes in de wijk",
       "detail": "Uitstekende bereikbaarheid"
     }
@@ -81,10 +81,10 @@
     "intro": "De wijk heeft één hondenspeelweide op amper 3 minuten wandelen van het centrum. Deze speelweide is niet omheind en heeft geen speciale voorzieningen zoals drinkwater, maar biedt wel een vaste plek waar je andere baasjes tegenkomt. Voor een omheinde speelweide met meer faciliteiten moet je uitwijken naar andere Gentse wijken. De 16 reguliere parken in de buurt bieden ruime compensatie voor uitgebreide wandelingen en buitenspeeltijd.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide nabij ziekenhuis",
         "distance": "3 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0207354,
           "lon": 3.7259168
@@ -97,56 +97,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde praktijk is Dierenartsenpraktijk Botermarkt in Gentbrugge, op 20 minuten wandelen. Voor spoedgevallen of gespecialiseerde zorg kun je gebruikmaken van de klinische faciliteiten die in de regio beschikbaar zijn. Met de auto ben je snel bij meerdere praktijken.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Botermarkt",
         "street": "Hundelgemsesteenweg",
         "streetNumber": "6",
         "municipality": "Gent",
         "postalCode": "9050",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0332212,
           "lon": 3.7415122
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Marty",
         "street": "Heerweg-Noord",
         "streetNumber": "88",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0066818,
           "lon": 3.7173101
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Kat&Ko",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0339439,
           "lon": 3.7101744
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Viervoeter",
         "street": "Frans Spaestraat",
         "streetNumber": "27",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0388816,
           "lon": 3.73474
@@ -158,42 +158,42 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. De dichtstbijzijnde opties zijn Maxi Zoo in Melle op 37 minuten wandelen en Tom & Co op de Martelaarslaan op 40 minuten. Voor de dagelijkse basis hebben de 2 supermarkten in de wijk een beperkt assortiment voor je viervoeter, maar voor speciaal voer of accessoires plan je beter een uitstapje of bestel je online.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Brusselsesteenweg",
         "streetNumber": "2",
         "municipality": "Melle",
         "postalCode": "9090",
         "distance": "37 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.025379,
           "lon": 3.7710589
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "40 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "45 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457

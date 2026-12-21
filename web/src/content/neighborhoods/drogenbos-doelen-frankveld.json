@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     },
     {
       "text": "Groene omgeving",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     }
   ],
   "intro": "Doelen - Frankveld is een rustige woonwijk in Drogenbos, gelegen aan de rand van de Brusselse grootstedelijke zone. Met zijn groene karakter en residentiële uitstraling biedt deze wijk een betrekkelijk kalme leefomgeving, waar je als inwoner profiteert van zowel ruimte als nabijheid tot stedelijke voorzieningen.\n\nDe wijk kenmerkt zich door een mix van ruimere woningen en tuinen, typisch voor deze meer suburbane zone. Met 12 parken in de nabije omgeving, verspreid binnen wandelafstand, heb je voldoende groen voor dagelijkse wandelingen. De dichtstbijzijnde groene zones liggen op amper 5 minuten te voet, wat het uitlaten praktisch maakt zonder dat je ver hoeft te rijden.\n\nVoor wie een hond heeft, is het belangrijk om te weten dat er geen officiële hondenspeelweide in de wijk zelf is. De dichtstbijzijnde losse-leinopdracht vind je op 14 minuten wandelen, in een aangrenzende wijk. Dat betekent dat je voor dagelijkse wandelingen afhankelijk bent van de reguliere parken, waar aangelijnd moet blijven. Voor wie een actieve, grote hond heeft die regelmatig vrij moet kunnen rennen, vraagt dit wat extra planning.\n\nOok veterinaire zorg vraagt enige reistijd. De dichtstbijzijnde dierenarts, Vet & Go Uccle, ligt in het nabijgelegen Ukkel op 20 minuten te voet. Voor spoedgevallen of reguliere afspraken is een auto of openbaar vervoer aangeraden. Gelukkig ligt de Tom & Co-dierenwinkel wél vlakbij — op slechts 4 minuten wandelen — wat het halen van voeding en benodigdheden heel praktisch maakt.\n\nMet 30 bushaltes binnen bereik is de wijk goed aangesloten op het openbaar vervoer, waardoor je flexibel bent in je verplaatsingen naar aangrenzende gemeenten en Brussel. Voor dagelijkse boodschappen heb je 3 supermarkten en 2 apotheken in de wijk, wat de praktische kant van het wonen hier vergemakkelijkt.\n\nQua woningmarkt ligt de mediane prijs rond de €360.500, wat voor de regio betaalbaar is vergeleken met centraler gelegen wijken in de Brusselse rand. Met 2381 inwoners per vierkante kilometer is de bevolkingsdichtheid relatief laag, wat bijdraagt aan het rustige karakter van de wijk.\n\nDeze wijk is vooral geschikt voor wie van rust en groen houdt, maar bereid is om wat verder te reizen voor gespecialiseerde voorzieningen zoals de dierenarts of een omheinde speelweide. Voor wie een flexibele auto of goed bereikbaar openbaar vervoer heeft, en waarde hecht aan een rustige leefomgeving met voldoende wandelruimte, biedt Doelen - Frankveld een fijne balans.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co vlakbij",
       "detail": "Op 4 minuten wandelen"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenpark",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde speelweide",
       "detail": "Buiten de wijk, 14 min lopen"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "12 groenzones in de buurt",
       "detail": "Eerste park op 5 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "20 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Vet & Go Uccle",
       "detail": "In Ukkel, 20 min lopen"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Nearby",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "30 bushaltes",
       "detail": "Goed aangesloten op OV"
     }
@@ -77,10 +77,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet in de wijk zelf. De dichtstbijzijnde losse-leinopdracht ligt op 14 minuten wandelen, buiten de wijk. Voor wie regelmatig vrij wil laten rennen, betekent dit dat je iets verder moet lopen. De 12 parken in de nabijheid bieden wel voldoende afwisseling voor aangelijnd wandelen, met groene zones al vanaf 5 minuten te voet.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark op 14 min",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.8037203,
           "lon": 4.3116984
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheind terrein op 21 min",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.792523,
           "lon": 4.2854871
@@ -99,11 +99,11 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       }
@@ -113,56 +113,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Vet & Go Uccle in het nabijgelegen Ukkel, op 20 minuten te voet. Voor reguliere afspraken of spoedzorg is een auto of openbaar vervoer aangeraden. De volgende dichtstbijzijnde praktijk, Ilse Wauters in Sint-Pieters-Leeuw, ligt op 35 minuten wandelen.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Vet & Go Uccle",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Ukkel",
         "postalCode": "1180",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.7875223,
           "lon": 4.3298297
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Ilse Wauters",
         "street": "Petrus Basteleusstraat",
         "streetNumber": "132",
         "municipality": "Sint-Pieters-Leeuw",
         "postalCode": "1600",
         "distance": "35 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.7868068,
           "lon": 4.270771
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AltiVet",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Vorst",
         "postalCode": "1190",
         "distance": "40 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.8160874,
           "lon": 4.3367851
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Séverine Deschamp",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Anderlecht",
         "postalCode": "1070",
         "distance": "62 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.8371774,
           "lon": 4.2970142
@@ -174,14 +174,14 @@
     "intro": "Voor benodigdheden ben je goed voorzien met de Tom & Co-dierenwinkel op slechts 4 minuten wandelen. Hier vind je alles van voeding tot speelgoed en verzorgingsproducten. Ook de supermarkten in de wijk hebben vaak een basisassortiment, wat kleine aankopen nog praktischer maakt.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Drogenbos",
         "postalCode": "1620",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.7952757,
           "lon": 4.3062037

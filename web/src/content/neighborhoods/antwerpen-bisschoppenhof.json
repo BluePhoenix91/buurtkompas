@@ -9,10 +9,10 @@
   "dateAdded": "2026-01-08",
   "inhabitants": 24336,
   "labels": [
-    { "text": "Stedelijk", "icon": "fa-solid fa-city" },
-    { "text": "Groen", "icon": "fa-solid fa-leaf" },
-    { "text": "Goed bereikbaar", "icon": "fa-solid fa-bus" },
-    { "text": "Woonwijk", "icon": "fa-solid fa-house-chimney" }
+    { "text": "Stedelijk", "icon": "building-complex" },
+    { "text": "Groen", "icon": "leaf" },
+    { "text": "Goed bereikbaar", "icon": "bus" },
+    { "text": "Woonwijk", "icon": "houses" }
   ],
   "intro": "Bisschoppenhof is een groene woonwijk in het noorden van Antwerpen, waar stedelijke voorzieningen en natuur dicht bij elkaar liggen. Met park Bisschoppenhof letterlijk om de hoek en 7 groene plekken binnen wandelafstand, heb je hier voldoende buitenruimte voor je dagelijkse wandeling. De wijk combineert een rustig woonkarakter met praktische bereikbaarheid — 32 bushaltes zorgen voor snelle verbindingen met het centrum en andere wijken.\n\nDe voorzieningen in Bisschoppenhof zijn degelijk geregeld. Binnen 8 minuten wandelen vind je Maxi Zoo voor alle benodigdheden, en voor dagelijkse boodschappen staan 4 supermarkten verspreid over de wijk. Met 24.336 inwoners is het hier levendig zonder te druk aan te voelen — de bevolkingsdichtheid ligt op 7.695 inwoners per km², vergelijkbaar met andere Antwerpse woonwijken.\n\nDe wijk telt 4 hondenparken, waarvan de dichtstbijzijnde op 7 minuten wandelen ligt. Geen van deze terreinen is omheind, wat betekent dat je hier vooral terecht kunt voor informele ontmoetingen. Voor een veilig afgesloten speelterrein moet je iets verder zoeken. De aanwezigheid van meerdere groene zones compenseert dit deels — park Bisschoppenhof is een populaire plek voor de ochtendwandeling en ligt op amper 110 meter afstand.\n\nEen aandachtspunt is de veterinaire zorg. De dichtstbijzijnde dierenartsen liggen buiten de wijk: Dierenartsenpraktijk Sinjan bereik je in ongeveer 32 minuten te voet, wat voor spoedgevallen te ver is. Voor medische noodsituaties is het dus verstandig om een auto te hebben of een dierenarts iets verder weg op voorhand te contacteren voor bereikbaarheid.\n\nBisschoppenhof is vooral geschikt voor wie waarde hecht aan groen en rust, zonder in te leveren op stadse bereikbaarheid. Als je een jong, energiek hondje hebt dat veel socialisatie nodig heeft, mis je hier wel omheinde speelweiden en een directe veterinaire voorziening in de wijk. Voor wie een wat oudere, rustige hond heeft en vooral op zoek is naar fijne wandelroutes met voldoende groen, zit je hier goed. Het woonkarakter is prettig voor wie 's avonds rust zoekt na een dag in de stad.\n\nDe combinatie van 7 parken, goede openbaar vervoer (32 bushaltes), en nabijheid van winkels maakt Bisschoppenhof een praktische keuze voor het dagelijks leven. De mediane huizenprijs ligt op €353.000, wat deze wijk toegankelijker maakt dan veel centrumwijken in Antwerpen. Voor wie bereid is iets verder te rijden voor de dierenarts, en meer op zoek is naar wandelgroen dan naar speelweiden, biedt Bisschoppenhof een prettige balans.",
   "coordinates": {
@@ -22,50 +22,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 hondenparken in de omgeving",
       "detail": "Dichtstbijzijnde op 7 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Maxi Zoo op loopafstand",
       "detail": "Volledig assortiment"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "32 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde praktijk",
       "detail": "Buiten de wijk"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Groen",
       "distance": "1 min",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "7 parken in de wijk",
       "detail": "Park Bisschoppenhof om de hoek"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "Nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 supermarkten",
       "detail": "Praktisch voor dagelijkse boodschappen"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "32 bushaltes",
       "detail": "Goede verbindingen"
     }
@@ -77,10 +77,10 @@
     "intro": "In de omgeving van Bisschoppenhof vind je 4 hondenparken, allemaal binnen een kwartiertje wandelen. De dichtstbijzijnde ligt op 7 minuten en is geschikt voor informele ontmoetingen. Alle parken zijn niet omheind, wat betekent dat je vooral terecht kunt voor sociale wandelingen en niet voor volledig loslopend spel. Voor een veilig omheinde speelweide moet je iets verder zoeken, bijvoorbeeld in andere wijken van Antwerpen.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark (naamloos)",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2302153,
           "lon": 4.4686779
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark (naamloos)",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2243798,
           "lon": 4.4516153
@@ -99,10 +99,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark (naamloos)",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2250074,
           "lon": 4.4502342
@@ -110,10 +110,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark (naamloos)",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2338673,
           "lon": 4.4809083
@@ -126,56 +126,56 @@
     "intro": "Voor veterinaire zorg moet je vanuit Bisschoppenhof de wijk uit. De dichtstbijzijnde dierenartspraktijken liggen op ongeveer een half uur wandelen, wat voor spoedgevallen niet ideaal is. Het is verstandig om een praktijk in Merksem of Deurne te kiezen en voor noodgevallen het nummer bij de hand te hebben. Voor routinecontroles en afspraken is dit goed te plannen, maar reken voor urgente situaties op een auto of taxi.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Sinjan",
         "street": "Ringlaan",
         "streetNumber": "180",
         "municipality": "Antwerpen",
         "postalCode": "2170",
         "distance": "32 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2543585,
           "lon": 4.4495427
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Valérie Monster",
         "street": "Eduard van Steenbergenlaan",
         "streetNumber": "16",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "51 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1957937,
           "lon": 4.461436
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Algemene Dierenkliniek Randstad",
         "street": "Frans Beirenslaan",
         "streetNumber": "155",
         "municipality": "Borsbeek",
         "postalCode": "2150",
         "distance": "51 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1977726,
           "lon": 4.4811983
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Eddy Janssens",
         "street": "Generaal Eisenhowerlei",
         "streetNumber": "291",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "56 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1930795,
           "lon": 4.4461398
@@ -187,14 +187,14 @@
     "intro": "Voor alles wat je nodig hebt, loop je 8 minuten naar Maxi Zoo op de Ter Heydelaan. Deze winkel heeft een breed assortiment aan voeding, speelgoed en verzorgingsproducten. Voor snelle aankopen of noodvoorraden hebben de meeste supermarkten in de wijk ook een basisassortiment hondenvoeding en snacks.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Ter Heydelaan",
         "streetNumber": "235",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2283151,
           "lon": 4.4684619

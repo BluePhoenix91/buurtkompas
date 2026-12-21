@@ -9,15 +9,15 @@
   "labels": [
     {
       "text": "Wandelvriendelijk",
-      "icon": "fa-regular fa-person-walking"
+      "icon": "person-walking"
     },
     {
       "text": "Opkomende buurt",
-      "icon": "fa-regular fa-arrow-trend-up"
+      "icon": "trending-up"
     },
     {
       "text": "Veel groen",
-      "icon": "fa-regular fa-trees"
+      "icon": "trees"
     }
   ],
   "intro": "De Muide is een buurt met karakter: oude havenkranen, water en veel creatieve energie. Je wandelt er met je hond langs brede kades, tussen voormalige pakhuizen en nieuwe gezinsbuurten. Het Kapitein Zeppospark aan het Houtdok is de groene long van de wijk — 3 hectare park waar je binnen 5 minuten loopt en waar baasjes elkaar kruisen tijdens de ochtend- en avondrondes.\n\nWat de Muide bijzonder maakt, is hoe snel de buurt verandert van industrieel naar rustig woonerf. De 4 kilometer lange maritieme promenade langs de oude dokken biedt ruimte voor lange wandelingen met je hond, terwijl groene plekken als het Kapitein Zeppospark perfect zijn voor een korte uitlaatbeurt. Een hondenspeelweide ligt op 18 minuten wandelen, maar dierenartsen en dierenwinkels zijn er niet in de buurt zelf.\n\nDeze buurt is vooral geschikt voor baasjes die zoeken naar ruimte, water en een wijk die nog in beweging is — en minder waarde hechten aan nabijheid van gespecialiseerde hondenvoorzieningen.",
@@ -28,15 +28,15 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "18 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Eén beschikbaar binnen wandelafstand",
       "detail": "Meestal binnen 1 500 meter"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "",
       "distanceIcon": "",
@@ -44,31 +44,31 @@
       "detail": ""
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "",
-      "distanceIcon": "fa-regular fa-bicycle",
+      "distanceIcon": "bike",
       "description": "Er zijn geen dierenwinkels in deze buurt",
       "detail": ""
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "5 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Je vindt veel groen in deze buurt",
       "detail": "Meestal binnen de 300 meter"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "6 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Je raakt overal makkelijk zonder auto",
       "detail": "Meestal binnen 500 meter"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -84,9 +84,9 @@
     "parks": [
       {
         "name": "Hondenspeelweide Muidepoort",
-        "icon": "fa-solid fa-bench-tree",
+        "icon": "trees",
         "distance": "18 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0734578,
           "lon": 3.7315395
@@ -94,15 +94,15 @@
         "features": [
           {
             "text": "Volledig omheind terrein",
-            "icon": "fa-regular fa-shield-check"
+            "icon": "shield-check"
           },
           {
             "text": "Los lopen toegestaan",
-            "icon": "fa-regular fa-dog-leashed"
+            "icon": "dog"
           },
           {
             "text": "Open van zonsopgang tot zonsondergang",
-            "icon": "fa-regular fa-clock"
+            "icon": "clock"
           }
         ]
       }

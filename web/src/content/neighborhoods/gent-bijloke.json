@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Rijk aan groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Cultureel",
-      "icon": "fa-solid fa-landmark"
+      "icon": "landmark"
     },
     {
       "text": "Rustig wonen",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     }
   ],
   "intro": "Bijloke is een compacte stadswijk in Gent waar je woont tussen historisch erfgoed en verrassend veel groen. Met het Coupurepark op letterlijk 300 meter en De Bijloke — het historische hospitaalcomplex en concertzaal — als buurman, combineer je hier stedelijk wonen met rust en cultuur. De wijk telt ruim 10.000 inwoners verdeeld over een oppervlakte van amper anderhalve vierkante kilometer, wat het een dichte maar niet claustrofobische omgeving maakt.\n\nVoor wie een hond heeft, biedt Bijloke een fijne mix van groen en stedelijk gemak. Binnen 15 minuten wandelen heb je toegang tot 10 verschillende parken en groene plekken, waaronder het Coupurepark, Ekkergempark en Daskalidèspark. Een officiële hondenspeelweide ligt op 10 minuten wandelen — omheind, ideaal voor vrij spel. De tweede hondenspeelweide op 11 minuten heeft zelfs drinkwater ter plaatse. Voor de dagelijkse wandeling heb je dus meer dan genoeg keuze, al zijn de meeste hondenparken onbenoemd en functioneel ingericht.\n\nWat opvalt is de voorziening voor dagelijkse boodschappen en verzorging. Tom & Co ligt op slechts 4 minuten wandelen, dus hondenvoer en speelgoed haal je zonder moeite. Voor veterinaire zorg ligt Heughebaert Anne op de Recollettenlei op 7 minuten — handig als er plots iets met je viervoeter is. De wijk telt ook 3 supermarkten, 13 scholen en 30 bushaltes, wat Bijloke toegankelijk maakt zonder auto.\n\nMaar niet alles is perfect. Met een dichtheid van 7.040 inwoners per vierkante kilometer is het hier drukker dan in veel andere Gentse wijken. De wijk heeft geen eigen treinstation, dus voor langere ritten reken je op de bus of fiets naar Gent-Sint-Pieters. Ook delen alle adressen hier postcode 9000, wat je woningzoekopdrachten minder specifiek maakt — je zult moeten filteren op straatnamen of wijknaam. De mediaanprijs van een woning ligt rond €353.000, vergelijkbaar met andere centrale Gentse buurten.\n\nBijloke is een wijk voor wie stedelijk gemak zoekt zonder groen op te offeren. Je loopt binnen 5 minuten naar het Coupurepark voor de ochtendwandeling, haalt snel je boodschappen en woont toch rustig tussen historische architectuur. Het is vooral geschikt voor wie een kleinere tot middelgrote hond heeft en niet dagelijks een half uur weidse ruimte nodig heeft, maar wel centraal wil wonen met cultuur en voorzieningen dichtbij. Voor wie zoekt naar weidse vergezichten of rurale rust past Bijloke minder — het blijft een stedelijke omgeving met beperkte parkeerruimte en compacte woningen.\n\nDe nabijheid van het Coupurepark en andere groenvoorzieningen maakt dat je hier niet het gevoel hebt opgesloten te zitten in beton. Het historische karakter van de wijk — met name de Bijlokesite zelf — geeft de buurt een gedistingeerde sfeer zonder pretentieus te worden. Voor wie houdt van concerten en culturele evenementen is de ligging ideaal: De Bijloke is een van Gents belangrijkste concertzalen en organiseert regelmatig klassieke muziek en hedendaagse voorstellingen. Als je culturele interesses hebt, combineer je hier je passies moeiteloos.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 hondenspeelweiden in de buurt",
       "detail": "Dichtstbijzijnde omheind op 10 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Heughebaert Anne op Recollettenlei",
       "detail": "Binnen de wijk, goed bereikbaar"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co op Martelaarslaan",
       "detail": "Dichtbij voor hondenvoer en speelgoed"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken en groen",
       "distance": "300m",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "10 parken in de buurt",
       "detail": "Coupurepark, Ekkergempark, De Bijloke"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Excellent",
-      "distanceIcon": "fa-solid fa-bus",
+      "distanceIcon": "bus",
       "description": "30 bushaltes in de wijk",
       "detail": "Goed verbonden met rest van Gent"
     }
@@ -81,10 +81,10 @@
     "intro": "Bijloke heeft geen hondenspeelweide binnen de wijkgrenzen zelf, maar de dichtstbijzijnde omheinde speelweide ligt op slechts 10 minuten wandelen. Een tweede optie met drinkwater vind je op 11 minuten. Beide zijn functioneel ingericht zonder specifieke naam, maar wel goed onderhouden en populair onder lokale hondenliefhebbers. Voor wie dagelijks liever in een gewoon park wandelt: met 10 parken in de buurt heb je ruimte genoeg voor de ochtendwandeling.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide nabij Daskalidèspark",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0549021,
           "lon": 3.7033851
@@ -92,15 +92,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide met drinkwater",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0464956,
           "lon": 3.7000542
@@ -108,19 +108,19 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Drinkwater aanwezig",
-            "icon": "fa-solid fa-droplet"
+            "icon": "droplet"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Rabot",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0637741,
           "lon": 3.717675
@@ -128,7 +128,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -138,56 +138,56 @@
     "intro": "Voor veterinaire zorg zit je in Bijloke goed. Heughebaert Anne op de Recollettenlei ligt op slechts 7 minuten wandelen, ideaal voor routinecontroles of onverwachte gezondheidsklachten. Binnen een straal van 25 minuten vind je nog 4 andere dierenartspraktijken, waaronder Dr. Paul Panis en De Viervoeter, dus je hebt voldoende keuze als je een tweede mening wilt of een specialist zoekt.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Heughebaert Anne",
         "street": "Recollettenlei",
         "streetNumber": "18",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0497844,
           "lon": 3.7195429
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr. Paul Panis",
         "street": "Koning Albertlaan",
         "streetNumber": "25",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0378647,
           "lon": 3.7106911
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "J. Van den Daele",
         "street": "Graaf van Vlaanderenplein",
         "streetNumber": "30",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0468627,
           "lon": 3.7328363
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Viervoeter",
         "street": "Frans Spaestraat",
         "streetNumber": "27",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0388816,
           "lon": 3.73474
@@ -199,14 +199,14 @@
     "intro": "Hondenvoer en speelgoed haal je vlakbij: Tom & Co op de Martelaarslaan ligt op slechts 4 minuten wandelen. Een gespecialiseerde dierenwinkel zo dichtbij is handig voor alles van voeding tot accessoires. Voor wie een grotere keuze wil: een tweede Tom & Co-vestiging ligt op de Dendermondsesteenweg, op 27 minuten te voet. De 3 supermarkten in de wijk hebben ook een basisassortiment voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601

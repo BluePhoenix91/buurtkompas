@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Hondenparken",
-      "icon": "fa-solid fa-dog"
+      "icon": "dog"
     }
   ],
   "intro": "Beerschot - Stadion in Kiel is een compacte stadswijk in het noorden van Antwerpen, waar stedelijk wonen en groene ruimte hand in hand gaan. Met het iconische Olympisch Stadion als landmark en het nabijgelegen Kielpark als groene long leef je hier in een wijk die vooral bekend is om zijn voetbalhistorie, maar ook om zijn praktische ligging voor wie waarde hecht aan uitlaatmogelijkheden. Voor wie een hond heeft, is de wijk bijzonder interessant: binnen 3 minuten wandelen vind je al een eerste hondenloopzone, en binnen een straal van 20 minuten zijn er maar liefst 6 hondenspeelweiden beschikbaar — waarvan enkele omheind. Dat is opvallend voor een stadswijk van deze omvang.\n\nMet 13.773 inwoners op een relatief compact oppervlak krijg je hier een levendige wijk met alle stedelijke voorzieningen binnen handbereik. De 26 bushaltes in de wijk zorgen voor uitstekende verbindingen met het centrum en de rest van Antwerpen. Voor je dagelijkse boodschappen zijn er 2 supermarkten in de wijk, en voor apotheekbezoek heb je 4 opties dichtbij. Ook gezinnen voelen zich hier thuis: met 13 scholen in de omgeving is dit een kindvriendelijke wijk waar je vaak andere gezinnen met kinderen én honden tegenkomt tijdens de wandeling.\n\nDe wijk heeft wel een aantal kanttekeningen waar je rekening mee moet houden. Er is geen dierenartspraktijk gevestigd in Kiel zelf — de dichtstbijzijnde ligt op ruim 30 minuten wandelen in een aangrenzende wijk. Voor spoedgevallen of geplande controles moet je dus de auto nemen of openbaar vervoer gebruiken. Hetzelfde geldt voor gespecialiseerde dierenwinkels: de dichtstbijzijnde Maxi Zoo ligt op 13 minuten wandelen in de aangrenzende wijk. Dat is niet onoverkomelijk, maar wel iets om in je achterhoofd te houden als je regelmatig specifieke producten nodig hebt. De meeste supermarkten hebben wel een basisassortiment voor je viervoeter.\n\nWat Kiel vooral onderscheidt van andere Antwerpse wijken is de combinatie van stadsleven en groene uitloopruimte. Het Kielpark ligt op nog geen 10 minuten wandelen en biedt ruime grasvelden voor een lange wandeling. Daarnaast zijn er 7 parken verspreid over de wijk en omgeving, wat betekent dat je altijd wel een alternatief hebt als je favoriete plek druk is. Voor honden die graag socialiseren met soortgenoten zijn de omheinde speelweiden ideaal — je viervoeter kan er veilig los rennen terwijl jij even bijpraat met andere baasjes.\n\nDe wijk trekt vooral mensen die van stadsleven houden maar niet willen inleveren op uitlaatmogelijkheden. Jonge gezinnen, actieve dertigers en vijftigers, en studenten die een hond willen combineren met stedelijk gemak voelen zich hier thuis. Als je op zoek bent naar een rustige, villaachtige omgeving zal Kiel je waarschijnlijk te levendig zijn. Maar als je houdt van korte lijnen, een diverse bevolking en de energie van een stadswijk met voetbalcultuur, dan kan dit een fijne plek zijn om je dagelijkse routine op te bouwen. De mediaan huizenprijs van €353.000 plaatst de wijk in het middensegment van de Antwerpse markt — betaalbaar voor wie vanuit het centrum wil verhuizen zonder te ver van de stad te belanden.\n\nDe naam Beerschot verwijst natuurlijk naar de voetbalclub die hier jarenlang haar thuishaven had. Hoewel de club inmiddels verhuisd is, blijft het stadion een herkenningspunt en zorgt het voor een stukje identiteit in de wijk. Op wedstrijddagen kan het drukker zijn, maar de meeste tijd is het gewoon een rustige stadswijk waar je je hond uitlaat tussen de arbeidershuisjes en nieuwbouwprojecten.",
@@ -34,50 +34,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenloopzones",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "10 hondenparken binnen 25 min",
       "detail": "Dichtstbijzijnde op 3 minuten"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "7 parken in de wijk",
       "detail": "Kielpark op 10 minuten"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "13 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Maxi Zoo dichtbij",
       "detail": "Niet in de wijk zelf"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "31 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 praktijken in de regio",
       "detail": "Dichtstbijzijnde buiten wijk"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Direct",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "26 bushaltes",
       "detail": "Uitstekende verbindingen"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "Dichtbij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 supermarkten",
       "detail": "Dagelijkse boodschappen"
     }
@@ -89,10 +89,10 @@
     "intro": "Met 10 hondenspeelweiden binnen een straal van 25 minuten wandelen zit je in Kiel uitstekend. De dichtstbijzijnde loopzone ligt op slechts 3 minuten wandelen, en binnen 12 minuten bereik je al een omheinde speelweide waar je viervoeter veilig los kan rennen. Voor afwisseling in je wandelroutine heb je keuze genoeg — van compacte loopzones voor een snelle ochtendwandeling tot ruimere terreinen voor een uitgebreide speelsessie.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenloopzone (nabij stadion)",
         "distance": "3 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1915067,
           "lon": 4.3719556
@@ -100,10 +100,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenloopzone Zuid",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1896414,
           "lon": 4.3739082
@@ -111,10 +111,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide Oost",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1917707,
           "lon": 4.3869714
@@ -122,15 +122,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide Noord",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.194974,
           "lon": 4.3922467
@@ -138,15 +138,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Desguinlei",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1962547,
           "lon": 4.3950541
@@ -154,7 +154,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -164,56 +164,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde opties liggen in de aangrenzende wijken Zwijndrecht en het centrum van Antwerpen, beide op ongeveer 31 minuten wandelen. Voor spoedgevallen of geplande consulten is het verstandig om met de auto of openbaar vervoer te gaan — de busverbindingen in de wijk maken dit goed mogelijk.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Pieter Clevers",
         "street": "Unknown",
         "streetNumber": "Unknown",
         "municipality": "Zwijndrecht",
         "postalCode": "2070",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2080229,
           "lon": 4.345327
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Tony De Vries",
         "street": "Ballaarstraat",
         "streetNumber": "6",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.204489,
           "lon": 4.404204
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Veterinarian Animoretus",
         "street": "Jules Moretuslei",
         "streetNumber": "171",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "33 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1724075,
           "lon": 4.3895987
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Luc Lambrechts",
         "street": "Sint-Bavostraat",
         "streetNumber": "11",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "39 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1700502,
           "lon": 4.3963095
@@ -225,56 +225,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in Kiel zelf, maar Maxi Zoo ligt op 13 minuten wandelen in de aangrenzende wijk. Voor het dagelijkse voer en basisbenodigdheden hebben de meeste supermarkten in de wijk ook een assortiment voor je viervoeter, wat voor snelle aankopen praktischer kan zijn.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Zeelandstraat",
         "streetNumber": "38",
         "municipality": "Antwerpen",
         "postalCode": "2660",
         "distance": "13 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1847222,
           "lon": 4.3727753
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Pawlov",
         "street": "Kasteelpleinstraat",
         "streetNumber": "57",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2100286,
           "lon": 4.402138
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Heistraat",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "36 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1716481,
           "lon": 4.3945334
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Schrijnwerkersstraat",
         "streetNumber": "19",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "43 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2176989,
           "lon": 4.4038982

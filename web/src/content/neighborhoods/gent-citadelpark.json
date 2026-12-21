@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Cultuurwijk",
-      "icon": "fa-solid fa-landmark"
+      "icon": "landmark"
     },
     {
       "text": "Veel groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     }
   ],
   "intro": "Citadelpark is een compacte stadswijk in het zuidwesten van Gent, gelegen rond het gelijknamige stadspark dat met zijn 15 hectare het grootste en bekendste groen van de stad is. Met het Museum voor Schone Kunsten en het S.M.A.K. als buren woon je hier tussen cultuur en natuur, op loopafstand van het historische centrum.\n\nDe wijk heeft een bijzondere samenstelling: je vindt er veel woningen rond het park, maar ook enkele lanen met statige herenhuizen en appartementsgebouwen uit verschillende periodes. Met 12.726 inwoners op een relatief klein oppervlak (6.222 inwoners per km²) is het hier behoorlijk stedelijk. Dat merk je vooral in de drukkere lanen zoals de Kortrijksesteenweg, maar zodra je het park inloopt, valt de rust merkbaar in.\n\nVoor wie met een hond woont, biedt Citadelpark een interessante mix. Het grote park zelf is een uitkomst voor de dagelijkse wandeling: 15 parken en groenzones liggen binnen handbereik, waarvan het Citadelpark en Robert Hoozeepark letterlijk voor de deur. Je stapt vanuit je voordeur binnen enkele minuten het groen in. Dat is een groot voordeel in een dichtbevolkte wijk als deze, waar openbare ruimte schaars is. De parken zijn populair bij lokale bewoners voor de ochtend- en avondwandeling, en je ziet vaak groepjes viervoeters samen spelen.\n\nMaar de wijk heeft ook duidelijke beperkingen. Er is geen gespecialiseerde dierenwinkel in de buurt: de dichtstbijzijnde Tom & Co ligt op 16 minuten wandelen aan de Martelaarslaan, net buiten de wijk. Voor dagelijkse benodigdheden kun je terecht bij de 9 supermarkten in de omgeving, die vaak een basisassortiment hebben, maar voor gespecialiseerd voer of speelgoed moet je verder reizen. Ook het veterinaire aanbod is beperkt: er is één dierenarts in de wijk, Dr. Paul Panis aan de Koning Albertlaan, op 10 minuten wandelen. Voor spoedgevallen of gespecialiseerde zorg moet je uitwijken naar praktijken buiten de wijk.\n\nEen andere beperking is het ontbreken van een volwaardige hondenspeelweide. Er is wel één officieel hondenpark op 8 minuten wandelen, maar dat terrein is niet omheind en heeft geen voorzieningen zoals drinkwater. Voor een omheinde speelweide moet je naar een andere wijk uitwijken. Dat gezegd hebbende: met 15 parken op wandelafstand vind je altijd wel een plek voor vrije beweging, zolang je rekening houdt met andere parkgebruikers.\n\nCitadelpark is geschikt voor wie stedelijk comfort zoekt met veel groen binnen handbereik. Je woont hier centraal, met uitstekende bereikbaarheid (75 bushaltes en 1 treinstation), maar je ruilt praktische voorzieningen zoals dierenwinkels en hondenspeelweiden in voor rust en natuur. Als je het niet erg vindt om af en toe iets verder te fietsen voor gespecialiseerde zaken, en als je dagelijkse routine vooral draait om parkwandelingen in plaats van hondenweides, dan vind je hier een fijne plek. Wie juist een actieve hondengemeenschap zoekt met omheinde speelterreinen en dierenwinkels op elke hoek, kijkt beter naar een andere wijk.",
@@ -34,50 +34,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Groen",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "15 parken waaronder Citadelpark",
       "detail": "Grootste stadspark van Gent"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenpark",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 hondenpark in de buurt",
       "detail": "Niet omheind"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 dierenarts in de wijk",
       "detail": "Dr. Paul Panis"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "16 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co net buiten de wijk",
       "detail": "Martelaarslaan"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "9 supermarkten in de buurt",
       "detail": "Basisvoorraad voor je hond"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "75 bushaltes + 1 treinstation",
       "detail": "Uitstekend bereikbaar"
     }
@@ -89,10 +89,10 @@
     "intro": "Een officiële hondenspeelweide vind je op 8 minuten wandelen, maar dit terrein is niet omheind en heeft geen voorzieningen zoals drinkwater of een losloopgebied met hekwerk. Voor wie een volwaardige hondenweide zoekt, is dit een beperking. De 15 parken in de wijk, waaronder het uitgestrekte Citadelpark, bieden wel volop ruimte voor wandelingen en sociale ontmoetingen. Veel lokale bewoners gebruiken het Citadelpark als uitlaatgebied, waar vrije beweging mogelijk is (op de aangelijnde zones na). Voor een omheinde hondenweide moet je uitwijken naar andere wijken in Gent.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark (onbenoemd)",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.033781,
           "lon": 3.7181814
@@ -105,14 +105,14 @@
     "intro": "Voor medische zorg is er één dierenarts in de wijk: Dr. Paul Panis aan de Koning Albertlaan, op 10 minuten wandelen. Voor spoedgevallen of gespecialiseerde behandelingen moet je uitwijken naar praktijken in andere delen van Gent, zoals de universitaire dierenkliniek of grotere praktijken met meer specialisaties.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr. Paul Panis",
         "street": "Koning Albertlaan",
         "streetNumber": "25",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0378647,
           "lon": 3.7106911
@@ -124,56 +124,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. De dichtstbijzijnde Tom & Co ligt aan de Martelaarslaan, op 16 minuten wandelen. Voor snelle aankopen zoals basisvoer of snacks kun je terecht bij de 9 supermarkten in de buurt, die vaak een beperkt assortiment hebben. Voor gespecialiseerd voer, speelgoed of verzorgingsproducten is een uitstap naar Tom & Co of andere dierenwinkels in Gent nodig.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aleashop",
         "street": "Dendermondesteenweg",
         "streetNumber": "28",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "37 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0515972,
           "lon": 3.7594452
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Brusselsesteenweg",
         "streetNumber": "2",
         "municipality": "Melle",
         "postalCode": "9090",
         "distance": "47 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.025379,
           "lon": 3.7710589

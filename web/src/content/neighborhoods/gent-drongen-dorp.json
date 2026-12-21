@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Dorps karakter",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     },
     {
       "text": "Rustige omgeving",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groen nabij",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "Drongen Dorp is de historische kern van Drongen, een deelgemeente aan de westrand van Gent. Met 1.611 inwoners en een lager tempo dan de stedelijke wijken vind je hier een dorpser karakter met groen op loopafstand. Voor wie rust en wandelmogelijkheden zoekt, biedt deze wijk een aantrekkelijke leefomgeving, al vraagt het wel om bereidheid om voor specifieke hondenfaciliteiten wat verder te gaan.\n\nWat meteen opvalt is de groene omgeving. Drie parken liggen binnen wandelbereik van het dorpscentrum, waarvan het dichtstbijzijnde op amper 3 minuten lopen. Die nabijheid van groen maakt de dagelijkse wandelingen gevarieerd en toegankelijk. Het recreatiedomein Blaarmeersen ligt op een kwartier lopen en biedt uitgestrekte wandelgebieden waar je uren kunt doorbrengen. Voor wie houdt van rustige routes door een meer villawijkachtige omgeving is Drongen Dorp een aantrekkelijke optie.\n\nDe trade-off zit hem in de hondenspecifieke voorzieningen. Binnen de wijk zelf is er geen hondenspeelweide — de dichtstbijzijnde omheinde speelterreinen liggen in andere Gentse deelwijken, op een half uur wandelen. Dat is haalbaar voor occasionele bezoeken, maar voor dagelijkse sociale contacten ben je aangewezen op de reguliere parken. Wel positief: er is een dierenarts op 8 minuten wandelen in de wijk zelf, en nog drie andere praktijken binnen redelijke afstand.\n\nHet compacte dorpscentrum heeft beperkte voorzieningen — 2 supermarkten, 2 apotheken, 8 bushaltes — maar dat past bij het dorpse karakter. Je moet voor gespecialiseerde zaken (zoals een dierenwinkel) verder kijken, maar de meeste dagelijkse boodschappen zijn dichtbij. Voor wie spullen nodig heeft, is een online bestelling of een rit naar een grotere winkel in Gent-centrum (op een kwartiertje met de wagen) de praktische oplossing.\n\nDrongen Dorp is vooral geschikt voor wie rust en groen waardeert, en niet per se een hondenspeelweide op elke hoek nodig heeft. Wie een actieve hond heeft die graag met soortgenoten speelt, zal vaker moeten uitwijken naar nabijgelegen wijken voor omheinde speelterreinen. Maar wie houdt van lange wandelingen in een groene, rustige setting en minder waarde hecht aan stedelijke voorzieningen, vindt hier een fijne leefomgeving. De bevolkingsdichtheid ligt met 1.397 inwoners per km² een stuk lager dan in het drukke Gentse centrum, wat bijdraagt aan de rustige sfeer.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 praktijken binnen bereik",
       "detail": "Dichtstbijzijnde op 8 min"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "31 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 omheinde weiden in Gent",
       "detail": "Dichtste op 31 min lopen"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 parken nabij",
       "detail": "Blaarmeersen op 23 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "—",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen in de wijk",
       "detail": "Online of Gent-centrum"
     }
@@ -69,10 +69,10 @@
     "intro": "Een hondenspeelweide binnen de wijk zelf is er niet. De drie dichtstbijzijnde omheinde speelterreinen liggen in andere Gentse deelwijken, allemaal op ongeveer een half uur wandelen. Dat maakt ze geschikt voor weekenduitstapjes of geplande speelsessies, maar minder voor spontane dagelijkse bezoeken. De drie nabije parken in en rond de wijk bieden wel ruimte voor gewone wandelingen en ontmoetingen met andere honden aan de lijn.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (Gentbrugge/Ledeberg)",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0612926,
           "lon": 3.6886939
@@ -80,15 +80,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (Gentbrugge)",
         "distance": "35 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0464956,
           "lon": 3.7000542
@@ -96,19 +96,19 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Drinkwater aanwezig",
-            "icon": "fa-solid fa-droplet"
+            "icon": "droplet"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (Gentbrugge)",
         "distance": "37 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0413171,
           "lon": 3.7006241
@@ -121,56 +121,56 @@
     "intro": "Voor medische zorg zit je goed in Drongen Dorp. Dierenarts Inge Verboven ligt op 8 minuten wandelen, ideaal voor routinecontroles en vaccinaties. Binnen een straal van 25 minuten zijn er in totaal vier praktijken, wat voldoende keuze biedt.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Inge Verboven",
         "street": "Congregatiestraat",
         "streetNumber": "12A",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0520524,
           "lon": 3.6536824
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Hans Smet",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0584423,
           "lon": 3.6591565
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Bart Verstuyft",
         "street": "Deinsesteenweg",
         "streetNumber": "13",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0417527,
           "lon": 3.6423883
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Harlekijn",
         "street": "Varendriesstraat",
         "streetNumber": "5",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0476244,
           "lon": 3.6312444

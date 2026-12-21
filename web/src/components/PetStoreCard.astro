@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 interface Props {
   name: string;
   street: string;
@@ -19,19 +20,19 @@ const {
   municipality,
   postalCode,
   distance,
-  icon = "fa-solid fa-bag-shopping",
-  distanceIcon = "fa-regular fa-person-walking",
+  icon = "shopping-bag",
+  distanceIcon = "person-walking",
 } = Astro.props;
 ---
 
 <article class="pet-store-card">
   <header>
     <div>
-      <i class={icon}></i>
+      <Icon name={icon} />
       <h3>{name}</h3>
     </div>
     <span class="distance">
-      <i class={distanceIcon}></i>
+      <Icon name={distanceIcon} />
       {distance}
     </span>
   </header>

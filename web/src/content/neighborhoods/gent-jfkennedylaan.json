@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Landelijk",
-      "icon": "fa-solid fa-tractor"
+      "icon": "tractor"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Ruim opgezet",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "J.F.Kennedylaan is een rustige, landelijke wijk aan de noordrand van Gent met amper 569 inwoners verspreid over een ruim gebied. Met een bevolkingsdichtheid van slechts 67 inwoners per vierkante kilometer woon je hier in een omgeving die meer lijkt op een deelgemeente dan op een stadswijk. De ligging biedt rust, ruimte en een groene setting, maar vraagt om een praktische afweging: vrijwel alle voorzieningen liggen buiten de wijk.\n\nVoor wie met een auto door het leven gaat, combineert deze wijk het beste van twee werelden. Je woont met voldoende afstand tot de stedelijke drukte, terwijl het Gentse centrum per auto binnen 15 minuten bereikbaar blijft. Wandelaars vinden groen in de omgeving, maar de dichtstbijzijnde parken liggen op ruim een kwartier lopen. De wijk heeft 20 bushaltes, wat de verbinding met de rest van Gent verzekert, maar voor je dagelijkse boodschappen, een bezoek aan de dierenarts of een uitstap naar een hondenspeelweide zul je moeten plannen.\n\nDe dichtstbijzijnde hondenspeelweide ligt op bijna 40 minuten wandelen, en ook de dichtstbijzijnde dierenarts bevindt zich ver buiten de wijk op ruim een uur lopen. Dit is geen wijk waar je even snel naar de speelweide loopt of binnen vijf minuten bij de dierenarts bent voor een spoedbezoek. In plaats daarvan krijg je een omgeving waar je lange wandelingen kunt maken in een rustige, open setting zonder massa's andere mensen tegen te komen.\n\nDe wijk trekt vooral mensen die bewust kiezen voor meer ruimte, rust en een lagere bevolkingsdichtheid. Als je op zoek bent naar een levendige wijk met een koffiezaak om de hoek of voorzieningen binnen wandelafstand, dan is dit niet de juiste plek. Maar als je waarde hecht aan vrijstaande woningen, grote tuinen en stilte, en bereid bent om voor voorzieningen de auto te pakken of te fietsen, dan biedt J.F.Kennedylaan een unieke combinatie.\n\nDe mediaanprijs voor een woning in Gent ligt rond de 353.000 euro, al kunnen prijzen in zo'n ruim opgezette wijk sterk variëren afhankelijk van perceelgrootte en type woning. Het lage aantal inwoners zorgt ervoor dat je hier weinig omgang hebt met directe buren, wat een voordeel kan zijn voor wie privacy zoekt, maar een uitdaging voor wie graag een hecht buurtgevoel ervaart.\n\nVoor mensen met een eigen tuin is deze wijk praktisch: je hebt de ruimte thuis, en de omgeving nodigt uit tot langere wandelingen in een rustige, groene omgeving. Het ontbreken van directe voorzieningen betekent dat je je eigen routine moet creëren, maar de keerzijde is dat je niet afhankelijk bent van overvolle gebieden waar aanlijnplicht geldt. Je plant je eigen routes, kiest je eigen tijdstippen, en geniet van de vrijheid die bij een landelijke setting hoort.\n\nDeze wijk is niet geschikt voor iedereen. Als je afhankelijk bent van openbaar vervoer voor je dagelijkse verplaatsingen, of als je graag te voet naar voorzieningen gaat, dan zul je de afstanden als beperkend ervaren. Maar voor wie bewust kiest voor een rustige, ruime woonomgeving aan de rand van de stad, en de middelen heeft om voor voorzieningen te reizen, biedt J.F.Kennedylaan precies wat veel dichtere wijken niet kunnen bieden: ruimte, stilte en privacy.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "13 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Diverse groengebieden",
       "detail": "Velodroompark en meer op 2 km"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "39 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Buiten de wijk",
       "detail": "Auto of fiets aanbevolen"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "62 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Ch. Barbiers in centrum",
       "detail": "Waterstraat 86, Gent"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Variabel",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "20 bushaltes",
       "detail": "Verbinding met Gent"
     }
@@ -69,10 +69,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet in de directe omgeving van J.F.Kennedylaan. De dichtstbijzijnde ligt op bijna 40 minuten wandelen, wat praktisch gezien betekent dat je de auto of fiets nodig hebt. In plaats van een omheinde speelweide biedt de wijk zelf en de nabije omgeving wel ruimte voor langere, ongestoorde wandelingen waar je tot rust kan komen zonder massa's mensen.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide buiten de wijk",
         "distance": "39 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.091333,
           "lon": 3.7921609
@@ -85,14 +85,14 @@
     "intro": "Voor veterinaire zorg moet je de wijk uit. De dichtstbijzijnde dierenarts, Ch. Barbiers, bevindt zich in het centrum van Gent op ruim een uur wandelen of een korte autorit. Voor spoedgevallen of routinecontroles is het verstandig om van tevoren een afspraak in te plannen en rekening te houden met de reistijd.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Ch. Barbiers",
         "street": "Waterstraat",
         "streetNumber": "86",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "62 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0726377,
           "lon": 3.7555827

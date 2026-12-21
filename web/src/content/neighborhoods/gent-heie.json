@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Landelijk",
-      "icon": "fa-solid fa-tractor"
+      "icon": "tractor"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "Heie is een kleine, landelijke wijk in het noordwesten van Gent met slechts 399 inwoners en een bevolkingsdichtheid van amper 96 mensen per km². Hier woon je in een rustige, groene omgeving met open ruimte en vier parken binnen handbereik. Met het dichtstbijzijnde park Goed Jonckershof op minder dan 10 minuten wandelen, heb je voldoende mogelijkheden voor dagelijkse wandelingen in een natuurlijke setting.\n\nHet landelijke karakter van Heie betekent wel dat je voor voorzieningen verder moet kijken. In de wijk zelf vind je geen dierenarts, dierenwinkel of hondenspeelweide. De dichtstbijzijnde dierenarts (Hans Smet) ligt op 29 minuten wandelen, de dichtstbijzijnde gespecialiseerde dierenwinkel (Tom & Co in Wondelgem) is zelfs 66 minuten te voet. Ook een officiële hondenspeelweide vind je pas op 34 minuten wandelen richting het Gentse centrum. Dit maakt Heie vooral geschikt voor wie een auto heeft of bereid is wat verder te reizen voor dergelijke faciliteiten.\n\nDe mediane huizenprijs in de gemeente Gent ligt rond €353.000, vergelijkbaar met andere Gentse wijken. Door het landelijke karakter en de ruimere kavels kan je hier echter meer woonoppervlakte verwachten dan in de dichtbevolkte stadswijken. Met één basisschool en slechts vier bushaltes is ook het openbaar vervoer beperkt, wat Heie minder geschikt maakt voor wie volledig autoloos wil leven.\n\nDe grote troef van Heie is de rust en ruimte. Met zo weinig inwoners en veel groen rondom ervaar je hier een dorps karakter binnen de Gentse stadsgrenzen. Voor wandelingen heb je de keuze uit verschillende parken, waaronder de Vinderhoutse bossen op 16 minuten wandelen en het Landschapspark Groene Velden op ongeveer 25 minuten. Deze groene zones zijn ideaal voor langere, rustige wandelingen waarbij je zelden drukte tegenkomt.\n\nHet ontbreken van stedelijke voorzieningen in de directe omgeving vraagt wel om planning. Voor spoedgevallen bij de dierenarts, het halen van hondenvoer of een bezoek aan een omheinde speelweide ben je aangewezen op transport of een flinke wandeling. Dit past bij wie rust en ruimte belangrijker vindt dan directe nabijheid van voorzieningen, en die een auto tot hun beschikking heeft.\n\nHeie is dus vooral geschikt voor wie de voorkeur geeft aan een rustige, landelijke woonomgeving met veel ruimte voor lange wandelingen in de natuur. Voor wie graag dagelijks naar een hondenspeelweide gaat of voorzieningen op loopafstand wil hebben, zijn de compactere stadswijken van Gent een betere match.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 parken in de wijk",
       "detail": "Dichtstbijzijnde: Goed Jonckershof"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "34 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 omheinde speelweiden",
       "detail": "Dichtstbijzijnde richting centrum"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "29 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 praktijken bereikbaar",
       "detail": "Dichtstbijzijnde: Hans Smet"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "66 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co in Wondelgem",
       "detail": "Met auto beter bereikbaar"
     }
@@ -69,10 +69,10 @@
     "intro": "In Heie zelf is geen officiële hondenspeelweide aanwezig. De dichtstbijzijnde omheinde speelterreinen liggen op 34 minuten wandelen richting het centrum van Gent. Met vier parken in en rond de wijk heb je echter wel voldoende ruimte voor vrije wandelingen in een groene, rustige omgeving. De Vinderhoutse bossen en het Landschapspark Groene Velden zijn populaire plekken voor langere wandelingen.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide (naamloos)",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0766593,
           "lon": 3.6751225
@@ -80,15 +80,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde speelweide (naamloos)",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0764943,
           "lon": 3.6752873
@@ -96,7 +96,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -106,56 +106,56 @@
     "intro": "In Heie is geen dierenartspraktijk gevestigd. De dichtstbijzijnde opties liggen in de aangrenzende wijken, met Hans Smet op 29 minuten wandelen als snelste optie. Voor spoedgevallen is een auto aangeraden, omdat de wandelafstanden behoorlijk zijn. Wel zijn er vijf praktijken binnen redelijke afstand bereikbaar.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Hans Smet",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0584423,
           "lon": 3.6591565
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Inge Verboven",
         "street": "Congregatiestraat",
         "streetNumber": "12A",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0520524,
           "lon": 3.6536824
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Harlekijn",
         "street": "Varendriesstraat",
         "streetNumber": "5",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "37 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0476244,
           "lon": 3.6312444
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Ulrike Cocquyt",
         "street": "Molendreef",
         "streetNumber": "77",
         "municipality": "Lievegem",
         "postalCode": "9920",
         "distance": "42 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0989178,
           "lon": 3.6104567
@@ -167,56 +167,56 @@
     "intro": "Een gespecialiseerde dierenwinkel is er niet in Heie. De dichtstbijzijnde Tom & Co ligt in Wondelgem op 66 minuten wandelen, wat in de praktijk betekent dat je met de auto moet gaan. Voor dagelijkse boodschappen zoals hondenvoer is het handig om voorraad aan te leggen of te bestellen via webshops met thuislevering.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Botestraat",
         "streetNumber": "14",
         "municipality": "Gent",
         "postalCode": "9032",
         "distance": "66 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0891227,
           "lon": 3.7079612
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "73 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Kortrijksesteenweg",
         "streetNumber": "214",
         "municipality": "Sint-Martens-Latem",
         "postalCode": "9830",
         "distance": "97 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0046153,
           "lon": 3.621812
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "97 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457

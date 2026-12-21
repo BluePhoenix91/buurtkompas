@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Landelijk",
-      "icon": "fa-solid fa-tractor"
+      "icon": "tractor"
     },
     {
       "text": "Rustig wonen",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groene omgeving",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "Desteldonk-Dorp is een klein, landelijk dorpje aan de noordoostelijke rand van Gent. Met slechts 960 inwoners op een uitgestrekt gebied vind je hier de rust en ruimte die je in de stedelijke wijken van Gent niet zult vinden. De lage bevolkingsdichtheid van 168 inwoners per vierkante kilometer betekent dat je hier letterlijk ademruimte hebt — praktisch voor wie graag lange wandelingen maakt en het drukke stadsleven achter zich wil laten.\n\nMaar die rust komt met een keerzijde: Desteldonk-Dorp heeft vrijwel geen lokale voorzieningen. Je vindt hier geen supermarkt, geen dierenarts, geen dierenwinkel en geen officiële hondenspeelweide. Voor dagelijkse boodschappen, medische zorg voor je viervoeter of gespecialiseerde benodigdheden moet je uitwijken naar aangrenzende wijken of het centrum van Gent. De dichtstbijzijnde dierenarts ligt in Lochristi, op 52 minuten te voet — wat betekent dat je voor routinecontroles of spoedgevallen een auto of fiets nodig hebt.\n\nWat Desteldonk-Dorp wél biedt, is ongeëvenaarde toegang tot buitenruimte. De wijk ligt ingebed in groene landbouwgronden en open velden, waardoor elke wandeling een verkenning van ongerepte natuur kan zijn. Je hoeft je niet te beperken tot ingerichte hondenparken — hier is vrijwel elke route een groene route. Voor wie graag lange, rustige wandelingen maakt en de voorkeur geeft aan stilte boven stedelijk gemak, is dit een unieke plek.\n\nDe afwezigheid van commerciële voorzieningen betekent ook dat je moet plannen. Hondenvoer en benodigdheden bestel je online of je haalt ze op in het centrum van Gent. Voor dierenartszorg is de praktijk WelloPet in Lochristi de dichtstbijzijnde optie, maar je bent aangewezen op mobiliteit. De 22 bushaltes in de wijk bieden wel verbindingen naar Gent en omliggende kernen, wat handig is als je niet altijd de auto wilt nemen.\n\nDesteldonk-Dorp is een wijk voor wie bewust kiest voor dorpsleven. Niet voor wie gemak en nabijheid van voorzieningen prioriteit geeft, maar wel voor wie rust, ruimte en groene omgeving belangrijker vindt. Voor wie met een viervoeter woont betekent dat vrijheid in de dagelijkse routine, maar ook accepteren dat je voor bijna alles — van voer tot dierenarts tot sociale contacten met andere baasjes — buiten de wijk moet. Het is een keuze die past bij mensen met een auto, een voorkeur voor landelijke stilte, en de bereidheid om een eindje te rijden voor praktische zaken.\n\nEen typisch voordeel van zo'n kleine gemeenschap is het sterke buurtgevoel. Hier kent men elkaar, en je zult sneller in gesprek komen met medebewoners dan in dichtbevolkte wijken. De ontmoetingen die je hebt zijn vaak persoonlijker, al kom je minder andere viervoeters tegen tijdens wandelingen.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-leaf",
+      "icon": "leaf",
       "title": "Groene ruimte",
       "distance": "Overal",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Onbeperkte wandelroutes",
       "detail": "Ingebed in landbouwgronden"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "52 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 opties in Lochristi",
       "detail": "WelloPet en De Zaffelbeek"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "19 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 park in de omgeving",
       "detail": "Onbenoemde groenzone"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "22 bushaltes",
       "detail": "Verbindingen naar Gent"
     }
@@ -73,28 +73,28 @@
     "intro": "De dichtstbijzijnde dierenartsen bevinden zich in Lochristi, op ongeveer 52 tot 53 minuten wandelen (of 10-12 minuten met de auto). WelloPet en De Zaffelbeek zijn de twee opties in de omgeving. Voor routinecontroles kun je deze afstand nog plannen, maar voor spoedgevallen is het essentieel dat je een auto hebt of snel vervoer kunt regelen. De afstand maakt Desteldonk-Dorp minder geschikt voor wie geen eigen vervoer heeft.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "WelloPet",
         "street": "Bosdreef",
         "streetNumber": "1D",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "52 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.097247,
           "lon": 3.8390069
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Zaffelbeek",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "53 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1324189,
           "lon": 3.8623004

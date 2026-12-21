@@ -9,15 +9,15 @@
   "labels": [
     {
       "text": "Centraal gelegen",
-      "icon": "fa-regular fa-location-dot"
+      "icon": "map-pin"
     },
     {
       "text": "Veel parken",
-      "icon": "fa-regular fa-trees"
+      "icon": "trees"
     },
     {
       "text": "Hechte gemeenschap",
-      "icon": "fa-regular fa-people-group"
+      "icon": "users-round"
     }
   ],
   "intro": "Macharius-Heirnis is het beste van twee werelden: een dichtbevolkte stadsbuurt met een verrassende hoeveelheid groen en water, en dat op steenworp van het Gentse centrum. De wijk bestaat uit drie delen — Macharius, Heirnis en de Visserij — gescheiden door de Kasteellaan, maar verbonden door een hechte gemeenschap en maar liefst 10 parken binnen wandelafstand.\n\nWat deze buurt bijzonder maakt, is hoe groen en ruimte naadloos samenvloeien in een stedelijke omgeving. Het Koningin Astridpark en Rommelwaterpark liggen letterlijk om de hoek (respectievelijk 34 en 54 meter van het wijkcentrum), terwijl grotere parken zoals het Coyendanspark, Bijgaardepark en Visserijpark binnen enkele minuten lopen bereikbaar zijn. Voor baasjes betekent dit: elke ochtend een andere wandelroute, zonder ooit de wijk uit te moeten.\n\nHoewel de wijk zelf geen dierenarts, dierenwinkel of hondenspeelweide heeft, liggen deze voorzieningen uitzonderlijk dichtbij in de naburige wijken: Tom & Co in Dampoort op 5 minuten wandelen, een dierenarts in de Binnenstad op 7 minuten, en een hondenspeelweide in Dampoort op 9 minuten. De combinatie van nabijheid tot het centrum, voorzieningen op loopafstand en een overvloed aan groen maakt deze wijk ideaal voor baasjes die het stadsleven willen combineren met de ruimte en rust die hun hond nodig heeft.",
@@ -28,47 +28,47 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "9 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Hondenspeelweide in naburig Dampoort",
       "detail": "Ongeveer 680 meter"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "7 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dierenarts in naburige Binnenstad",
       "detail": "Ongeveer 590 meter"
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "5 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co in naburig Dampoort",
       "detail": "Ongeveer 380 meter"
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "1 min",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Uitzonderlijk veel parken letterlijk om de hoek",
       "detail": "10 parken, dichtstbijzijnde op 34 meter"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "4 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Uitstekende verbindingen met stad en regio",
       "detail": "Meestal binnen 300 meter"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -84,9 +84,9 @@
     "parks": [
       {
         "name": "Dog Park near Evarist De Buckstraat",
-        "icon": "fa-solid fa-bench-tree",
+        "icon": "trees",
         "distance": "9 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.054479,
           "lon": 3.746365
@@ -94,15 +94,15 @@
         "features": [
           {
             "text": "Volledig omheind terrein",
-            "icon": "fa-regular fa-shield-check"
+            "icon": "shield-check"
           },
           {
             "text": "Los lopen toegestaan",
-            "icon": "fa-regular fa-dog-leashed"
+            "icon": "dog"
           },
           {
             "text": "Open van zonsopgang tot zonsondergang",
-            "icon": "fa-regular fa-clock"
+            "icon": "clock"
           }
         ]
       }
@@ -112,14 +112,14 @@
     "intro": "Hoewel Macharius-Heirnis zelf geen dierenarts heeft, ligt de dichtstbijzijnde praktijk in de naburige Binnenstad op slechts 7 minuten wandelen. Deze nabijheid is ideaal voor regelmatige controles en geeft rust bij spoedgevallen — je bent binnen 10 minuten ter plaatse, zelfs te voet.",
     "practices": [
       {
-        "icon": "fa-solid fa-house-medical",
+        "icon": "house-plus",
         "name": "J. Van den Daele",
         "street": "Graaf van Vlaanderenplein",
         "streetNumber": "30",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "7 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.046863,
           "lon": 3.732836
@@ -131,14 +131,14 @@
     "intro": "Hoewel Macharius-Heirnis zelf geen dierenwinkel heeft, ligt Tom & Co in het naburige Dampoort op slechts 5 minuten wandelen. Ideaal voor spontane aankopen of als je vergeten bent voeding te bestellen — je loopt er even naartoe tijdens je ochtendwandeling.",
     "stores": [
       {
-        "icon": "fa-solid fa-store",
+        "icon": "store",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "5 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.052916,
           "lon": 3.742646

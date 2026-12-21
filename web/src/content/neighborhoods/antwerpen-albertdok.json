@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Industrieel",
-      "icon": "fa-solid fa-industry"
+      "icon": "factory"
     },
     {
       "text": "Havengebied",
-      "icon": "fa-solid fa-water"
+      "icon": "waves-horizontal"
     },
     {
       "text": "Zeer dunbevolkt",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "Albertdok is een uitgestrekt industrieel havengebied in Antwerpen met slechts 125 inwoners, verspreid over een gebied van meer dan 40 vierkante kilometer. Dit is geen traditionele woonwijk, maar eerder een werkzone met containerterminals, dokken en industriële infrastructuur. De realiteit voor wie hier zou willen wonen met een hond: dit is praktisch gezien niet de plek waar je zoekt.\n\nMet een bevolkingsdichtheid van amper 3 inwoners per vierkante kilometer is dit een van de dunstbevolkte zones in Vlaanderen. De woonfunctie is minimaal. Er zijn geen hondenparken binnen de wijk zelf, geen dierenartsen, geen dierenwinkels, en zelfs basale voorzieningen als supermarkten ontbreken vrijwel volledig. De dichtstbijzijnde dierenarts ligt op bijna een uur wandelen in Stabroek. Voor de dagelijkse behoeften van je viervoeter moet je dus altijd de wijk uit — een auto is geen luxe maar noodzaak.\n\nWat Albertdok wél biedt is rust en ruimte, maar dan wel in de vorm van industriële openheid. Er zijn enkele recreatiegebieden aan de randen van de zone — het dichtstbijzijnde hondenpark ligt op 24 minuten wandelen, en parken zoals Rozemaaipark en Hagelkruispark zijn bereikbaar op ongeveer 45 minuten te voet. Deze afstanden maken dagelijkse wandelingen zonder auto praktisch onhaalbaar.\n\nDe infrastructuur is gericht op vrachtverkeer en havenactiviteiten. Je vindt hier wel 63 bushaltes, wat toegang geeft tot Antwerpen-centrum en omliggende gemeenten zoals Stabroek en Kapellen, waar wél normale woonvoorzieningen zijn. Maar als je hier woont, ben je volledig afhankelijk van eigen vervoer voor alles wat met je hond te maken heeft.\n\nDeze wijk is alleen geschikt voor wie heel specifieke redenen heeft om hier te wonen — misschien werk in de haven, of een zeer specifieke woonsituatie. Voor gezinnen met honden, of eigenlijk voor regulier dagelijks leven in het algemeen, is dit geen praktische optie. De afwezigheid van groenvoorzieningen binnen redelijke loopafstand, gecombineerd met het industriële karakter, maakt wonen met een hond hier uitdagend tot onpraktisch.\n\nAls je toch om welke reden dan ook in deze zone woont, zul je creativiteit moeten tonen. Denk aan regelmatige ritten naar naburige wijken voor uitlaatmogelijkheden, een auto als noodzaak, en goed vooruit plannen voor dierenarts bezoeken en voorraden. De mediaanhuizenprijs van €353.000 voor Antwerpen geeft wel aan dat wonen in deze stad betaalbaar kan zijn, maar specifiek in Albertdok is het woningaanbod verwaarloosbaar.\n\nKort samengevat: Albertdok is geen woonwijk in traditionele zin. Voor wie op zoek is naar een fijne plek om met een hond te wonen, kijk dan naar de vele andere wijken in Antwerpen die wél de voorzieningen, het groen en de leefbaarheid bieden die je zoekt.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "24 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen hondenpark in de wijk",
       "detail": "Dichtstbijzijnde op 24 min in buurgemeente"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "57 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen dierenarts in de wijk",
       "detail": "Dichtstbijzijnde in Stabroek op 57 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "78 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen dierenwinkel in de wijk",
       "detail": "KATshop in centrum op 78 min"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "45 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen parken in de wijk zelf",
       "detail": "Rozemaaipark op 45 min"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Variabel",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "63 bushaltes in havenzone",
       "detail": "Verbindingen naar Antwerpen en randgemeenten"
     }
@@ -77,10 +77,10 @@
     "intro": "In Albertdok zelf is geen enkele hondenspeelweide of hondenpark aanwezig. Het dichtstbijzijnde is de Kringgroep Duitse Herder Club op 24 minuten wandelen, gevolgd door Hondenpark Bospolder op 39 minuten. Deze afstanden maken dagelijkse uitlaatmogelijkheden zonder eigen vervoer praktisch onhaalbaar — je bent aangewezen op improvisatie of ritten naar naburige wijken voor fatsoenlijke wandelmogelijkheden.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Kringgroep 01 Duitse Herder Club",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2811992,
           "lon": 4.3879839
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Bospolder",
         "distance": "39 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2829432,
           "lon": 4.4055043
@@ -99,11 +99,11 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Gemengde ondergrond",
-            "icon": "fa-solid fa-layer-group"
+            "icon": "layers"
           }
         ]
       }
@@ -113,56 +113,56 @@
     "intro": "Er is geen dierenartspraktijk in Albertdok. De dichtstbijzijnde optie is Animal Care Center in Stabroek op 57 minuten wandelen — praktisch gezien alleen bereikbaar met de auto. Voor spoedgevallen betekent deze afstand een belangrijk risico en een groot nadeel van deze locatie.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Animal Care Center",
         "street": "Antwerpse Steenweg",
         "streetNumber": "152",
         "municipality": "Stabroek",
         "postalCode": "2940",
         "distance": "57 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.3023812,
           "lon": 4.4101635
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts DAS",
         "street": "Nassaustraat",
         "streetNumber": "18A",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "69 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.230521,
           "lon": 4.4050374
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk D. Buschman",
         "street": "Parijseweg",
         "streetNumber": "26",
         "municipality": "Kapellen",
         "postalCode": "2950",
         "distance": "72 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.3183681,
           "lon": 4.4042426
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Van Dyck",
         "street": "Abtsdreef",
         "streetNumber": "92",
         "municipality": "Stabroek",
         "postalCode": "2940",
         "distance": "91 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.3380902,
           "lon": 4.3543678
@@ -174,56 +174,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. De dichtstbijzijnde, KATshop in het Antwerpse stadscentrum, ligt op 78 minuten wandelen. Tom & Co in Stabroek is een alternatief op 80 minuten. Voor regelmatige voorraden zul je moeten rekenen op online levering of ritten met de auto — dagelijkse boodschappen voor je hond doe je hier niet ter plaatse.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "KATshop",
         "street": "Lange Koepoortstraat",
         "streetNumber": "54",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "78 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2221272,
           "lon": 4.4022574
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Laageind",
         "streetNumber": "3 A",
         "municipality": "Stabroek",
         "postalCode": "2940",
         "distance": "80 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.3304126,
           "lon": 4.362186
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Schrijnwerkersstraat",
         "streetNumber": "19",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "84 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2176989,
           "lon": 4.4038982
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "92 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113

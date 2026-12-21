@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 interface Props {
   label: string;
   value: number | string;
@@ -34,7 +35,7 @@ function formatValue(val: number | string, unit: string): string {
     {
       icon && (
         <div class="statistic-icon">
-          <i class={icon} />
+          <Icon name={icon} />
         </div>
       )
     }

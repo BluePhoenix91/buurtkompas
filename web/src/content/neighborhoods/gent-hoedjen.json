@@ -9,9 +9,9 @@
   "dateAdded": "2026-01-09",
   "inhabitants": 550,
   "labels": [
-    { "text": "Landelijk", "icon": "fa-solid fa-tractor" },
-    { "text": "Rustig", "icon": "fa-solid fa-volume-off" },
-    { "text": "Groene omgeving", "icon": "fa-solid fa-leaf" }
+    { "text": "Landelijk", "icon": "tractor" },
+    { "text": "Rustig", "icon": "volume-off" },
+    { "text": "Groene omgeving", "icon": "leaf" }
   ],
   "intro": "Hoedjen is een van de kleinste wijken van Gent met slechts 550 inwoners, gelegen aan de zuidrand van de stad. Dit is geen wijk waar je op elk straathoek een supermarkt of café vindt — de dichtstbijzijnde voorzieningen liggen in de aangrenzende wijken, en stedelijk gemak is hier ver te zoeken. Wat je wel vindt, is rust, ruimte en een landelijke sfeer die zeldzaam is geworden in Gent. Met een bevolkingsdichtheid van amper 181 inwoners per vierkante kilometer woon je hier bijna als op het platteland, terwijl je toch binnen het Gentse grondgebied blijft.\n\nVoor wie een hond heeft, biedt Hoedjen een dubbelzinnig plaatje. Het groene karakter en de lage bebouwingsdichtheid zorgen ervoor dat je voldoende ruimte hebt voor wandelingen in de buurt. Met 3 parken binnen handbereik, waarvan het dichtstbijzijnde op nog geen 4 minuten wandelen ligt, heb je genoeg opties om je dagelijkse rondes te variëren. Predikherenhof en Park de Ghellinck d'Elsegem liggen ook op wandelafstand en bieden schaduwrijke paadjes voor warme dagen. Maar een officiële hondenspeelweide vind je niet in de wijk zelf — de dichtstbijzijnde ligt op 27 minuten lopen in De Pinte, en dat is voor de meeste baasjes te ver voor een spontane uitlaatronde.\n\nOok op het vlak van praktische voorzieningen moet je rekening houden met afstanden. Er zijn geen supermarkten in Hoedjen zelf, en de dichtstbijzijnde dierenwinkel ligt op een uur wandelen. Voor voer en speelgoed reken je dus op de auto of bestel je online. Wat betreft veterinaire zorg zit je iets beter: er zijn vier dierenartsen binnen een straal van 17 tot 24 minuten te voet, waaronder AnimaPlus in De Pinte op 17 minuten en Dierenartspraktijk Thas op 21 minuten. Dat is haalbaar voor reguliere controles, maar voor spoedgevallen wil je waarschijnlijk toch een auto bij de hand hebben.\n\nOpenbaar vervoer is beperkt tot 3 bushaltes in de wijk, geen treinstation in de buurt. Mobiliteit betekent hier vooral: fiets of auto. Als je dagelijks naar het Gentse centrum moet voor werk, kan dat een uitdaging zijn. Maar als je juist op zoek bent naar een rustige thuisbasis buiten de drukte, en je hebt een auto of fiets om de afstanden te overbruggen, dan biedt Hoedjen een zeldzaam stukje groen en ruimte binnen de stadsgrenzen.\n\nDeze wijk is iets voor jou als je rust en ruimte belangrijker vindt dan gemak en bereikbaarheid. Voor jonge gezinnen met kleine kinderen kan de afwezigheid van scholen en winkels lastig zijn. Voor baasjes die van lange wandelingen houden en niet dagelijks naar een hondenspeelweide hoeven, kan het landelijke karakter juist een pluspunt zijn. Je moet wel rekening houden met het feit dat je voor bijna alles — van boodschappen tot spoedeisende dierenartszorg — afhankelijk bent van vervoer. Hoedjen vraagt een bepaalde zelfstandigheid en voorbereiding, maar geeft daar rust en groen voor terug.",
   "coordinates": {
@@ -21,34 +21,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-leaf",
+      "icon": "leaf",
       "title": "Parken",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 parken in de buurt",
       "detail": "Dichtstbijzijnde op 4 minuten"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 praktijken binnen bereik",
       "detail": "AnimaPlus op 17 minuten"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "27 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde in De Pinte",
       "detail": "Geen speelweide in wijk zelf"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "60 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 winkels op afstand",
       "detail": "Auto of online bestellen"
     }
@@ -60,10 +60,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet in Hoedjen zelf. De dichtstbijzijnde omheinde speelweide ligt in De Pinte op 27 minuten wandelen, waar je hond vrij kan rondlopen. Dat is voor een dagelijkse uitlaatronde te ver, maar de 3 parken in de buurt — waarvan het dichtstbijzijnde op 4 minuten ligt — bieden voldoende alternatieven voor losse wandelingen en speeltijd. Het landelijke karakter van de wijk zorgt voor rustige straten met weinig verkeer, wat het uitlaten ook buiten de parken aangenaam en veilig maakt.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide De Pinte",
         "distance": "27 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9889069,
           "lon": 3.675231
@@ -71,16 +71,16 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Sint-Denijs-Westrem",
         "distance": "28 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0152033,
           "lon": 3.6622439
         },
         "features": [
-          { "text": "Omheind terrein", "icon": "fa-solid fa-fence" }
+          { "text": "Omheind terrein", "icon": "fence" }
         ]
       }
     ]
@@ -89,56 +89,56 @@
     "intro": "Voor veterinaire zorg zijn er vier dierenartsen binnen 17 tot 24 minuten te voet — een goede dekking voor een kleine wijk. AnimaPlus in De Pinte is het dichtst bij op 17 minuten, gevolgd door Dierenartspraktijk Thas op 21 minuten. Voor reguliere controles en vaccinaties is dat goed haalbaar te voet. Voor spoedgevallen of late avonduren is het wel handig om vervoer bij de hand te hebben, gezien de afstanden.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AnimaPlus",
         "street": "Grote Steenweg",
         "streetNumber": "15-17",
         "municipality": "De Pinte",
         "postalCode": "9840",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9947067,
           "lon": 3.6840865
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartspraktijk Thas",
         "street": "Heerweg-Zuid",
         "streetNumber": "9",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0025368,
           "lon": 3.7139738
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Jana Meyers",
         "street": "Kortrijksesteenweg",
         "streetNumber": "1132",
         "municipality": "Gent",
         "postalCode": "9051",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0188576,
           "lon": 3.6745676
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Marty",
         "street": "Heerweg-Noord",
         "streetNumber": "88",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0066818,
           "lon": 3.7173101

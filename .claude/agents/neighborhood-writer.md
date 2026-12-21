@@ -20,7 +20,7 @@ Also read these reference files:
 - `agents/writer/output-schema.json` — JSON schema for validation
 - `agents/writer/references/content-guidelines.md` — Tone and anti-patterns
 - `agents/writer/references/transformation-rules.md` — Data transformation logic
-- `agents/writer/references/icon-mappings.json` — FontAwesome 6 icons
+- `agents/writer/references/icon-mappings.json` — Lucide icon names
 - `agents/shared/terminology.json` — Required Dutch vocabulary (baasjes, hondenspeelweide)
 - `agents/shared/character-limits.json` — Word/character targets
 

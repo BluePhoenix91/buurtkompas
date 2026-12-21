@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Compact",
-      "icon": "fa-solid fa-building"
+      "icon": "building"
     }
   ],
   "intro": "Cruyslei is een compacte stadswijk in Antwerpen-Berchem, vlak bij de Singel en de Ring. Met 6970 inwoners op een beperkt oppervlak is dit een druk bewoonde wijk met voornamelijk appartementen en rijtjeshuizen. De ligging is praktisch: 11 bushaltes zorgen voor goede openbare vervoersverbindingen naar het centrum en de stadsrand, en voorzieningen liggen op loopafstand in de omliggende wijken.\n\nDe wijk heeft weinig eigen voorzieningen — geen supermarkten in overvloed, geen dierenarts of dierenwinkel in de wijk zelf. Dat maakt het leven hier meer afhankelijk van de omliggende wijken. Voor je dagelijkse wandeling vind je één park in de wijk, maar de groene ruimte is beperkt. De dichtstbijzijnde hondenspeelweide ligt op 10 minuten wandelen, net buiten de wijk. Dat betekent dat je voor het uitlaten regelmatig de wijk uit moet.\n\nWat Cruyslei wél biedt, is betaalbaarheid ten opzichte van andere stadswwijken in Antwerpen. Met een mediane huisprijs van €353.000 is het toegankelijker dan het centrum, al is de bebouwing dicht op elkaar. De wijk heeft geen historisch karakter of bijzondere architectuur — het is een functionele woonwijk zonder veel franje.\n\nVoor wie een viervoeter heeft betekent dit dat je moet kiezen: compacte stedelijke woonruimte met goede mobiliteit, maar beperkte groene uitlooproutes in de wijk zelf. Als je dagelijks wilt wandelen in een park of hondenspeelweide, moet je bereid zijn om 10 tot 15 minuten te lopen. De dichtstbijzijnde dierenarts ligt in aangrenzende wijken, op 9 minuten te voet. Voor spoedeisende zorg of een regelmatige controle is dat goed te doen, maar het is niet om de hoek.\n\nDe combinatie van hoge bevolkingsdichtheid en weinig groen maakt Cruyslei minder geschikt voor grote honden die veel bewegingsruimte nodig hebben. Voor kleinere honden of wie gewend is om de wijk te verkennen voor wandelingen, kan het functioneren. Je moet de wijk zien als een praktische uitvalsbasis in de stad, niet als een groene wijk. De omliggende wijken zoals Berchembos en Boekenberg bieden wat Cruyslei zelf niet heeft: meer parken, hondenspeelweiden en voorzieningen.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenspeelweiden in de omgeving",
       "detail": "Dichtstbijzijnde op 10 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "9 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 dierenartsen bereikbaar",
       "detail": "Eddy Janssens op 9 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "9 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co in de wijkomgeving",
       "detail": "Op 9 min lopen"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Direct",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "11 bushaltes in de wijk",
       "detail": "Goed bereikbaar"
     }
@@ -69,10 +69,10 @@
     "intro": "In Cruyslei zelf vind je geen officiële hondenspeelweide. De dichtstbijzijnde ligt op 10 minuten wandelen, net over de wijkgrens. Er zijn 5 hondenparken in de bredere omgeving, waarvan enkele omheind. Met maar één park in de wijk is de groene ruimte beperkt voor de dagelijkse wandeling. Je bent vaak aangewezen op de omliggende wijken zoals Berchembos of Boekenberg voor uitgebreidere uitlooproutes.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide bij de Singel",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2057609,
           "lon": 4.4443902
@@ -80,10 +80,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde hondenweide Berchem",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2011308,
           "lon": 4.4382762
@@ -91,15 +91,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Borsbeek",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1941136,
           "lon": 4.4335803
@@ -107,10 +107,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde weide Mortsel",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1882027,
           "lon": 4.4429007
@@ -118,7 +118,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -128,56 +128,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Eddy Janssens aan de Generaal Eisenhowerlei, op 9 minuten wandelen. Valérie Monster en AniCura liggen op respectievelijk 11 en 14 minuten. Voor spoedeisende zorg of controles ben je dus afhankelijk van de omliggende wijken, maar de afstanden zijn goed te doen.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Eddy Janssens",
         "street": "Generaal Eisenhowerlei",
         "streetNumber": "291",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "9 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1930795,
           "lon": 4.4461398
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Valérie Monster",
         "street": "Eduard van Steenbergenlaan",
         "streetNumber": "16",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1957937,
           "lon": 4.461436
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr A.m. Laevers",
         "street": "Deurnestraat",
         "streetNumber": "211",
         "municipality": "Mortsel",
         "postalCode": "2640",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1828857,
           "lon": 4.4479438
@@ -189,56 +189,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk, maar Tom & Co aan de Diksmuidelaan is op 9 minuten te voet. Voor een basisassortiment zijn er supermarkten in de wijkomgeving, hoewel het aanbod beperkt is vergeleken met grotere winkels. Voor uitgebreid dierenvoer of speciaal speelgoed moet je naar Tom & Co of verder richting andere wijken.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Diksmuidelaan",
         "streetNumber": "79-83",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "9 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Petpret",
         "street": "Prins Boudewijnlaan",
         "streetNumber": "120",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "39 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1763914,
           "lon": 4.4243879
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "41 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Ter Heydelaan",
         "streetNumber": "235",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "44 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2283151,
           "lon": 4.4684619

@@ -24,7 +24,7 @@ public class LabelRule
     public required string LabelText { get; set; }
 
     /// <summary>
-    /// Icon CSS class for the label (e.g., "fa-solid fa-leaf").
+    /// Lucide icon name for the label (e.g., "leaf").
     /// </summary>
     public required string LabelIcon { get; set; }
 

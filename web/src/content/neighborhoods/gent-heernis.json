@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Groene wijk",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     }
   ],
   "intro": "Heernis is een compacte stadswijk in het noordoosten van Gent, vlak bij het centrum maar met een rustigere, residentiële sfeer. Met ruim voldoende parken binnen een paar minuten wandelen en goede openbaar vervoer verbindingen combineer je hier stedelijk gemak met voldoende groene ademruimte voor je dagelijkse routine.\n\nWat Heernis kenmerkt is de mix van rust en bereikbaarheid. Je woont hier tussen parken als het Koningin Astridpark en het Rommelwaterpark, beide praktisch om de hoek. Voor een langere wandeling zijn er meerdere groene plekken binnen handbereik, en de wijk voelt daardoor ruimer dan je op basis van het inwoneraantal zou verwachten. De buurten zijn rustig, met vooral woningen en weinig doorgaand verkverkeer.\n\nVoor dagelijkse wandelingen biedt Heernis een fijne thuisbasis. Er zijn een paar hondenspeelweiden in de wijk — de dichtstbijzijnde ligt op 8 minuten wandelen — en de vele parken zorgen voor voldoende afwisseling in je wandelroutine. Een gespecialiseerde dierenwinkel vind je op 4 minuten te voet, wat het dagelijks verzorgen praktisch maakt. Voor veterinaire zorg liggen meerdere praktijken binnen bereik, met de dichtstbijzijnde op 7 minuten wandelen.\n\nEen eerlijke afweging: Heernis is een rustige wijk, maar dat betekent ook dat het winkelaanbod beperkt is. Je vindt hier geen uitgebreid winkelgebied — voor grotere boodschappen of specialistische winkels vind je op 10 minuten met de bus het centrum of nabijgelegen wijken. De goede bereikbaarheid met voldoende busverbindingen en het centrum op fietsafstand maakt dit geen probleem.\n\nDe bevolkingsdichtheid ligt met 9695 inwoners per vierkante kilometer aan de hoge kant voor Gent, wat betekent dat je hier dichter op je buren woont dan in meer residentiële buitenwijken. Dat is geen probleem als je houdt van een levendige sfeer en het gemak van een stadswijk, maar als je ruimte en stilte zoekt zijn er elders rustiger alternatieven.\n\nVoor wie is Heernis geschikt? Als je op zoek bent naar een stadswijk met voldoende groen, goede bereikbaarheid en een rustig karakter, dan vind je hier een fijne thuisbasis. Als je houdt van korte wandelingen in de wijk en de optie om met de bus snel naar het centrum te gaan, zul je je hier thuis voelen. De combinatie van nabijheid tot het centrum en de groene plekken maakt het een praktische keuze voor mensen die stedelijk gemak willen zonder de drukte van het historische centrum.\n\nHeernis past minder goed bij je als je een autovrije, uitgestrekte wijk zoekt met veel winkelvoorzieningen in de directe omgeving. Ook als je veel waarde hecht aan een grote hondenspeelweide vlakbij huis, zijn er wijken in Gent met meer aangewezen hondenplekken binnen de wijk zelf. Maar als je houdt van een rustige, goed bereikbare wijk met voldoende groen, dan is Heernis zeker het overwegen waard.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 speelweiden in de wijk",
       "detail": "Dichtstbijzijnde omheind"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 gespecialiseerde winkel",
       "detail": "Tom & Co op wandelafstand"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere praktijken bereikbaar",
       "detail": "5 opties binnen 20 min"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Ruim voldoende groene ruimte",
       "detail": "7 parken binnen wandelafstand"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Goede OV-bereikbaarheid",
       "detail": "Meerdere bushaltes nabij"
     }
@@ -81,10 +81,10 @@
     "intro": "Met een paar hondenspeelweiden in de omgeving heb je in Heernis toegang tot omheinde ruimte voor je viervoeter. De dichtstbijzijnde speelweide ligt op 8 minuten wandelen en is omheind, wat handig is voor vrij spel en socialisatie. Daarnaast zijn er ruim voldoende algemene parken in de wijk waar je voor de dagelijkse wandeling terechtkan.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (omheind)",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0544861,
           "lon": 3.7463636
@@ -92,15 +92,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "9 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0554521,
           "lon": 3.7463015
@@ -113,56 +113,56 @@
     "intro": "Voor veterinaire zorg heb je in Heernis meerdere opties binnen bereik. De dichtstbijzijnde praktijk ligt op 7 minuten wandelen, en in totaal zijn er vijf praktijken binnen 20 minuten te bereiken. Of het nu gaat om een jaarlijkse controle of een spoedgeval, je hebt voldoende keuze in de omgeving.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Dr. Sofie Breugelmans",
         "street": "Adolf Baeyensstraat",
         "streetNumber": "147",
         "municipality": "Sint-Amandsberg",
         "postalCode": "9040",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0519339,
           "lon": 3.7479351
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "J. Van den Daele",
         "street": "Graaf van Vlaanderenplein",
         "streetNumber": "30",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0468627,
           "lon": 3.7328363
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Herbots",
         "street": "Brusselsesteenweg",
         "streetNumber": "35",
         "municipality": "Gent",
         "postalCode": "9050",
         "distance": "13 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0410057,
           "lon": 3.7425297
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Sofie Breugelmans",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0523672,
           "lon": 3.7550973
@@ -174,14 +174,14 @@
     "intro": "Een gespecialiseerde dierenwinkel ligt praktisch om de hoek, op slechts 4 minuten wandelen. Dat maakt het gemakkelijk om snel even voer, speelgoed of andere benodigdheden te halen. Voor een groter assortiment of specifieke merken zijn er ook meerdere supermarkten in de wijk met een basisaanbod voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457

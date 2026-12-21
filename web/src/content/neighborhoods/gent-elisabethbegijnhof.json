@@ -9,15 +9,15 @@
   "labels": [
     {
       "text": "UNESCO Erfgoed",
-      "icon": "fa-regular fa-landmark"
+      "icon": "landmark"
     },
     {
       "text": "Dichtbij centrum",
-      "icon": "fa-regular fa-location-dot"
+      "icon": "map-pin"
     },
     {
       "text": "Historisch karakter",
-      "icon": "fa-regular fa-monument"
+      "icon": "landmark"
     }
   ],
   "intro": "Elisabethbegijnhof - Prinsenhof is een wijk met twee gezichten: UNESCO-erfgoed met historische pracht enerzijds, dichtbebouwde studentenbuurt met weinig groen anderzijds. Het Oud Begijnhof Sint-Elisabeth — gesticht door Gravin Johanna van Constantinopel — geeft de wijk zijn unieke karakter, met begijnhuisjes, een 13e-eeuwse kerk en een monument van Georges Minne. Maar de nabijheid tot het stadscentrum en de vele studenten zorgen ook voor geluidsoverlast en drukte.\n\nVoor hondenbaasjes is deze wijk een paradox. Er liggen maar liefst 7 parken binnen de wijk — waarvan het Begijnhofdriespark letterlijk om de hoek (35 meter van het wijkcentrum) — maar bewoners geven aan dat er onvoldoende toegankelijk groen is. De parken zijn klein, verborgen tussen de dichte bebouwing, en vaak meer decoratief dan functioneel voor hondenuitlaatplekken. Het Begijnhofdriespark met het Rodenbachmonument is het meest zichtbare groene hart, maar echte wandelruimte vind je eerder buiten de wijk.\n\nWat betreft hondenvoorzieningen: één dierenarts binnen de wijk (Heughebaert Anne, op 6 minuten wandelen), maar geen dierenwinkel of hondenspeelweide. Voor Tom & Co en een hondenspeelweide moet je naar naburige wijken (Watersportbaan-Ekkergem en Brugse Poort, beiden op 10-11 minuten wandelen). Deze wijk is ideaal voor wie houdt van historisch erfgoed, centraal wonen en een dierenarts dichtbij — en minder geschikt voor wie zoekt naar ruime groene wandelgebieden of een rustige buurt zonder geluidsoverlast.",
@@ -28,47 +28,47 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "11 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Hondenspeelweide in naburige Brugse Poort",
       "detail": "Ongeveer 840 meter"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "6 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Één dierenarts in de wijk zelf",
       "detail": "Ongeveer 515 meter"
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "10 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co in naburige Watersportbaan-Ekkergem",
       "detail": "Ongeveer 815 meter"
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "1 min",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "7 parken, maar beperkt toegankelijk groen",
       "detail": "Begijnhofdriespark op 35 meter"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Goede verbindingen door nabijheid centrum",
       "detail": "Meestal binnen 200 meter"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -87,14 +87,14 @@
     "intro": "In Elisabethbegijnhof - Prinsenhof is één dierenartsenpraktijk beschikbaar: Heughebaert Anne op de Recollettenlaan, op slechts 6 minuten wandelen. Deze nabijheid is ideaal voor regelmatige controles en geeft rust bij spoedgevallen — je bent snel ter plaatse, zelfs te voet.",
     "practices": [
       {
-        "icon": "fa-solid fa-house-medical",
+        "icon": "house-plus",
         "name": "Heughebaert Anne",
         "street": "Recollettenlaan",
         "streetNumber": "18",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "6 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.049784,
           "lon": 3.719543

@@ -9,15 +9,15 @@
   "labels": [
     {
       "text": "Veel parken",
-      "icon": "fa-regular fa-trees"
+      "icon": "trees"
     },
     {
       "text": "Waterrijk",
-      "icon": "fa-regular fa-water"
+      "icon": "waves-horizontal"
     },
     {
       "text": "Divers",
-      "icon": "fa-regular fa-people-group"
+      "icon": "users-round"
     }
   ],
   "intro": "Sluizeken-Tolhuis-Ham is een 19de-eeuwse gordelwijk die aan drie kanten door water wordt omringd: het Tolhuisdok en de Blaisantvest in het noorden, het Handelsdok in het oosten, en de Leie in het zuiden. Dit maakt de buurt ideaal voor baasjes die van waterkanten houden — je wandelt langs rustige kades en historische havenstructuren. Met vijftien parken binnen de wijk heb je als baasje eindeloos veel keuze voor korte en lange wandelingen. Het Tolhuispark, Vogelenzangpark en Van Crombrugghepark liggen allemaal op een paar minuten lopen.\n\nWat Sluizeken-Tolhuis-Ham bijzonder maakt, is het superdiverse karakter: de Sleepstraat staat bekend als dé Turkse straat van Gent, met talrijke Turkse restaurants, groenten- en fruitwinkels en stoffenzaken. De buurt verandert snel door nieuwe woonprojecten en culturele initiatieven, wat zorgt voor een levendige mix van oud en nieuw. Je loopt binnen twee minuten naar je dichtstbijzijnde park, en de hondenspeelweide aan het Neuseplein ligt op zeven minuten wandelen. Wat verder weg ligt: dierenartsen en dierenwinkels zijn er niet in de buurt zelf, waardoor je daarvoor een stuk moet fietsen of de auto moet pakken.\n\nDeze buurt is vooral geschikt voor baasjes die houden van een diverse, levendige woonomgeving met veel groen en water — en minder waarde hechten aan nabijheid van gespecialiseerde hondenvoorzieningen zoals dierenartsen of dierenwinkels.",
@@ -28,47 +28,47 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "7 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Eén beschikbaar op korte wandelafstand",
       "detail": "Meestal binnen 450 meter"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "24 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde praktijk ligt op wandelafstand",
       "detail": "Meestal binnen 1 600 meter"
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "5 mins",
-      "distanceIcon": "fa-regular fa-bicycle",
+      "distanceIcon": "bike",
       "description": "Tom & Co bereikbaar per fiets",
       "detail": "Meestal binnen 1 500 meter"
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "2 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Overvloed aan parken in deze buurt",
       "detail": "Meestal binnen de 200 meter"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "5 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Goed bereikbaar met tram en bus",
       "detail": "Meestal binnen 400 meter"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -84,9 +84,9 @@
     "parks": [
       {
         "name": "Hondenspeelweide Neuseplein",
-        "icon": "fa-solid fa-bench-tree",
+        "icon": "trees",
         "distance": "7 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.066983,
           "lon": 3.726609
@@ -94,15 +94,15 @@
         "features": [
           {
             "text": "Volledig omheind terrein",
-            "icon": "fa-regular fa-shield-check"
+            "icon": "shield-check"
           },
           {
             "text": "Los lopen toegestaan",
-            "icon": "fa-regular fa-dog-leashed"
+            "icon": "dog"
           },
           {
             "text": "Open van zonsopgang tot zonsondergang",
-            "icon": "fa-regular fa-clock"
+            "icon": "clock"
           }
         ]
       }
@@ -113,13 +113,13 @@
     "practices": [
       {
         "name": "Heughebaert Anne",
-        "icon": "fa-solid fa-hospital",
+        "icon": "hospital",
         "street": "Recollettenlei",
         "streetNumber": "18",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "24 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.049784,
           "lon": 3.719543
@@ -132,13 +132,13 @@
     "stores": [
       {
         "name": "Tom & Co",
-        "icon": "fa-solid fa-store",
+        "icon": "store",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "5 mins",
-        "distanceIcon": "fa-regular fa-bicycle",
+        "distanceIcon": "bike",
         "coordinates": {
           "lat": 51.052916,
           "lon": 3.742646

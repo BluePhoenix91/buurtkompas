@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Groene wijk",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig wonen",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     }
   ],
   "intro": "Westveld-Kern is een rustige woonwijk in het noordoosten van Gent, waar je woont tussen groen en toch dicht bij alle voorzieningen. Met 2709 inwoners en een dichtheid van 2356 per vierkante kilometer vind je hier meer lucht dan in het drukke stadscentrum. Het Spellekenspark en Westveldpark liggen praktisch voor je deur, ideaal voor de dagelijkse wandeling.\n\nWat Westveld-Kern kenmerkt, is het karakter van een echte woonwijk. Je vindt hier geen supermarkten of winkels in de wijk zelf, maar die bewuste keuze zorgt wel voor rust en groen. Voor boodschappen of een bezoek aan de dierenarts trek je naar de omliggende wijken, allemaal binnen 20 minuten te voet bereikbaar. Met 8 bushaltes en een treinstation binnen handbereik is de wijk uitstekend ontsloten.\n\nVoor wie een hond heeft, biedt de wijk direct toegang tot drie parken binnen 250 meter — meer dan genoeg voor de ochtend- en avondwandeling. Een officiële hondenspeelweide vind je niet in Westveld-Kern zelf, maar de dichtstbijzijnde omheinde speelplek ligt op 20 minuten wandelen in het naburige gebied. Voor veterinaire zorg zijn er meerdere praktijken binnen 20 minuten, met de dichtstbijzijnde dierenarts Benoît Fiers op 17 minuten.\n\nDe wijk is geschikt voor wie zoekt naar een rustige uitvalsbasis met veel groen, maar geen voorzieningen direct voor de deur nodig heeft. Met de mediane huisprijs van 353.000 euro ligt Westveld-Kern in de middenmoot voor Gentse wijken. Het postcodedistrict 9040 omvat meerdere wijken, dus bij je zoektocht naar een woning filter je best op de exacte straatnaam.\n\nWat je hier krijgt: rust, groen op wandelafstand, en goede bereikbaarheid naar het centrum en alle voorzieningen in de wijk. Wat je mist: winkels en gespecialiseerde voorzieningen binnen de wijk zelf. Als je houdt van een rustige woonomgeving waar je letterlijk tussen de parken woont, en je vindt het geen probleem om voor dagelijkse boodschappen of de dierenarts een kwartier te wandelen, dan is Westveld-Kern een fijne plek. Voor wie juist de bruisende stadsdrukte en alles op loopafstand wil, kijk je beter naar wijken dichter bij het centrum.\n\nEen typische dag in Westveld-Kern begint met een korte wandeling naar het Spellekenspark, amper 100 meter verderop. 's Avonds wissel je af tussen het Westveldpark en het iets verder gelegen Admiraalpark. Voor de weekendwandeling trek je richting Park Rozebroeken of het uitgestrekte Sint-Baafskouter, beide binnen een kwartiertje lopen. De combinatie van nabijgelegen groen en relatieve rust maakt dat je hier een voorspelbare, aangename routine opbouwt zonder dagelijks ver te hoeven lopen.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 parken direct in de wijk",
       "detail": "Spellekenspark op 100m"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "20 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Omheinde speelplek nabij",
       "detail": "Dichtstbijzijnde op 1,8km"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "7 praktijken in de wijk",
       "detail": "Benoît Fiers op 1,4km"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "18 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 winkels in de wijk",
       "detail": "Kippentuin op 1,5km"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "8 bushaltes + 1 station",
       "detail": "Uitstekende ontsluiting"
     }
@@ -77,10 +77,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet in Westveld-Kern zelf. De dichtstbijzijnde omheinde speelweide ligt op 20 minuten wandelen. Voor de dagelijkse uitlaat heb je wel direct toegang tot drie parken binnen 250 meter: het Spellekenspark, Westveldpark en nog een kleinere groene plek. Deze parken bieden voldoende ruimte voor wandelingen, al moet je er rekening mee houden dat honden hier aan de lijn moeten blijven.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde hondenspeelweide",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0585471,
           "lon": 3.7567109
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Omheinde hondenspeelweide",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.072154,
           "lon": 3.7516795
@@ -99,15 +99,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0601233,
           "lon": 3.7509435
@@ -120,56 +120,56 @@
     "intro": "Voor veterinaire zorg trek je buiten de wijk, maar de afstanden blijven beperkt. De dichtstbijzijnde dierenarts, Benoît Fiers, ligt op 17 minuten wandelen. Binnen een straal van 25 minuten vind je 7 verschillende praktijken, waardoor je voldoende keuze hebt voor zowel routine check-ups als spoedgevallen.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Benoît Fiers",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0631388,
           "lon": 3.7569615
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Ch. Barbiers",
         "street": "Waterstraat",
         "streetNumber": "86",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0726377,
           "lon": 3.7555827
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Van de Walle",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0595905,
           "lon": 3.752562
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Tania Maenhout",
         "street": "Hogeweg",
         "streetNumber": "203",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0691142,
           "lon": 3.7489475
@@ -181,28 +181,28 @@
     "intro": "Een dierenwinkel in de wijk zelf vind je niet, maar Kippentuin op de Waterstraat ligt op 18 minuten wandelen. Voor een uitgebreider assortiment zijn er binnen 25 minuten nog twee andere opties, waaronder Aleashop richting Destelbergen. Voor basisspullen kun je ook terecht bij de grotere supermarkten in de omliggende wijken.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Kippentuin",
         "street": "Waterstraat",
         "streetNumber": "207",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0757366,
           "lon": 3.7613707
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aleashop",
         "street": "Dendermondesteenweg",
         "streetNumber": "28",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0515972,
           "lon": 3.7594452

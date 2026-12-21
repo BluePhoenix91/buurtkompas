@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     },
     {
       "text": "Schoolwijk",
-      "icon": "fa-solid fa-school"
+      "icon": "school"
     }
   ],
   "intro": "Astrid Bad is een levendige stadswijk in het oosten van Antwerpen, onderdeel van de grotere Oostwijk. Met ruim 23.000 inwoners op een compacte oppervlakte is dit een van de dichtbevolkte wijken van de stad — je woont hier midden in het stedelijke leven. Het Centraal Station ligt op loopafstand, evenals het Astridplein en de brede winkelstraten van de binnenstad. Voor wie de energie van de stad waardeert en voorzieningen binnen handbereik wil, biedt deze wijk precies dat.\n\nVoor je dagelijkse wandelingen vind je hier een interessante balans. Hoewel de wijk zelf niet overloopt van groenruimte — er is slechts één klein park in het hart van het gebied — liggen meerdere omheinde speelweiden binnen 12 tot 20 minuten te voet. De dichtstbijzijnde omheinde speelplek ligt op 12 minuten en is volledig afgerasterd, geschikt voor een veilige uitlaatsessie. Daarnaast heb je toegang tot vijf verschillende dierenartspraktijken binnen een straal van 14 tot 29 minuten, waaronder gespecialiseerde centra zoals Dierenartsencentrum De Merode en AniCura. Voor dagelijkse benodigdheden zijn er meerdere dierenwinkels op wandelafstand, met De Pauw als dichtstbijzijnde optie op 14 minuten.\n\nDe stedelijke dichtheid brengt wel trade-offs met zich mee. Met bijna 18.000 inwoners per vierkante kilometer merk je dat in het dagelijkse leven: drukke straten, beperkte parkeermogelijkheden en weinig rustige groene ruimtes direct voor de deur. Je wandelroutine vraagt hier wat meer planning — je loopt niet zomaar een uitgestrekt park binnen zoals in de buitenwijken. Maar daar staat tegenover dat je nooit ver hoeft te lopen voor praktische zaken: 5 supermarkten, 9 apotheken en 21 scholen liggen allemaal binnen de wijk. De 30 bushaltes en het nabije treinstation maken dat je makkelijk de stad in of uit komt, ook voor uitstapjes naar grotere parken buiten de wijk.\n\nDeze wijk is praktisch voor wie van stedelijk gemak houdt en niet per se een tuin of groot park voor de deur nodig heeft. Jonge professionals, studenten en gezinnen die mobiliteit waarderen, voelen zich hier thuis. Voor wie met een rustige viervoeter wandelt past dit goed, maar wie een speelse hond heeft die dagelijks moet kunnen rennen, zal vaker de omheinde speelweiden buiten de wijk opzoeken. De mediaanprijs voor een woning ligt op €353.000, vergelijkbaar met andere centraal gelegen wijken in Antwerpen.\n\nWat Astrid Bad kenmerkt is de mix van wonen, werken en leren. De vele scholen geven de wijk een dynamisch karakter, met schoolkinderen op straat tijdens de spitsuren en een jong, divers publiek. De sfeer is informeel en pragmatisch — je groet je buren, maar verwacht geen dorps buurtgevoel. Het is een wijk waar je efficient woont, met alles binnen handbereik en de stad als uitvalsbasis voor werk, vrije tijd en sociale contacten.",
@@ -30,50 +30,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "12 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 omheinde speelweiden",
       "detail": "Dichtstbijzijnde op 12 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 praktijken binnen bereik",
       "detail": "Gespecialiseerde centra"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 winkels binnen bereik",
       "detail": "Vanaf De Pauw op 14 min"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 supermarkten",
       "detail": "Dagelijkse boodschappen"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "30 bushaltes + station",
       "detail": "Uitstekend bereikbaar"
     },
     {
-      "icon": "fa-solid fa-school",
+      "icon": "school",
       "title": "Scholen",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "21 scholen in de wijk",
       "detail": "Gezinsvriendelijk"
     }
@@ -85,10 +85,10 @@
     "intro": "In Astrid Bad zelf vind je geen officiële omheinde speelweide, maar binnen een straal van 12 tot 20 minuten wandelen liggen vijf omheinde speelplekken. De dichtstbijzijnde ligt op 12 minuten lopen en is volledig afgerasterd, wat handig is voor honden die graag vrijuit rennen zonder direct onder toezicht te staan. Alle speelweiden zijn omheind, behalve de verste optie op 20 minuten. Voor een snelle ochtendwandeling loop je dus iets langer dan in wijken met een eigen speelweide, maar de keuze is wel ruim.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Berchem",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2009318,
           "lon": 4.412667
@@ -96,15 +96,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Borgerhout",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2089408,
           "lon": 4.4384917
@@ -112,15 +112,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Berchem-Zuid",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2011308,
           "lon": 4.4382762
@@ -128,15 +128,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Zurenborgwijk",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1949815,
           "lon": 4.4266149
@@ -144,7 +144,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -154,56 +154,56 @@
     "intro": "Voor medische zorg heb je in Astrid Bad meerdere opties binnen wandelafstand. De dichtstbijzijnde dierenartspraktijken liggen op 14 minuten: Dierenartsencentrum De Merode en AniCura, beide gespecialiseerde centra met ruime openingstijden. Verder zijn er nog drie praktijken binnen 16 tot 29 minuten, waaronder Dierenarts Tony De Vries. Voor spoedgevallen is het handig dat je keuze hebt uit meerdere locaties.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsencentrum De Merode",
         "street": "Grotesteenweg",
         "streetNumber": "78",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1975816,
           "lon": 4.4171474
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Tony De Vries",
         "street": "Ballaarstraat",
         "streetNumber": "6",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.204489,
           "lon": 4.404204
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Eddy Janssens",
         "street": "Generaal Eisenhowerlei",
         "streetNumber": "291",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1930795,
           "lon": 4.4461398
@@ -215,56 +215,56 @@
     "intro": "In Astrid Bad zelf is geen gespecialiseerde dierenwinkel gevestigd, maar binnen 14 tot 27 minuten wandelen vind je vijf opties voor voer, snacks en speelgoed. De Pauw op de Oudevaartplaats ligt het dichtst bij (14 minuten), gevolgd door Pawlov (18 minuten) en Tom & Co (20 minuten). Voor dagelijkse basisbenodigdheden hebben ook de supermarkten in de wijk meestal een klein assortiment.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Pawlov",
         "street": "Kasteelpleinstraat",
         "streetNumber": "57",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2100286,
           "lon": 4.402138
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Diksmuidelaan",
         "streetNumber": "79-83",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Schrijnwerkersstraat",
         "streetNumber": "19",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2176989,
           "lon": 4.4038982

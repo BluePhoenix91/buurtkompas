@@ -39,8 +39,8 @@ public class ValueCardBuilderTests
         result.Description.Should().Be("20 parken in de wijk");
         result.Detail.Should().Be("Dichtstbijzijnde op 2 min lopen"); // Parks don't show name
         result.Distance.Should().Be("2 mins");
-        result.DistanceIcon.Should().Be("fa-solid fa-person-walking");
-        result.Icon.Should().Be("fa-solid fa-tree");
+        result.DistanceIcon.Should().Be("person-walking");
+        result.Icon.Should().Be("tree-deciduous");
     }
 
     [Fact]
@@ -151,10 +151,10 @@ public class ValueCardBuilderTests
     #region Travel Mode Tests
 
     [Theory]
-    [InlineData(50, "50m", "fa-solid fa-person-walking")]     // Very close = meters
-    [InlineData(80, "80m", "fa-solid fa-person-walking")]     // Under 100m = meters
-    [InlineData(160, "2 mins", "fa-solid fa-person-walking")] // 2 min walk
-    [InlineData(800, "10 mins", "fa-solid fa-person-walking")] // 10 min walk
+    [InlineData(50, "50m", "person-walking")]     // Very close = meters
+    [InlineData(80, "80m", "person-walking")]     // Under 100m = meters
+    [InlineData(160, "2 mins", "person-walking")] // 2 min walk
+    [InlineData(800, "10 mins", "person-walking")] // 10 min walk
     public async Task BuildAsync_WalkingDistance_FormatsCorrectly(double meters, string expectedDistance, string expectedIcon)
     {
         // Arrange: Park at various distances (all within walking range)
@@ -186,7 +186,7 @@ public class ValueCardBuilderTests
         var result = await _builder.BuildAsync("44021A0", template);
 
         // Assert
-        result.DistanceIcon.Should().Be("fa-solid fa-bicycle");
+        result.DistanceIcon.Should().Be("bike");
         result.Detail.Should().Contain("fietsen");
     }
 
@@ -204,7 +204,7 @@ public class ValueCardBuilderTests
         var result = await _builder.BuildAsync("44021A0", template);
 
         // Assert
-        result.DistanceIcon.Should().Be("fa-solid fa-car");
+        result.DistanceIcon.Should().Be("car");
         result.Detail.Should().Contain("rijden");
     }
 
@@ -226,7 +226,7 @@ public class ValueCardBuilderTests
         // Assert
         result.Description.Should().Be("41 haltes in de wijk");
         result.Detail.Should().Be("Uitstekende verbindingen");
-        result.Icon.Should().Be("fa-solid fa-bus");
+        result.Icon.Should().Be("bus");
         result.Distance.Should().BeEmpty();
         result.DistanceIcon.Should().BeNull();
     }

@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     }
   ],
   "intro": "Bergemeersen is een rustige, residentiële wijk aan de rand van Aalst. Met ruim voldoende groen binnen wandelafstand en een hondenspeelweide op een kwartier lopen combineer je hier een rustige woonomgeving met voldoende mogelijkheden voor je dagelijkse wandelingen. De wijk telt bijna 10.000 inwoners en heeft een gemoedelijk karakter — fijn als je zoekt naar rust zonder de stadse voorzieningen helemaal uit het oog te verliezen.\n\nAls baasje vind je hier een fijn evenwicht. Er zijn enkele parken binnen bereik waar je terecht kunt voor je ochtend- en avondwandeling, waaronder het Zwembadpark op 10 minuten en het Rozekensbos op 12 minuten. Voor een omheinde speelplek rijd je een kwartier wandelen naar de Hondenlosloopzone Bergemeesterstraat, waar je viervoeter veilig vrij kan rondlopen. Een tweede losloopzone ligt op vergelijkbare afstand, al is die niet omheind.\n\nWat je wel moet weten: binnen de wijk zelf zijn geen dierenartsen of dierenwinkels aanwezig. De dichtstbijzijnde praktijk ligt op ruim een halfuur wandelen of een kleine 10 minuten met de auto. Voor routine-afspraken of spoedgevallen moet je dus rekening houden met extra reistijd. Datzelfde geldt voor gespecialiseerde dierenwinkels — de dichtstbijzijnde optie ligt op ruim een halfuur te voet. De meeste supermarkten hebben wel een basisassortiment voor je hond, en dat maakt het dagelijkse gemak een stuk groter.\n\nBergemeersen is geen druk stadscentrum. Met 3.384 inwoners per vierkante kilometer is de dichtheid gemiddeld voor een residentiële wijk. Je hebt hier rust en ruimte, maar je bent ook afhankelijk van nabijgelegen wijken voor specifieke voorzieningen. Voor baasjes die een auto hebben of bereid zijn om af en toe wat verder te wandelen, is dat goed te doen. Voor wie liever alles binnen vijf minuten wil, zal Bergemeersen wat minder praktisch aanvoelen.\n\nDe wijk kent weinig openbaar vervoer — er zijn enkele bushaltes, maar geen treinstation in de buurt. Dat maakt dat je voor een bezoek aan het centrum van Aalst of voor grotere boodschappen vaak de auto zult nemen. Voor wandelingen met je hond is dat geen probleem, maar voor je algemene mobiliteit is het goed om daar rekening mee te houden.\n\nBergemeersen past bij baasjes die op zoek zijn naar rust, groen en ruimte, en die bereid zijn om een stuk te rijden voor bepaalde voorzieningen. Het is minder geschikt als je de voorkeur geeft aan korte loopafstanden naar winkels, dierenartsen en andere dagelijkse diensten. Voor gezinnen met een hond die veel waarde hechten aan een rustige omgeving en voldoende buitenruimte, biedt Bergemeersen een aantrekkelijk alternatief voor drukkere stadswijken.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "16 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 losloopzones in de buurt",
       "detail": "Dichtstbijzijnde op 16 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "37 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere praktijken nabij",
       "detail": "Dichtstbijzijnde op 37 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "36 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Enkele opties in omgeving",
       "detail": "Dichtstbijzijnde op 36 min"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Groene ruimte",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere parken nabij",
       "detail": "Zwembadpark op 10 min"
     }
@@ -69,10 +69,10 @@
     "intro": "In Bergemeersen zelf is geen hondenspeelweide, maar op een kwartier wandelen vind je de Hondenlosloopzone Bergemeesterstraat — een omheinde plek waar je viervoeter veilig kan rennen en spelen. Een tweede losloopzone ligt op vergelijkbare afstand, al is die niet omheind. Voor wie regelmatig een veilige speelplek zoekt, is de omheinde zone de beste keuze.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenlosloopzone Bergemeesterstraat",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.937049,
           "lon": 4.0518202
@@ -80,7 +80,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -90,56 +90,56 @@
     "intro": "Binnen Bergemeersen is geen dierenartspraktijk aanwezig. De dichtstbijzijnde optie ligt op ruim een halfuur wandelen in een aangrenzende wijk — praktischer met de auto (ongeveer 10 minuten). Voor spoedgevallen of routinebezoeken is het handig om een praktijk in de buurt van je werk of op een route die je regelmatig rijdt te kiezen.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Mey",
         "street": "Sint Jobstraat",
         "streetNumber": "260",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "37 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9313446,
           "lon": 4.027274
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Iris Van de Sijpe",
         "street": "Kwalestraat",
         "streetNumber": "77",
         "municipality": "Nieuwerkerken",
         "postalCode": "9320",
         "distance": "49 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9280383,
           "lon": 4.0147656
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Radius",
         "street": "Neerhoflaan",
         "streetNumber": "20",
         "municipality": "Aalst",
         "postalCode": "9308",
         "distance": "56 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9861161,
           "lon": 4.0521733
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartspraktijk Sonck Wout",
         "street": "Anderenbroek",
         "streetNumber": "48",
         "municipality": "Haaltert",
         "postalCode": "9450",
         "distance": "80 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.8938475,
           "lon": 4.0240887
@@ -151,56 +151,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet binnen Bergemeersen. De dichtstbijzijnde optie ligt op ruim een halfuur wandelen (of een kleine 10 minuten met de auto). Voor routinevoer en basisproducten hebben de meeste supermarkten in de omgeving wel een klein assortiment — handig voor je dagelijkse boodschappen.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Geraardsbergsestraat",
         "streetNumber": "260A",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "36 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9266741,
           "lon": 4.0359197
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Hyacint",
         "street": "Grote Baan",
         "streetNumber": "267",
         "municipality": "Aalst",
         "postalCode": "9310",
         "distance": "40 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9744606,
           "lon": 4.0706783
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "UniKOi",
         "street": "Welleweg",
         "streetNumber": "66",
         "municipality": "Aalst",
         "postalCode": "9320",
         "distance": "46 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9139518,
           "lon": 4.0527052
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Graankorrel",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Denderleeuw",
         "postalCode": "9473",
         "distance": "57 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9059069,
           "lon": 4.0545119

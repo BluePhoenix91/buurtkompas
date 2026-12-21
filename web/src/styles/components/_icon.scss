@@ -1,0 +1,11 @@
+/* Icon Component */
+
+// Scales with the font size of its context and takes over the text color
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.25em;
+  height: 1.25em;
+  margin-block: -0.125em; // Takes up 1em of height, so an icon does not make its line taller
+  vertical-align: -0.125em;
+}

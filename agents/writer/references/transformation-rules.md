@@ -104,11 +104,11 @@ Convert ResearcherOutput boolean flags to a features array with icons.
 
 | ResearcherOutput Field | Feature Text (Dutch) | Icon |
 |------------------------|---------------------|------|
-| `isFenced: true` | "Omheind terrein" | fa-solid fa-fence |
-| `hasWater: true` | "Drinkwater aanwezig" | fa-solid fa-droplet |
-| `surface: "grass"` | "Grasondergrond" | fa-solid fa-seedling |
-| `surface: "gravel"` | "Grindondergrond" | fa-solid fa-circle-dot |
-| `surface: "mixed"` | "Gemengde ondergrond" | fa-solid fa-layer-group |
+| `isFenced: true` | "Omheind terrein" | fence |
+| `hasWater: true` | "Drinkwater aanwezig" | droplet |
+| `surface: "grass"` | "Grasondergrond" | sprout |
+| `surface: "gravel"` | "Grindondergrond" | circle-dot |
+| `surface: "mixed"` | "Gemengde ondergrond" | layers |
 
 ### Example Transformation
 
@@ -126,10 +126,10 @@ Convert ResearcherOutput boolean flags to a features array with icons.
 ```json
 {
   "name": "Hondenweide Dampoort",
-  "icon": "fa-solid fa-dog",
+  "icon": "dog",
   "features": [
-    { "text": "Omheind terrein", "icon": "fa-solid fa-fence" },
-    { "text": "Grasondergrond", "icon": "fa-solid fa-seedling" }
+    { "text": "Omheind terrein", "icon": "fence" },
+    { "text": "Grasondergrond", "icon": "sprout" }
   ]
 }
 ```
@@ -163,7 +163,7 @@ Each value card needs:
 - `icon` — from valueCardIcons in icon-mappings.json
 - `title` — max 25 chars, Dutch (e.g., "Hondenparken", "Dierenartsen")
 - `distance` — formatted distance to nearest
-- `distanceIcon` — typically "fa-solid fa-person-walking"
+- `distanceIcon` — typically "person-walking"
 - `description` — max 60 chars (e.g., "3 hondenparken in de buurt")
 - `detail` — max 50 chars (e.g., "Dichtstbijzijnde op 5 min")
 

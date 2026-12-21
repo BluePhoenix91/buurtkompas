@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     }
   ],
   "intro": "Rozenhof is een compacte, groene wijk in Edegem waar rust en bereikbaarheid samenkomen. Met zo'n 2.000 inwoners op een relatief kleine oppervlakte heb je hier een echte wijkgemeenschap, zonder dat het druk aanvoelt. De wijk ligt op steenworp afstand van het historische Fort 5 en heeft uitstekende verbindingen naar Antwerpen en de rest van de regio.\n\nVoor je dagelijkse wandelingen zit je hier goed. Fort 5 ligt op 5 minuten wandelen en biedt een natuurlijke groene long waar je viervoeter vrij kan lopen. Daarnaast heb je binnen 10 minuten toegang tot parken als Park Oude God en Merelhof — samen goed voor meer dan 10 groene plekken in de directe omgeving. Met 2 hondenspeelweiden binnen 11 minuten wandelen heb je voldoende ruimte voor sociale momenten met andere baasjes.\n\nDe wijk heeft een uitgesproken residentieel karakter. Het is rustig, groen en goed onderhouden, met voornamelijk eengezinswoningen en wat laagbouw. Voor voorzieningen ben je op de meeste plekken afhankelijk van de aangrenzende wijken of het centrum van Edegem. Er is bijvoorbeeld geen supermarkt in de wijk zelf, maar binnen 15 minuten wandelen bereik je verschillende opties. Ook de dichtstbijzijnde dierenarts ligt net buiten de wijk, in het aangrenzende Wilrijk, op 10 minuten wandelen.\n\nMet een mediane huisprijs van €430.000 ligt Rozenhof boven het Vlaamse gemiddelde. Dat past bij het karakter: een rustige, goed onderhouden wijk met veel groen en een gezinsvriendelijke sfeer. Voor jonge gezinnen met een viervoeter die op zoek zijn naar rust en natuur zonder te ver van de stad te zijn, is dit een interessante optie. Wel moet je rekening houden met de beperktere lokale voorzieningen — je zult vaker naar buiten de wijk moeten voor boodschappen of diensten.\n\nDe wijk is goed bereikbaar via de Drie Eikenstraat en de verbindingsweg naar de A12. Voor wie graag fietst, zijn Antwerpen-Centrum en Wilrijk goed bereikbaar. Openbaar vervoer is beperkt aanwezig in de wijk zelf, maar op loopafstand heb je toegang tot buslijnen die je naar het centrum van Edegem en verder brengen.\n\nRozenhof is praktisch voor wie rust en groen zoekt, en die bereid is om voor dagelijkse voorzieningen een klein stukje te wandelen of fietsen. Het is minder geschikt voor wie alles binnen 5 minuten wil hebben. Maar als je een ochtendwandeling door het Fort of een avondronde langs de groene bermen waardeert, dan zit je hier goed.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 omheinde speelweiden",
       "detail": "Dichtstbijzijnde op 6 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 praktijken binnen bereik",
       "detail": "Karibu op 10 min wandelen"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Petpret op 17 minuten",
       "detail": "Tom & Co op 41-43 min"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken en groen",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "10+ parken in de buurt",
       "detail": "Fort 5 op 5 min"
     }
@@ -69,10 +69,10 @@
     "intro": "Met 2 omheinde hondenspeelweiden binnen 11 minuten wandelen zit je in Rozenhof goed voor sociale momenten met je hond. De dichtstbijzijnde ligt op 6 minuten en heeft een grasondergrond. Voor wie meer variatie wil: het nabijgelegen Fort 5 en Park Oude God bieden ruime wandelpaden waar je ook andere baasjes tegenkomt.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Rozenhof",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.164983,
           "lon": 4.4338692
@@ -80,19 +80,19 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Wilrijk",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1734042,
           "lon": 4.4292498
@@ -100,7 +100,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -110,56 +110,56 @@
     "intro": "In Rozenhof zelf is geen dierenartspraktijk gevestigd, maar binnen 10 minuten wandelen bereik je Karibu in Wilrijk. Daarnaast zijn er 3 andere praktijken op korte afstand, waaronder L Feyen in Edegem op 14 minuten. Voor spoedgevallen heb je dus voldoende keuze.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Karibu",
         "street": "Frans van Dunlaan",
         "streetNumber": "81",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1731595,
           "lon": 4.4306608
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "L Feyen",
         "street": "Ten Bogaerdeplein",
         "streetNumber": "5",
         "municipality": "Edegem",
         "postalCode": "2650",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1632823,
           "lon": 4.4245756
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr A.m. Laevers",
         "street": "Deurnestraat",
         "streetNumber": "211",
         "municipality": "Mortsel",
         "postalCode": "2640",
         "distance": "22 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1828857,
           "lon": 4.4479438
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Van Deun Stefan",
         "street": "Boniverlei",
         "streetNumber": "70",
         "municipality": "Edegem",
         "postalCode": "2650",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1533427,
           "lon": 4.4532053
@@ -171,56 +171,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet direct in de wijk, maar Petpret ligt op 17 minuten wandelen in Wilrijk. Voor een breder assortiment zijn er verschillende Tom & Co vestigingen op 40 minuten, of je rijdt naar een van de grotere winkels in de regio. De meeste supermarkten in Edegem hebben een basisassortiment voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Petpret",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1763914,
           "lon": 4.4243879
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Kontich",
         "postalCode": "2550",
         "distance": "41 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1402893,
           "lon": 4.4568481
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Heistraat",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "39 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1716481,
           "lon": 4.3945334
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "43 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835

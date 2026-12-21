@@ -9,15 +9,15 @@
   "labels": [
     {
       "text": "Landelijk karakter",
-      "icon": "fa-regular fa-tractor"
+      "icon": "tractor"
     },
     {
       "text": "Veel groen & ruimte",
-      "icon": "fa-regular fa-trees"
+      "icon": "trees"
     },
     {
       "text": "Rustige omgeving",
-      "icon": "fa-regular fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "De Gentse Kanaaldorpen en -zone is de minst dichtbevolkte wijk van heel Gent, maar beslaat wel een kwart van het Gentse grondgebied. Dat betekent vooral één ding: eindeloos veel ruimte, groen en water. Tussen de vier kanaaldorpen — Sint-Kruis-Winkel, Mendonk, Desteldonk en Terdonk — vind je oude hoeves, landbouwgebied en uitgestrekte groene vlaktes waar je met je hond urenlang kunt dwalen zonder een ziel tegen te komen.\n\nHet landelijke karakter maakt deze buurt uniek in stedelijk Gent. In plaats van drukke straten wandel je hier langs rustige kanaaltjes, door de Moervaartvallei en tussen weilanden. Voor baasjes die houden van lange, ongehaaste wandelingen door de natuur is dit een paradijs. Vijf parken liggen binnen wandelafstand van het centrum van de wijk, waaronder het Zuidledepark op slechts 13 minuten lopen — ideaal voor dagelijkse uitlaatrondjes.\n\nMaar deze rust en ruimte hebben een keerzijde: voorzieningen voor huisdieren zijn schaars. Er is geen dierenarts of dierenwinkel in de buurt zelf, en de dichtstbijzijnde hondenspeelweide ligt op fietsafstand. Deze wijk is perfect voor wie zoekt naar natuur en vrijheid, en minder geschikt voor baasjes die waarde hechten aan nabijheid van gespecialiseerde hondenvoorzieningen.",
@@ -28,39 +28,39 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "20 mins",
-      "distanceIcon": "fa-regular fa-bicycle",
+      "distanceIcon": "bike",
       "description": "Dichtstbijzijnde hondenspeelweide op fietsafstand",
       "detail": "Ongeveer 5 kilometer"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "15 mins",
-      "distanceIcon": "fa-regular fa-car",
+      "distanceIcon": "car",
       "description": "Dichtstbijzijnde dierenarts in Sint-Amandsberg",
       "detail": "Ongeveer 7,6 kilometer"
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "12 mins",
-      "distanceIcon": "fa-regular fa-car",
+      "distanceIcon": "car",
       "description": "Dichtstbijzijnde dierenwinkel in Oostakker",
       "detail": "Ongeveer 7,2 kilometer"
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "13 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Uitzonderlijk veel groen in en rond de wijk",
       "detail": "Meestal binnen 1 kilometer"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "",
       "distanceIcon": "",
@@ -68,7 +68,7 @@
       "detail": "Auto of fiets zijn aangeraden"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -84,9 +84,9 @@
     "parks": [
       {
         "name": "Dog Park near Oeverzwaluwpad",
-        "icon": "fa-solid fa-bench-tree",
+        "icon": "trees",
         "distance": "20 mins",
-        "distanceIcon": "fa-regular fa-bicycle",
+        "distanceIcon": "bike",
         "coordinates": {
           "lat": 51.091333,
           "lon": 3.792161
@@ -94,15 +94,15 @@
         "features": [
           {
             "text": "Volledig omheind terrein",
-            "icon": "fa-regular fa-shield-check"
+            "icon": "shield-check"
           },
           {
             "text": "Los lopen toegestaan",
-            "icon": "fa-regular fa-dog-leashed"
+            "icon": "dog"
           },
           {
             "text": "Open van zonsopgang tot zonsondergang",
-            "icon": "fa-regular fa-clock"
+            "icon": "clock"
           }
         ]
       }
@@ -112,14 +112,14 @@
     "intro": "In de Gentse Kanaaldorpen zijn geen dierenartsenpraktijken beschikbaar. De dichtstbijzijnde praktijk ligt in Sint-Amandsberg, op ongeveer 15 minuten rijden met de auto. Voor spoedgevallen is dit een aandachtspunt — baasjes doen er goed aan om vooraf een dierenarts in de buurt van hun werk of op een makkelijk bereikbare locatie te selecteren.",
     "practices": [
       {
-        "icon": "fa-solid fa-house-medical",
+        "icon": "house-plus",
         "name": "Ch. Barbiers",
         "street": "Waterstraat",
         "streetNumber": "86",
         "municipality": "Sint-Amandsberg",
         "postalCode": "9040",
         "distance": "15 mins",
-        "distanceIcon": "fa-regular fa-car",
+        "distanceIcon": "car",
         "coordinates": {
           "lat": 51.072638,
           "lon": 3.755583
@@ -131,14 +131,14 @@
     "intro": "In de Gentse Kanaaldorpen zijn geen dierenwinkels beschikbaar. De dichtstbijzijnde winkel ligt in Oostakker, op ongeveer 12 minuten rijden met de auto. Voor regelmatige aankopen van voeding en benodigdheden is online bestellen of een weekelijkse rit naar Oostakker de praktische oplossing.",
     "stores": [
       {
-        "icon": "fa-solid fa-store",
+        "icon": "store",
         "name": "Kippentuin",
         "street": "Waterstraat",
         "streetNumber": "207",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "12 mins",
-        "distanceIcon": "fa-regular fa-car",
+        "distanceIcon": "car",
         "coordinates": {
           "lat": 51.075737,
           "lon": 3.761371

@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Dichtbevolkt",
-      "icon": "fa-solid fa-people-roof"
+      "icon": "users-round"
     }
   ],
   "intro": "Berchembos is een compacte stadswijk in het oosten van Antwerpen, met een mix van woonstraten en lokale voorzieningen. Met 10.786 inwoners op een beperkte oppervlakte (9.552 inwoners per km²) leef je hier dicht op elkaar, maar de aanwezigheid van 8 parken binnen wandelafstand zorgt voor voldoende groene ademruimte. De wijk heeft een praktische ligging: dierenarts, supermarkt en dierenwinkel liggen allemaal binnen 5 minuten wandelen.\n\nVoor wie houdt van stedelijke dynamiek en toegankelijk groen biedt Berchembos een goede balans. Het dichtstbijzijnde park, Hof van Nauwelaerts, ligt op slechts 3 minuten lopen en is ideaal voor de korte ochtendwandeling. Voor een langere uitstap vind je binnen 10 minuten een omheinde hondenspeelweide waar je hond veilig kan loslopen en socialiseren. De aanwezigheid van meerdere kleinere groene plekken in de buurt geeft je keuze in routes, handig als je dagelijks meerdere wandelingen plant.\n\nDe wijk heeft een duidelijk stedelijk karakter. De hoge bevolkingsdichtheid betekent drukke straten, beperkte parkeermogelijkheden en weinig ruimte voor privacy. Voor wie zoekt naar een rustige, ruim opgezette buurt met veel open ruimte is Berchembos misschien minder geschikt. Maar als je juist houdt van stedelijk gemak — alles op korte afstand, geen auto nodig voor dagelijkse boodschappen, een levendige buurtdynamiek — dan is dit een wijk die goed werkt. De 15 bushaltes zorgen voor uitstekende verbindingen met de rest van Antwerpen, al is er geen treinstation in de directe omgeving.\n\nDe woningmarkt in Berchembos weerspiegelt de Antwerpse realiteit. Met een medianprijs van €353.000 liggen de huizenprijzen op stedelijk niveau, vergelijkbaar met andere Antwerpse wijken in het middensegment. Je deelt de postcode 2600 met meerdere buurten, wat betekent dat je bij het zoeken naar een woning goed moet filteren op straatnaam of wijk. De compacte opzet van de wijk betekent ook dat woningen doorgaans kleiner zijn, met beperkte buitenruimte — iets om rekening mee te houden als je graag een tuin hebt voor je huisdier.\n\nWat Berchembos vooral onderscheidt is de combinatie van bereikbaarheid en groen. Je hebt de voordelen van stedelijk wonen — korte afstanden, goede voorzieningen, veel busverbindingen — zonder volledig opgesloten te zitten in beton. De 8 parken bieden voldoende variatie voor dagelijkse wandelingen, en het feit dat de dichtstbijzijnde dierenarts op 4 minuten ligt en de dierenwinkel Tom & Co op 5 minuten, maakt het praktisch voor wie een huisdier heeft. Voor spoedsituaties hoef je niet ver te zoeken.\n\nDe wijk is geschikt voor wie stedelijke drukte niet schuwt en die de voorkeur geeft aan korte afstanden boven ruimte en rust. Als je elke dag met de auto moet pendelen, kan parkeren hier lastig zijn. En als je ruime losloopgebieden nodig hebt, zul je regelmatig naar de hondenspeelweide buiten de wijk moeten. Maar voor wie gewend is aan stadsleven en waarde hecht aan praktische dagelijkse routines — boodschappen, uitlaten, dierenarts — biedt Berchembos een solide basis. De nabijheid van voorzieningen compenseert de beperkte woonruimte, en het groene karakter zorgt ervoor dat je dagelijkse wandelingen niet alleen over beton gaan.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 omheinde speelweide",
       "detail": "Omheind terrein"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 praktijk in de wijk",
       "detail": "Eddy Janssens"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co dichtbij",
       "detail": "Alle benodigdheden"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "8 groene plekken",
       "detail": "Hof van Nauwelaerts dichtsbij"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Dichtbij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "15 bushaltes",
       "detail": "Goede verbindingen"
     }
@@ -77,10 +77,10 @@
     "intro": "Berchembos heeft één hondenspeelweide binnen wandelafstand, op ongeveer 10 minuten lopen. Het terrein is omheind, wat betekent dat je hond veilig kan loslopen en socialiseren. Het is niet direct naast de deur, maar voor wie dagelijks tijd inplant voor een langere wandeling is het goed te doen. Voor de korte ochtend- of avondwandeling zijn de 8 reguliere parken in de buurt een makkelijker alternatief.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Berchem",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1882027,
           "lon": 4.4429007
@@ -88,7 +88,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -98,14 +98,14 @@
     "intro": "Voor medische zorg zit je goed in Berchembos. Dierenarts Eddy Janssens ligt op slechts 4 minuten wandelen van het centrum van de wijk. Dat betekent dat je bij kleinere kwaaltjes of routinecontroles snel ter plaatse bent. Ook voor spoedgevallen is de korte afstand geruststellend.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Eddy Janssens",
         "street": "Unknown",
         "streetNumber": "291",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1930795,
           "lon": 4.4461398
@@ -117,14 +117,14 @@
     "intro": "Voor hondenvoeding, speelgoed en andere benodigdheden kun je terecht bij Tom & Co, op 5 minuten wandelen. Dat is ideaal als je snel iets nodig hebt of regelmatig verse voeding wilt halen. Voor wie de voorkeur geeft aan online bestellen is de korte afstand handig voor het ophalen van pakketten of last-minute aankopen.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Unknown",
         "streetNumber": "Unknown",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "5 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835

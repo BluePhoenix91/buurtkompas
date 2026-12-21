@@ -13,8 +13,8 @@
   "inhabitants": 5572,
 
   "labels": [
-    { "text": "Stedelijk", "icon": "fa-solid fa-city" },
-    { "text": "Goed bereikbaar", "icon": "fa-solid fa-train" }
+    { "text": "Stedelijk", "icon": "building-complex" },
+    { "text": "Goed bereikbaar", "icon": "train-front" }
   ],
 
   "intro": "Als baasje in Dampoort woon je in een compacte stadswijk... [400-800 words of Dutch content]",
@@ -27,18 +27,18 @@
 
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "12 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 omheinde speelweide",
       "detail": "Hondenweide Dampoort"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 praktijken binnen bereik",
       "detail": "Dichtstbijzijnde op 7 min"
     }
@@ -52,14 +52,14 @@
     "intro": "Met één officiële hondenspeelweide in de wijk... [50-120 words]",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenweide Dampoort",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.072154, "lon": 3.7516795 },
         "features": [
-          { "text": "Omheind terrein", "icon": "fa-solid fa-fence" },
-          { "text": "Grasondergrond", "icon": "fa-solid fa-seedling" }
+          { "text": "Omheind terrein", "icon": "fence" },
+          { "text": "Grasondergrond", "icon": "sprout" }
         ]
       }
     ]
@@ -69,14 +69,14 @@
     "intro": "Voor medische zorg heb je voldoende opties... [40-100 words]",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Tania Maenhout",
         "street": "Hogeweg",
         "streetNumber": "203",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.0691142, "lon": 3.7489475 }
       }
     ]

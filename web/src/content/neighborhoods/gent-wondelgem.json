@@ -9,15 +9,15 @@
   "labels": [
     {
       "text": "Zeer veel groen",
-      "icon": "fa-regular fa-trees"
+      "icon": "trees"
     },
     {
       "text": "Gezinsvriendelijk",
-      "icon": "fa-regular fa-people-roof"
+      "icon": "users-round"
     },
     {
       "text": "Sterke gemeenschap",
-      "icon": "fa-regular fa-handshake"
+      "icon": "handshake"
     }
   ],
   "intro": "Wondelgem is een groeiende gezinsbuurt waar groen domineert. Met drieëntwintig parken is dit een van de groenste buurten van Gent — van het intieme Vroonstalledries tot Het Houtjen, Ter Durmenpark en het uitgebreide Driemasterpark dat uitgroeit tot een volwaardig wijkpark. De buurt groeide de laatste 25 jaar spectaculair: van 13.442 inwoners in 2000 naar 18.212 vandaag (+36%), vooral door de komst van jonge gezinnen. Bijna 30% van de inwoners zijn gezinnen met minderjarige kinderen, wat je direct merkt in de parken waar baasjes elkaar tegenkomen tijdens het uitlaten.\n\nWat Wondelgem bijzonder maakt, is de sterke gemeenschapszin: met meer dan 60 verenigingen, sportclubs en buurtinitiatieven is er een rijk verenigingsleven dat zorgt voor sociale cohesie. Je hebt niet één, maar twee hondenspeelweiden op korte loopafstand — bij de Boeierstraat en aan de Industrieweg. Tom & Co ligt midden in de buurt op acht minuten lopen, waardoor je makkelijk voeding en accessoires kunt halen zonder de wijk uit te moeten. Het enige wat verder weg ligt, is de dierenarts: de dichtstbijzijnde praktijk zit in Mariakerke, wat een rit met de auto of fiets vergt.\n\nDeze buurt is vooral geschikt voor baasjes die houden van een groene, gezinsvriendelijke omgeving met sterke sociale cohesie en graag hun hond regelmatig naar een speelweide brengen — en minder waarde hechten aan een dierenarts om de hoek.",
@@ -28,47 +28,47 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "4 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Twee beschikbaar binnen wandelafstand",
       "detail": "Meestal binnen 300 meter"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "9 mins",
-      "distanceIcon": "fa-regular fa-car",
+      "distanceIcon": "car",
       "description": "Dichtstbijzijnde praktijk in Mariakerke",
       "detail": "Meestal binnen 3 100 meter"
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "8 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co midden in de buurt",
       "detail": "Meestal binnen 550 meter"
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "1 min",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Eén van de groenste buurten van Gent",
       "detail": "Meestal binnen 50 meter"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "6 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Goede busverbindingen naar centrum",
       "detail": "Meestal binnen 500 meter"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -84,9 +84,9 @@
     "parks": [
       {
         "name": "Hondenspeelweide Boeierstraat",
-        "icon": "fa-solid fa-bench-tree",
+        "icon": "trees",
         "distance": "4 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.087269,
           "lon": 3.720681
@@ -94,23 +94,23 @@
         "features": [
           {
             "text": "Volledig omheind terrein",
-            "icon": "fa-regular fa-shield-check"
+            "icon": "shield-check"
           },
           {
             "text": "Los lopen toegestaan",
-            "icon": "fa-regular fa-dog-leashed"
+            "icon": "dog"
           },
           {
             "text": "Open van zonsopgang tot zonsondergang",
-            "icon": "fa-regular fa-clock"
+            "icon": "clock"
           }
         ]
       },
       {
         "name": "Hondenspeelweide Industrieweg",
-        "icon": "fa-solid fa-bench-tree",
+        "icon": "trees",
         "distance": "14 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.092409,
           "lon": 3.699085
@@ -118,15 +118,15 @@
         "features": [
           {
             "text": "Volledig omheind terrein",
-            "icon": "fa-regular fa-shield-check"
+            "icon": "shield-check"
           },
           {
             "text": "Los lopen toegestaan",
-            "icon": "fa-regular fa-dog-leashed"
+            "icon": "dog"
           },
           {
             "text": "Open van zonsopgang tot zonsondergang",
-            "icon": "fa-regular fa-clock"
+            "icon": "clock"
           }
         ]
       }
@@ -137,13 +137,13 @@
     "practices": [
       {
         "name": "Dierenartsencentrum De Brug",
-        "icon": "fa-solid fa-hospital",
+        "icon": "hospital",
         "street": "Brugsesteenweg",
         "streetNumber": "588",
         "municipality": "Mariakerke",
         "postalCode": "9030",
         "distance": "9 mins",
-        "distanceIcon": "fa-regular fa-car",
+        "distanceIcon": "car",
         "coordinates": {
           "lat": 51.074023,
           "lon": 3.680784
@@ -156,13 +156,13 @@
     "stores": [
       {
         "name": "Tom & Co",
-        "icon": "fa-solid fa-store",
+        "icon": "store",
         "street": "Botestraat",
         "streetNumber": "14",
         "municipality": "Gent",
         "postalCode": "9032",
         "distance": "8 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.089123,
           "lon": 3.70795

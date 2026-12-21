@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     },
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Compact wonen",
-      "icon": "fa-solid fa-building"
+      "icon": "building"
     }
   ],
   "intro": "De wijk rond het station van Aalst is compact en functioneel. Met het treinstation als centrale spil woon je hier in het hart van de mobiliteit: pendelen naar Brussel of Gent is evident, en lokaal verplaatsen gaat te voet of met de bus. De wijk zelf is bescheiden qua voorzieningen, maar dat is het verhaal van veel stationswijken — je woont er voor de bereikbaarheid, niet voor het buurtkruidentuintje. Voor baasjes betekent dit: je dagelijkse wandelingen maak je in de parken net buiten de wijk, en voor de dierenarts of hondenvoeding fiets je een kwartier. Niet ideaal als je alles binnen handbereik wilt, maar voor wie mobiliteit waardeert en de stad snel wil verlaten, werkt dit prima.\n\nMet 4 parken binnen 15 minuten wandelen en een hondenspeelweide op amper 4 minuten heb je genoeg ruimte voor je viervoeter. Het Osbroek met stedelijke sportterreinen ligt om de hoek, het Stadspark op 5 minuten, en voor variatie trek je naar de Graanmarkt. De dichtstbijzijnde hondenspeelweide — een onbenoemd losloopterrein — ligt op een steenworp van de wijk. Officieel omheind is het niet, maar voor een snelle ochtendwandeling doet het z'n werk. Honden die goed socialiseren vinden er ruimte, al is het terrein eerder functioneel dan fraai.\n\nVoor medische zorg moet je de wijk uit. De dichtstbijzijnde dierenarts, praktijk De Mey, ligt op 13 minuten wandelen in de Sint-Jobstraat. Dat is niet om de hoek, maar met de fiets ben je er snel. Voor spoedgevallen is dit een aandachtspunt: wie onmiddellijke hulp nodig heeft, plant beter vooraf een route of heeft een auto paraat. Gelukkig zijn er in totaal 5 praktijken binnen redelijke afstand, dus qua keuze zit je goed.\n\nHondenvoeding en speelgoed haal je bij Tom & Co op de Geraardsbergsestraat, op 9 minuten te voet. Dat is de enige gespecialiseerde dierenwinkel in de buurt die echt dichtbij is — de rest ligt verder weg in andere wijken of gemeenten. De lokale supermarkten hebben wel een basisassortiment, dus voor dagelijkse benodigdheden red je je makkelijk.\n\nMet een bevolkingsdichtheid van 2647 inwoners per km² is het hier stedelijk maar niet overweldigend druk. Je woont compact, maar niet gepropt. De wijk trekt vooral mensen die dagelijks pendelen of snel de stad in en uit willen — denk aan jonge professionals, studenten, of wie flexibiliteit in verplaatsingen zoekt. Voor gezinnen met kinderen én honden die meer ruimte en groen willen, zijn de rustiger wijken rond Aalst aangenamer. Maar wil je mobiliteit, een betaalbare woning (mediaan €265.000) en toch groen binnen handbereik? Dan is de stationswijk een solide keuze.\n\nHet grootste voordeel hier is de ligging: alles in Aalst is snel bereikbaar, en met 13 bushaltes en het treinstation stap je zo de regio in. Dat maakt het leven praktisch, ook voor baasjes die regelmatig naar de dierenarts moeten of hondentraining elders volgen. De keerzijde is dat je voor bijna alles de wijk moet verlaten — geen dierenarts op de hoek, geen park in de straat, geen dierenwinkel naast de bakker. Dat vraagt een actieve levenstijl: je plant je wandelingen, je fietst naar de winkel, je maakt van elke uitstap een klein avontuur. Voor wie dat past, is dit een fijne plek. Voor wie liever alles binnen armlengte heeft, wordt het snel onhandig.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenlosloopzones in de buurt",
       "detail": "Dichtstbijzijnde op 4 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "13 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 praktijken binnen bereik",
       "detail": "Praktijk De Mey op 13 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "9 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co en 4 andere winkels",
       "detail": "Tom & Co op 9 min"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 groene plekken nabij",
       "detail": "Osbroek en Stadspark dichtbij"
     },
     {
-      "icon": "fa-solid fa-train",
+      "icon": "train-front",
       "title": "Openbaar vervoer",
       "distance": "0 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Station en 13 bushaltes",
       "detail": "Perfect voor pendelen"
     }
@@ -77,10 +77,10 @@
     "intro": "Met 5 hondenlosloopzones binnen redelijke afstand heb je genoeg keuze voor variatie in je wandelingen. De dichtstbijzijnde ligt op amper 4 minuten, ideaal voor een snelle ochtenduitlaat. Geen van de zones is officieel omheind volgens de data, dus houd rekening met honden die graag hun eigen weg gaan. De Hondenlosloopzone Bergemeesterstraat op 11 minuten is een bekende plek onder lokale baasjes.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark nabij wijk",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.933966,
           "lon": 4.0400605
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark west",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9350663,
           "lon": 4.0328311
@@ -99,10 +99,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenlosloopzone Bergemeesterstraat",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.937049,
           "lon": 4.0518202
@@ -110,10 +110,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark noord",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9455286,
           "lon": 4.0428116
@@ -126,56 +126,56 @@
     "intro": "In de stationswijk zelf vind je geen dierenartspraktijk, maar binnen een kwartier wandelen of 5 minuten fietsen heb je meerdere opties. Praktijk De Mey op de Sint-Jobstraat is met 13 minuten wandelen het dichtst bij. Voor spoedgevallen is dit een aandachtspunt — plan vooraf een route of zorg dat je mobiliteit hebt.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Mey",
         "street": "Sint Jobstraat",
         "streetNumber": "260",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "13 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9313446,
           "lon": 4.027274
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Iris Van de Sijpe",
         "street": "Kwalestraat",
         "streetNumber": "77",
         "municipality": "Nieuwerkerken",
         "postalCode": "9320",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9280383,
           "lon": 4.0147656
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartspraktijk Sonck Wout",
         "street": "Anderenbroek",
         "streetNumber": "48",
         "municipality": "Haaltert",
         "postalCode": "9450",
         "distance": "55 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.8938475,
           "lon": 4.0240887
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Radius",
         "street": "Neerhoflaan",
         "streetNumber": "20",
         "municipality": "Aalst",
         "postalCode": "9308",
         "distance": "76 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9861161,
           "lon": 4.0521733
@@ -187,56 +187,56 @@
     "intro": "Voor hondenvoeding en speelgoed is Tom & Co op de Geraardsbergsestraat je dichtste optie: 9 minuten wandelen. Dat is de enige gespecialiseerde winkel die echt praktisch dichtbij ligt. De supermarkten in de wijk hebben een basisassortiment, handig voor snelle aankopen tussen de wandelingen door.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Geraardsbergsestraat",
         "streetNumber": "260A",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "9 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9266741,
           "lon": 4.0359197
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "UniKOi",
         "street": "Welleweg",
         "streetNumber": "66",
         "municipality": "Aalst",
         "postalCode": "9320",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9139518,
           "lon": 4.0527052
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Graankorrel",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Denderleeuw",
         "postalCode": "9473",
         "distance": "37 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9059069,
           "lon": 4.0545119
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Gentse steenweg",
         "streetNumber": "327",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "40 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9419909,
           "lon": 4.00041

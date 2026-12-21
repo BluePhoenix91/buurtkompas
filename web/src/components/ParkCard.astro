@@ -1,5 +1,6 @@
 ---
 import Badge from "./Badge.astro";
+import Icon from "./Icon.astro";
 
 interface Props {
   name: string;
@@ -15,8 +16,8 @@ interface Props {
 const {
   name,
   distance,
-  icon = "fa-solid fa-bench-tree",
-  distanceIcon = "fa-regular fa-person-walking",
+  icon = "trees",
+  distanceIcon = "person-walking",
   features,
 } = Astro.props;
 ---
@@ -24,11 +25,11 @@ const {
 <article class="park-card">
   <header>
     <div>
-      <i class={icon}></i>
+      <Icon name={icon} />
       <h3>{name}</h3>
     </div>
     <span class="distance">
-      <i class={distanceIcon}></i>
+      <Icon name={distanceIcon} />
       {distance}
     </span>
   </header>

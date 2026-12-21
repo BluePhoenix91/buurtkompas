@@ -7,12 +7,12 @@
   "postalCode": "9000",
   "inhabitants": 18500,
   "labels": [
-    { "text": "Historisch centrum", "icon": "fa-regular fa-monument" },
+    { "text": "Historisch centrum", "icon": "landmark" },
     {
       "text": "Voetgangersvriendelijk",
-      "icon": "fa-regular fa-person-walking"
+      "icon": "person-walking"
     },
-    { "text": "Veel parken", "icon": "fa-regular fa-trees" }
+    { "text": "Veel parken", "icon": "trees" }
   ],
   "intro": "De Binnenstad is het kloppende historische hart van Gent: middeleeuwse architectuur, levendige straten, en een dichtbevolkte wijk waar 82% van de bewoners te voet gaat. Voor hondenbaasjes betekent dit een unieke mix van stadsleven en groen — maar liefst 23 parken liggen binnen de wijk, waarvan het Koning Albertpark en Muinkpark letterlijk in het hart (respectievelijk 8 en 12 meter van het wijkcentrum).\n\nWat de Binnenstad bijzonder maakt, is hoe groen en geschiedenis samenvloeien. Van het centrale Koning Albertpark tot het rustige Baudelohof, van de Veergrep tot het Muinkpark — elk park heeft zijn eigen karakter en ligt binnen wandelafstand. Voor baasjes betekent dit: elke dag een andere route door historische straten, langs grachten en door verborgen parkjes, zonder ooit de wijk uit te moeten.\n\nMaar de Binnenstad is geen wijk voor wie zoekt naar een hecht wijkgevoel of betaalbare woonruimte. Slechts 30% heeft contact met buurtbewoners, 72% huurt een appartement, en de vastgoedprijzen zijn de hoogste van Vlaanderen. Bovendien zijn hondenvoorzieningen beperkt: twee dierenartsen in de wijk zelf (op 4 en 14 minuten wandelen), maar geen dierenwinkel of hondenspeelweide — daarvoor moet je naar het naburige Dampoort (6-9 minuten). De Binnenstad is ideaal voor wie houdt van historisch stadsleven, voetgangersvriendelijkheid en parken om de hoek — en minder geschikt voor wie behoefte heeft aan een hecht wijkgevoel of betaalbare woonruimte.",
   "coordinates": {
@@ -22,47 +22,47 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "9 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Hondenspeelweide in naburig Dampoort",
       "detail": "Geen hondenspeelweide in de wijk zelf"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "4 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Twee dierenartsen in de wijk zelf",
       "detail": "Dichtstbijzijnde op 315 meter"
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "14 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co in naburig Dampoort",
       "detail": "Geen dierenwinkel in de wijk zelf"
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "1 min",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Uitzonderlijk veel parken in historisch centrum",
       "detail": "23 parken, dichtstbijzijnde op 8 meter"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Uitstekende verbindingen",
       "detail": "82% gaat te voet, centrum is overal dichtbij"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -81,28 +81,28 @@
     "intro": "In de Binnenstad zijn twee dierenartsenpraktijken beschikbaar. De dichtstbijzijnde (J. Van den Daele) ligt op slechts 4 minuten wandelen, ideaal voor regelmatige controles en spoedgevallen. De tweede (De Viervoeter) ligt op 14 minuten wandelen, ook goed bereikbaar te voet.",
     "practices": [
       {
-        "icon": "fa-solid fa-house-medical",
+        "icon": "house-plus",
         "name": "J. Van den Daele",
         "street": "Graaf van Vlaanderenplein",
         "streetNumber": "30",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "4 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.046863,
           "lon": 3.732836
         }
       },
       {
-        "icon": "fa-solid fa-house-medical",
+        "icon": "house-plus",
         "name": "De Viervoeter",
         "street": "Frans",
         "streetNumber": "27",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "14 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.038882,
           "lon": 3.73474

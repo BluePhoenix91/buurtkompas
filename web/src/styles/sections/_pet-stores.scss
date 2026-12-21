@@ -38,7 +38,7 @@
       justify-content: center;
       width: 100%;
 
-      i {
+      .icon {
         font-size: $size-body;
       }
     }
@@ -82,7 +82,7 @@
   @include base-card($accent-2);
 
   header {
-    @include card-header($accent-2, $font-weight-normal, true, true);
+    @include card-header($accent-2, true, true);
   }
 
   .pet-store-address {

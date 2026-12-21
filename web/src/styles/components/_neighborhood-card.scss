@@ -60,7 +60,7 @@
   color: $calm-grey-600;
   white-space: nowrap;
 
-  i {
+  .icon {
     font-size: $size-body;
     color: $calm-grey-600;
   }
@@ -100,7 +100,7 @@
   border: $border-thin solid rgba($primary, 0.3);
   border-radius: $radius-badge;
 
-  i {
+  .icon {
     flex-shrink: 0;
     font-size: $size-body;
     color: $primary;
@@ -118,11 +118,11 @@
   font-weight: $font-weight-semibold;
   color: $primary;
 
-  i {
+  .icon {
     transition: transform $transition-normal-ease;
   }
 
-  .card-link:hover & i {
+  .card-link:hover & .icon {
     transform: translateX(4px);
   }
 }

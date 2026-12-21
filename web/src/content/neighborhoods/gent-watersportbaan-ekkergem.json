@@ -9,15 +9,15 @@
   "labels": [
     {
       "text": "Groen recreatiegebied",
-      "icon": "fa-regular fa-water"
+      "icon": "waves-horizontal"
     },
     {
       "text": "Jong en dynamisch",
-      "icon": "fa-regular fa-people-group"
+      "icon": "users-round"
     },
     {
       "text": "Dorpsgevoel",
-      "icon": "fa-regular fa-home-heart"
+      "icon": "house-heart"
     }
   ],
   "intro": "Watersportbaan - Ekkergem is een wijk met vier gezichten: het dorpsgevoel van Ekkergem, de sociale hoogbouw aan de Watersportbaan (Neermeersen), de historische Bijlokesite én het groene recreatiegebied De Blaarmeersen. Wat deze wijk uniek maakt voor hondenbaasjes, is dat De Blaarmeersen — een 86 hectare groot recreatiegebied met water, wandelpaden en sportvelden — letterlijk in het hart van de wijk ligt (23 meter van het wijkcentrum).\n\nVoor wie droomt van uitgebreide wandelingen met hun hond door groen en langs water, is dit een paradijs. De Blaarmeersen alleen al biedt eindeloos wandelplezier, maar de wijk telt maar liefst 19 parken binnen haar grenzen — van het Natuurpark Overmeers tot het Ekkergempark, van de Groenzone ruimlijk Malem tot het Daskalidèspark. Variatie genoeg voor dagelijkse uitlaatrondjes zonder ooit dezelfde route twee keer te lopen.\n\nWat betreft hondenvoorzieningen: een omheinde hondenspeelweide in de wijk zelf (op 4 minuten wandelen), Tom & Co ook in de wijk (12 minuten wandelen), maar voor de dierenarts moet je naar het naburige Stationsbuurt-Noord (19 minuten wandelen). De combinatie van jong wijkleven (1 op 4 bewoners is twintigjarig), dorpsgevoel, historisch erfgoed én het grootste stedelijke recreatiegebied van Gent maakt deze wijk bijzonder — ideaal voor baasjes die groen, water en gemeenschap zoeken.",
@@ -28,47 +28,47 @@
   },
   "valueCards": [
     {
-      "icon": "fa-regular fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "4 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Hondenspeelweide in de wijk zelf",
       "detail": "Ongeveer 330 meter"
     },
     {
-      "icon": "fa-solid fa-user-doctor",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "19 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dierenarts in naburig Stationsbuurt-Noord",
       "detail": "Ongeveer 1,5 kilometer"
     },
     {
-      "icon": "fa-solid fa-bag-shopping",
+      "icon": "shopping-bag",
       "title": "Dierenwinkels",
       "distance": "12 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co in de wijk zelf",
       "detail": "Ongeveer 940 meter"
     },
     {
-      "icon": "fa-regular fa-trees",
+      "icon": "trees",
       "title": "Groene ruimtes",
       "distance": "1 min",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "De Blaarmeersen (86 hectare!) letterlijk in het hart",
       "detail": "19 parken, dichtstbijzijnde op 23 meter"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "5 mins",
-      "distanceIcon": "fa-regular fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Goede verbindingen via tramlijnen",
       "detail": "Tram 1 en 4 rijden door de wijk"
     },
     {
-      "icon": "fa-regular fa-house",
+      "icon": "house",
       "title": "Gemiddelde woningprijs",
       "distance": "",
       "distanceIcon": "",
@@ -84,9 +84,9 @@
     "parks": [
       {
         "name": "Dog Park near Yachtdreef",
-        "icon": "fa-solid fa-bench-tree",
+        "icon": "trees",
         "distance": "4 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.046494,
           "lon": 3.700066
@@ -94,15 +94,15 @@
         "features": [
           {
             "text": "Volledig omheind terrein",
-            "icon": "fa-regular fa-shield-check"
+            "icon": "shield-check"
           },
           {
             "text": "Los lopen toegestaan",
-            "icon": "fa-regular fa-dog-leashed"
+            "icon": "dog"
           },
           {
             "text": "Open van zonsopgang tot zonsondergang",
-            "icon": "fa-regular fa-clock"
+            "icon": "clock"
           }
         ]
       }
@@ -112,14 +112,14 @@
     "intro": "Watersportbaan - Ekkergem heeft geen eigen dierenarts. De dichtstbijzijnde praktijk ligt in het naburige Stationsbuurt-Noord, op ongeveer 19 minuten wandelen. Deze afstand is een aandachtspunt voor spoedgevallen — baasjes doen er goed aan om vooraf een dierenarts te selecteren die goed bereikbaar is met tram of fiets.",
     "practices": [
       {
-        "icon": "fa-solid fa-house-medical",
+        "icon": "house-plus",
         "name": "Dr. Paul Panis",
         "street": "Albertlaan",
         "streetNumber": "25",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "19 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.037865,
           "lon": 3.710691
@@ -131,14 +131,14 @@
     "intro": "In Watersportbaan - Ekkergem is Tom & Co beschikbaar op 12 minuten wandelen. Ideaal voor spontane aankopen of noodvoorraad — je loopt er even naartoe tijdens je wandeling en combineert het met een rondje door het Ekkergempark of De Blaarmeersen.",
     "stores": [
       {
-        "icon": "fa-solid fa-store",
+        "icon": "store",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "12 mins",
-        "distanceIcon": "fa-regular fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047322,
           "lon": 3.70859

@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Veel groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Hoge dichtheid",
-      "icon": "fa-solid fa-building"
+      "icon": "building"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     }
   ],
   "intro": "Belle Vue is een compacte stadswijk in Gent met een verrassende combinatie van stedelijke levendigheid en groene ruimte. Met 9.296 inwoners op iets meer dan een vierkante kilometer woon je hier middenin het bruisende stadsleven, maar met een kwartiertje wandelen bereik je 21 verschillende parken en groene plekken. Voor wie een hond heeft betekent dit dat je nooit ver hoeft te zoeken voor een wandeling — de dichtstbijzijnde groene ruimte ligt op amper 1 minuut stappen.\n\nWat Belle Vue bijzonder maakt, is de toegankelijkheid van voorzieningen. Je vindt hier 2 dierenartsen binnen de wijk zelf, met de dichtstbijzijnde praktijk op slechts 3 minuten wandelen. Dat is zeldzaam voor een stadswijk en geeft rust voor wie weet dat de dierenarts altijd snel bereikbaar is. Ook heb je toegang tot een hondenspeelweide op 4 minuten wandelen, al is deze niet omheind — iets om rekening mee te houden als je viervoeter graag los mag lopen. Voor de dagelijkse boodschappen kies je uit 5 supermarkten in de wijk, en met 18 bushaltes kom je gemakkelijk overal.\n\nDe keerzijde van deze centrale locatie is de dichtheid: met ruim 8.000 inwoners per vierkante kilometer is Belle Vue een van de dichtbevolkte wijken van Gent. Dat betekent meer drukte op straat, minder parkeerruimte en minder privacy dan je in een ruimere buitenwijk zou hebben. Ook is er geen treinstation in de wijk zelf, al is Gent-Dampoort op fietsafstand bereikbaar. Voor wie een actieve hond of een grote viervoeter heeft, kan de beperkte ruimte in een stedelijke omgeving soms voelen als een beperking — je zult vaker naar de rand van de wijk moeten voor echte uitloop.\n\nEen ander punt: gespecialiseerde dierenwinkels vind je niet in Belle Vue. De dichtstbijzijnde Tom & Co ligt op 24 minuten wandelen, wat voor de meeste mensen te ver is voor regelmatige bezoeken. De praktische oplossing is dat vrijwel alle supermarkten in de wijk een basisassortiment voor je hond hebben — handig voor voer en snacks, maar minder geschikt als je op zoek bent naar gespecialiseerd speelgoed of advies.\n\nDeze wijk is vooral geschikt voor wie houdt van stadsleven en graag alles op loopafstand wil hebben. Je hebt medische zorg dichtbij, voldoende groen voor wandelingen, en de dagelijkse boodschappen doe je zonder auto. Het is minder geschikt voor wie zoekt naar rust, ruimte of een eigen tuin, en voor wie een grote hond heeft die veel uitloop nodig heeft. Belle Vue vraagt om flexibiliteit en aanpassing aan het stedelijke ritme, maar biedt daar een rijkdom aan voorzieningen en sociale dynamiek voor terug.\n\nMet een mediane huizenprijs van €353.000 ligt Belle Vue in het middensegment voor Gent. De hoge dichtheid zorgt voor een levendige buurtdynamiek — je zult regelmatig andere hondenliefhebbers tegenkomen op je wandelingen, wat fijn kan zijn voor sociale contacten, maar soms ook voor drukke paden. De wijk heeft geen eigen postcode, wat betekent dat woningzoekers vaak ook andere delen van 9000 moeten bekijken om een volledig beeld te krijgen. Voor wie de stadse levensstijl omarmt en graag centraal woont, biedt Belle Vue een fijne balans tussen stedelijk gemak en groene ontsnappingsmogelijkheden.",
@@ -34,50 +34,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 hondenspeelweide nabij",
       "detail": "Let op: niet omheind"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 dierenartsen in de wijk",
       "detail": "Praktijk Botermarkt dichtbij"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "24 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen winkel in de wijk",
       "detail": "Tom & Co in Ledeberg"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "1 min",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "21 parken binnen 2 km",
       "detail": "Ruime keuze voor wandelingen"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "Binnen bereik",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 supermarkten in de wijk",
       "detail": "Praktisch voor dagelijkse boodschappen"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Binnen bereik",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "18 bushaltes in de wijk",
       "detail": "Goede verbindingen door Gent"
     }
@@ -89,10 +89,10 @@
     "intro": "Belle Vue heeft 1 hondenspeelweide op 4 minuten wandelen, wat voor stedelijke omstandigheden prima bereikbaar is. Het nadeel is dat deze speelweide niet omheind is, dus voor honden die graag loslopen en goed luisteren is dit geschikt, maar voor jonge of onzekere honden kan dit beperkend zijn. Gelukkig zijn er wel 21 parken in de buurt waar je samen kunt wandelen, waaronder het nabijgelegen Moriaanpark en de Standaertsite.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Belle Vue",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0330089,
           "lon": 3.74035
@@ -105,56 +105,56 @@
     "intro": "Voor medische zorg zit je goed in Belle Vue. Dierenartsenpraktijk Botermarkt ligt op slechts 3 minuten wandelen, wat uitzonderlijk dichtbij is. Ook Herbots en De Viervoeter zijn binnen 8 minuten te voet bereikbaar, wat betekent dat je voor spoedgevallen of controles nooit lang onderweg bent.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Botermarkt",
         "street": "Hundelgemsesteenweg",
         "streetNumber": "6",
         "municipality": "Gent",
         "postalCode": "9050",
         "distance": "3 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0332212,
           "lon": 3.7415122
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Herbots",
         "street": "Brusselsesteenweg",
         "streetNumber": "35",
         "municipality": "Gent",
         "postalCode": "9050",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0410057,
           "lon": 3.7425297
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Viervoeter",
         "street": "Frans Spaestraat",
         "streetNumber": "27",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0388816,
           "lon": 3.73474
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Moscou",
         "street": "Jules de Saint-Genoisstraat",
         "streetNumber": "49A",
         "municipality": "Gentbrugge",
         "postalCode": "9050",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0301719,
           "lon": 3.7593946

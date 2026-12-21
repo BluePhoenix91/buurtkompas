@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Groen nabij",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Dichtbevolkt",
-      "icon": "fa-solid fa-people-roof"
+      "icon": "users-round"
     }
   ],
   "intro": "Brusselse Poort is een levendige stadswijk ten noordoosten van het centrum van Gent. Met ruim 10.000 inwoners op iets meer dan een vierkante kilometer woon je hier dicht op elkaar, maar de nabijheid van het Koning Albertpark en zes andere parken binnen wandelafstand compenseert dat. Voor wie van stedelijk gemak houdt maar niet zonder groene ruimte kan, biedt deze wijk een interessante balans.\n\nDe wijk heeft een duidelijk urbaan karakter met 43 bushaltes verspreid over het gebied. Je bent binnen 10 tot 15 minuten met het openbaar vervoer in het stadscentrum of bij het treinstation. Die bereikbaarheid maakt Brusselse Poort praktisch voor dagelijkse verplaatsingen en betekent ook dat voorzieningen als supermarkten, apothekers en de dierenarts goed toegankelijk zijn te voet of met de bus.\n\nDe uitdaging zit vooral in het vinden van omheinde speelruimte. De wijk heeft geen eigen hondenspeelweide, en de dichtstbijzijnde ligt op 17 minuten lopen. Wel heb je met zeven parken in de buurt genoeg variatie voor de dagelijkse wandeling. Koning Albertpark ligt letterlijk om de hoek (2 minuten), Muinkpark is op 5 minuten wandelen en Visserijpark op 6 minuten. Dat betekent dat je voor een rustige ochtend- of avondwandeling nooit ver hoeft te gaan.\n\nOp het vlak van veterinaire zorg zit je hier uitstekend. De praktijk van J. Van den Daele ligt aan het Graaf van Vlaanderenplein, op slechts 2 minuten wandelen. Voor wie zich prettiger voelt bij meerdere opties: De Viervoeter is op 9 minuten te voet bereikbaar. Als je hond plots ziek wordt, hoef je dus niet ver te zoeken.\n\nVoor hondenvoer en benodigdheden is de situatie wat minder ideaal. De dichtstbijzijnde gespecialiseerde dierenwinkel is Tom & Co op de Dendermondsesteenweg, op 13 minuten wandelen. De twee supermarkten in de wijk hebben weliswaar een basisassortiment, maar voor specifieke producten of advies ben je aangewezen op die iets langere wandeling.\n\nDe hoge bevolkingsdichtheid — ruim 8.000 inwoners per vierkante kilometer — brengt zowel voor- als nadelen met zich mee. Enerzijds betekent het meer drukte op straat en in de parken, vooral tijdens de spits. Anderzijds zorgt die dichtheid ook voor meer buurtleven en ontmoetingsmogelijkheden. Als je hond goed is gesocialiseerd en geen problemen heeft met andere honden, dan is dat prima. Voor angstige honden of wie rust zoekt, vraagt het wel wat meer planning om rustige momenten en plekken te vinden.\n\nMet een mediane huisprijs van €353.000 ligt Brusselse Poort in het middensegment voor Gent. Voor stedelijk wonen met parken op loopafstand en goede toegang tot voorzieningen is dat een redelijke prijs. De wijk trekt vooral mensen die dicht bij het centrum willen wonen maar wel groene ruimte waarderen, en voor wie openbaar vervoer belangrijker is dan een auto.\n\nDeze wijk is geschikt voor wie stedelijke dynamiek omarmt en geen moeite heeft met drukke omgevingen. Als je waarde hecht aan een omheinde hondenspeelweide waar je viervoeter los kan lopen, dan moet je bereid zijn om 15-20 minuten te lopen naar de dichtstbijzijnde opties. Voor wie vooral behoefte heeft aan variatie in wandelroutes en snelle toegang tot parken, is dit een fijne wijk.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "7 parken binnen 15 minuten wandelen",
       "detail": "Koning Albertpark om de hoek"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 dierenartspraktijken dichtbij",
       "detail": "J. Van den Daele op 2 minuten"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "13 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 dierenwinkels in de omgeving",
       "detail": "Tom & Co op 13 minuten"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen in de wijk zelf",
       "detail": "Dichtstbijzijnde op 17 min"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "43 bushaltes in de wijk",
       "detail": "Uitstekende dekking"
     }
@@ -81,10 +81,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet in Brusselse Poort zelf. De dichtstbijzijnde omheinde speelweide ligt op 17 minuten wandelen, in het noordelijk deel van Gent. Voor wie graag zijn viervoeter los wil laten lopen, vraagt dat wel wat extra inspanning. De zeven parken in en rond de wijk bieden wel volop ruimte voor aangelijnd wandelen en zijn ideaal voor wie vooral op zoek is naar variatie en groene paden.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0544861,
           "lon": 3.7463636
@@ -92,7 +92,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -102,28 +102,28 @@
     "intro": "Voor veterinaire zorg ben je in Brusselse Poort goed voorzien. De praktijk van J. Van den Daele ligt op het Graaf van Vlaanderenplein, op amper 2 minuten wandelen vanaf het centrum van de wijk. Heb je graag een alternatief? Dan is De Viervoeter op 9 minuten lopen een tweede optie.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "J. Van den Daele",
         "street": "Graaf van Vlaanderenplein",
         "streetNumber": "30",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "2 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0468627,
           "lon": 3.7328363
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Viervoeter",
         "street": "Frans Spaestraat",
         "streetNumber": "27",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "9 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0388816,
           "lon": 3.73474
@@ -135,42 +135,42 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet direct in de wijk. De dichtstbijzijnde is Tom & Co op de Dendermondsesteenweg, op 13 minuten wandelen. Voor wie dat te ver is: de meeste supermarkten in de wijk hebben een basisassortiment voor dagelijkse benodigdheden.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "13 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "22 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aleashop",
         "street": "Dendermondesteenweg",
         "streetNumber": "28",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0515972,
           "lon": 3.7594452

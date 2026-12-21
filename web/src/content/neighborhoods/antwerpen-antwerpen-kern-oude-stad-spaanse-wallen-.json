@@ -9,10 +9,10 @@
   "dateAdded": "2026-01-08",
   "inhabitants": 9206,
   "labels": [
-    { "text": "Historisch centrum", "icon": "fa-solid fa-landmark" },
-    { "text": "Stedelijk", "icon": "fa-solid fa-city" },
-    { "text": "Goed bereikbaar", "icon": "fa-solid fa-train" },
-    { "text": "Levendig", "icon": "fa-solid fa-champagne-glasses" }
+    { "text": "Historisch centrum", "icon": "landmark" },
+    { "text": "Stedelijk", "icon": "building-complex" },
+    { "text": "Goed bereikbaar", "icon": "train-front" },
+    { "text": "Levendig", "icon": "party-popper" }
   ],
   "intro": "Oude Stad (Spaanse Wallen) ligt in het levendige hart van Antwerpen, omringd door historische gevels, smalle straatjes en het iconische stadhuis op de Grote Markt. Hier woon je midden in de stad waar alles gebeurt: winkels, cafés en cultuur liggen allemaal binnen een paar minuten lopen. Met 9.206 inwoners op een compacte oppervlakte voel je de stedelijke energie op elke hoek, maar tegelijkertijd biedt de wijk ook verrassend groene uitwijkmogelijkheden op wandelafstand voor je dagelijkse routine.\n\nDe dichtstbijzijnde hondenparken liggen op 10 en 12 minuten wandelen — Frans Halsplein Dog Park en Hondenloopzone Zuidpark — en bieden ruimte om je viervoeter los te laten rennen. Voor de dagelijkse wandeling is er Lode Sebregts Parkje op 7 minuten, een kleinere groene oase tussen de historische straten. Met in totaal 5 hondenparken binnen redelijke afstand heb je voldoende keuze om je wandelroutine af te wisselen. De wijk heeft 2 gespecialiseerde dierenwinkels (KATshop en pet à porter) direct in de wijk op slechts 4 minuten lopen, wat dagelijkse boodschappen praktisch maakt.\n\nEen belangrijke afweging: er is geen dierenarts gevestigd in de wijk zelf. De dichtstbijzijnde praktijk, Dierenarts DAS, ligt op 16 minuten wandelen in de aangrenzende wijk. Voor acute situaties betekent dit dat je een taxi of auto nodig hebt, of bereid moet zijn om snel te voet te gaan. Voor routinecontroles en vaccinaties is de afstand goed te doen, maar wie prioriteit geeft aan een dierenarts om de hoek moet dit vooraf overwegen.\n\nMet 8 supermarkten, 23 bushaltes en het centraal station binnen handbereik is dit een uiterst praktische wijk voor wie het stedelijk leven omarmt. De bereikbaarheid is uitstekend: je bent binnen enkele minuten bij het openbaar vervoer voor uitstapjes naar de Scheldekaaien of het Rivierenhof. De stedelijke dichtheid (9.255 inwoners per km²) betekent wel dat je in een levendige, drukke omgeving woont waar rust en stilte schaars zijn. Wie graag een rustige straat met weinig verkeer zoekt, zal hier niet op zijn plek zijn. Maar voor wie geniet van het stedelijk leven, met alles binnen handbereik en voldoende hondenparken in de omgeving, biedt de Oude Stad een unieke mix van historisch karakter en hedendaags gemak.\n\nDeze wijk is geschikt voor stadsmensen die compactheid en centraliteit waarderen. Je woont midden in de actie, hebt snelle toegang tot winkels en voorzieningen, en kunt toch binnen 10 minuten naar een hondenpark wandelen. Tegelijk moet je accepteren dat medische zorg voor je hond niet om de hoek zit en dat je leeft in een drukke, dichtbevolkte omgeving. Voor wie beide aspecten kan combineren, is de Oude Stad een bijzonder plekje om te wonen in Antwerpen.",
   "coordinates": {
@@ -22,42 +22,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenparken binnen bereik",
       "detail": "Dichtstbijzijnde op 10 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 gespecialiseerde winkels",
       "detail": "KATshop en pet à porter"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "16 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde in aangrenzende wijk",
       "detail": "Geen praktijk in de wijk zelf"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "8 supermarkten in de wijk",
       "detail": "Boodschappen altijd dichtbij"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "1 min",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "23 bushaltes + centraal station",
       "detail": "Uitstekende bereikbaarheid"
     }
@@ -69,45 +69,45 @@
     "intro": "Met 5 hondenparken binnen redelijke afstand heb je voldoende keuze om je wandelroutine af te wisselen. De dichtstbijzijnde opties zijn Frans Halsplein Dog Park (10 minuten) en Hondenloopzone Zuidpark (12 minuten). Let op: geen van deze parken is omheind, dus een goede roepnaam is essentieel. Voor een omheinde speelweide kun je terecht bij Dog Park Zuid op 28 minuten wandelen.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Frans Halsplein Dog Park",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.2209407, "lon": 4.4119228 },
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenloopzone Zuidpark",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.21199, "lon": 4.3929137 },
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dog Park Noord",
         "distance": "22 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.230723, "lon": 4.4182077 },
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dog Park Luchtbal",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.2365687, "lon": 4.4028002 },
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dog Park Zuid",
         "distance": "28 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.2009318, "lon": 4.412667 },
         "features": [
-          { "text": "Omheind terrein", "icon": "fa-solid fa-fence" }
+          { "text": "Omheind terrein", "icon": "fence" }
         ]
       }
     ]
@@ -116,47 +116,47 @@
     "intro": "Er is geen dierenartspraktijk gevestigd in de Oude Stad zelf. De dichtstbijzijnde opties liggen in de aangrenzende wijken: Dierenarts DAS op 16 minuten wandelen en een praktijk in de noordelijke wijk op 17 minuten. Voor routinecontroles is dit goed te doen, maar bij acute situaties moet je rekening houden met de afstand.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts DAS",
         "street": "Nassaustraat",
         "streetNumber": "18A",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.230521, "lon": 4.4050374 }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts praktijk",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.2262093, "lon": 4.4174961 }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Tony De Vries",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.204489, "lon": 4.404204 }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsencentrum De Merode",
         "street": "Grotesteenweg",
         "streetNumber": "78",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.1975816, "lon": 4.4171474 }
       }
     ]
@@ -165,25 +165,25 @@
     "intro": "Voor benodigdheden zit je hier uitstekend: 2 gespecialiseerde dierenwinkels liggen direct in de wijk op slechts 4 minuten lopen. KATshop en pet à porter bieden een goed assortiment, en de 8 supermarkten in de wijk hebben vaak een basisassortiment.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "KATshop",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.2221272, "lon": 4.4022574 }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": { "lat": 51.2176989, "lon": 4.4038982 }
       }
     ]

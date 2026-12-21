@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Rustige woonwijk",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Nabij Drongen",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "De Roos is een rustige residentiële wijk aan de westrand van Gent, tussen het centrum en Drongen. Met 2.742 inwoners is het hier kleinschalig en overzichtelijk — je woont vlakbij groen, maar wel verder van de stedelijke drukte en voorzieningen.\n\nVoor wie hier met een hond woont, is De Roos een wijk met duidelijke trade-offs. Groen is er voldoende: meerdere kleine parkjes liggen binnen 10 tot 15 minuten wandelen, en richting het noorden vind je de Vinderhoutse bossen op een kleine 20 minuten. Voor de dagelijkse ochtend- of avondwandeling heb je dus opties genoeg. Ook voor medische zorg zit je goed: Dierenarts Inge Verboven ligt op amper 5 minuten te voet in de Congregatiestraat, en er is nog een tweede praktijk op 7 minuten.\n\nWat je hier niet vindt, zijn hondenspeelweiden of dierenwinkels in de buurt. De dichtstbijzijnde omheinde hondenspeelweide ligt op ruim 30 minuten wandelen richting het centrum, wat voor dagelijks gebruik meestal te ver is. Voor voeding en benodigdheden reken je op supermarkten met een klein assortiment, of je rijdt even naar een gespecialiseerde dierenwinkel elders in Gent. Deze wijk is dus vooral geschikt als je de voorkeur geeft aan rust en natuur boven directe toegang tot hondenvoorzieningen.\n\nQua karakter is De Roos eerder dorps dan stedelijk. De bevolkingsdichtheid ligt met 1.517 inwoners per km² een stuk lager dan in centrale Gentse wijken, en je merkt dat in het straatbeeld: meer ruimte, minder verkeer, rustigere straten. Dat maakt het fijn voor langere wandelingen zonder drukte, maar betekent ook dat je voor boodschappen, restaurants of cultuur naar buiten de wijk moet.\n\nWie zich hier thuisvoelt? Wie van stilte houdt, graag in het groen wandelt, en geen moeite heeft om voor specifieke hondenbenodigdheden even te rijden of naar een ander deel van Gent te gaan. Wie juist zoekt naar een levendige hondenbuurt met speelweiden, dierenwinkels en veel andere hondeneigenaren, kan beter in een centralere Gentse wijk kijken.\n\nDe huizenprijzen liggen met een mediaan van €353.000 vergelijkbaar met andere residentiële wijken rond Gent. Je betaalt hier voor rust en groen, niet voor stedelijk gemak. De wijk deelt postcode 9031 met omliggende buurten, wat het zoeken naar woningen iets breder maakt.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 praktijken binnen 10 min",
       "detail": "Dichtstbijzijnde: Inge Verboven"
     },
     {
-      "icon": "fa-solid fa-leaf",
+      "icon": "leaf",
       "title": "Groene ruimte",
       "distance": "9 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere parkjes nabij",
       "detail": "Vinderhoutse bossen op 19 min"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "32 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen in de wijk zelf",
       "detail": "Dichtstbijzijnde omheind terrein"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "—",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Niet in de directe omgeving",
       "detail": "Supermarkten met basisassortiment"
     }
@@ -73,28 +73,28 @@
     "intro": "Voor veterinaire zorg zit je in De Roos goed. Twee dierenartsen liggen binnen 10 minuten wandelen, met de praktijk van Inge Verboven op amper 5 minuten in de Congregatiestraat als dichtstbijzijnde optie.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Inge Verboven",
         "street": "Congregatiestraat",
         "streetNumber": "12A",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "5 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0520524,
           "lon": 3.6536824
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Hans Smet",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0584423,
           "lon": 3.6591565

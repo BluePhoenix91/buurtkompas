@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Rustige woonwijk",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Veel groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Laagbouw",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "'T SCHAARKEN is een ruime woonwijk aan de zuidwestelijke rand van Gent, waar lage bebouwing en groene lanen het beeld bepalen. Met slechts 1.196 inwoners per km² en 6 parken binnen de wijkgrenzen vind je hier relatief veel ruimte voor de dagelijkse wandeling — fijn als je waarde hecht aan rust en groen zonder al te ver van de stad te wonen.\n\nDe wijk voelt suburbaan: je loopt hier tussen eengezinswoningen, tuinen en brede straten met fietspaden. Het Zonnebloempark ligt op 7 minuten wandelen, Buurtpark Hekers op evenveel afstand, en voor langere uitstappen heb je het Zwijntjesbos en Park de Ghellinck d'Elsegem binnen handbereik. Dankzij 46 bushaltes verspreid over de wijk kun je gemakkelijk naar het centrum of omliggende gemeenten. Een treinstation is er niet in de buurt — het dichtstbijzijnde ligt op ruim 4 kilometer afstand — maar voor autobezitters is de aansluiting op de belangrijkste uitvalswegen prima geregeld.\n\nVoor wie met een viervoeter woont, biedt 'T SCHAARKEN een behoorlijke basis. Je hebt 2 dierenartsen binnen de wijk: Dierenartspraktijk Thas op 7 minuten lopen en Dierenarts Marty op 13 minuten. Voor spoed of specialistische zorg zijn er ook opties net buiten de wijk, zoals AnimaPlus in De Pinte. Een omheinde hondenspeelweide vind je niet in de directe omgeving — de dichtstbijzijnde liggen op ruim een halfuur wandelen in aangrenzende wijken — maar met 14 parken binnen 2 kilometer heb je meer dan genoeg variatie voor de dagelijkse uitlaatrondes. De meeste lokale bewoners gebruiken de grotere parken zoals Zonnebloempark of het Zwijntjesbos als ontmoetingsplek.\n\nEen dierenwinkel binnen de wijk is er niet; de dichtstbijzijnde gespecialiseerde zaak ligt op bijna een halfuur rijden. Voor standaard voer en benodigdheden kun je terecht bij de lokale supermarkt, maar voor een echt assortiment moet je de wijk uit. Dat geldt ook voor andere voorzieningen: met 1 supermarkt, 2 apotheken en 2 scholen is de basisinfrastructuur aanwezig, maar voor meer specialistische winkels of horeca rijd of fiets je naar het centrum van Gent of naar naburige gemeenten zoals De Pinte.\n\n'T SCHAARKEN is eerder iets voor wie rust en ruimte belangrijk vindt dan voor wie stedelijke dynamiek zoekt. Je woont hier in een groene, kinderrijke omgeving met voldoende buitenruimte voor dagelijkse wandelingen, maar je mist de directe nabijheid van cafés, winkels of een bruisend buurtleven. Wie een auto heeft en graag regelmatig naar grotere natuurgebieden wil, zit hier goed; wie liever alles op loopafstand wil, kiest beter voor een compactere stadswijk. De prijs ligt met een mediane huisprijs van €353.000 in lijn met andere randwijken in Gent — niet goedkoop, maar ook niet extreem.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "6 parken in de wijk, 14 binnen 2 km",
       "detail": "Dichtstbijzijnde op 110 meter"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 praktijken binnen de wijk",
       "detail": "Dierenartspraktijk Thas op 527 m"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "34 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen omheinde speelweide nabij",
       "detail": "Dichtstbijzijnde op 2,7 km"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "5,4 km",
-      "distanceIcon": "fa-solid fa-car",
+      "distanceIcon": "car",
       "description": "Geen gespecialiseerde zaak nabij",
       "detail": "Supermarkt voor basisboodschappen"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Overal",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "46 bushaltes in de wijk",
       "detail": "Goed bereikbaar zonder auto"
     }
@@ -85,42 +85,42 @@
     "intro": "Voor medische zorg ben je in 'T SCHAARKEN goed voorzien. Je hebt 2 dierenartspraktijken binnen de wijk, beide op wandelafstand van de meeste woningen. Voor spoedgevallen of specialistische behandelingen zijn er ook opties net buiten de wijk.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartspraktijk Thas",
         "street": "Heerweg-Zuid",
         "streetNumber": "9",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0025368,
           "lon": 3.7139738
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Marty",
         "street": "Heerweg-Noord",
         "streetNumber": "88",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "13 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0066818,
           "lon": 3.7173101
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AnimaPlus",
         "street": "Grote Steenweg",
         "streetNumber": "15-17",
         "municipality": "De Pinte",
         "postalCode": "9840",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9947067,
           "lon": 3.6840865

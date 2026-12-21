@@ -4,22 +4,22 @@ using Pipeline.Core.Services;
 namespace Pipeline.Core.Mappers;
 
 /// <summary>
-/// Maps enums to Font Awesome icon classes.
+/// Maps enums to Lucide icon names.
 /// </summary>
 public static class IconMapper
 {
     /// <summary>
-    /// Gets the Font Awesome icon class for a card type.
+    /// Gets the Lucide icon name for a card type.
     /// </summary>
     public static string GetIcon(CardType cardType) => cardType switch
     {
-        CardType.DogParks => "fa-solid fa-dog",
-        CardType.Parks => "fa-solid fa-tree",
-        CardType.Vets => "fa-solid fa-stethoscope",
-        CardType.PetStores => "fa-solid fa-bone",
-        CardType.Supermarkets => "fa-solid fa-cart-shopping",
-        CardType.Transit => "fa-solid fa-bus",
-        _ => "fa-solid fa-circle-question"
+        CardType.DogParks => "dog",
+        CardType.Parks => "tree-deciduous",
+        CardType.Vets => "stethoscope",
+        CardType.PetStores => "bone",
+        CardType.Supermarkets => "shopping-cart",
+        CardType.Transit => "bus",
+        _ => "circle-question-mark"
     };
 
     /// <summary>
@@ -27,14 +27,14 @@ public static class IconMapper
     /// </summary>
     public static string GetDistanceIcon(TravelMode travelMode) => travelMode switch
     {
-        TravelMode.Walking => "fa-solid fa-person-walking",
-        TravelMode.Biking => "fa-solid fa-bicycle",
-        TravelMode.Car => "fa-solid fa-car",
-        _ => "fa-solid fa-person-walking"
+        TravelMode.Walking => "person-walking",
+        TravelMode.Biking => "bike",
+        TravelMode.Car => "car",
+        _ => "person-walking"
     };
 
     /// <summary>
     /// Gets the distance icon (walking by default).
     /// </summary>
-    public static string GetDistanceIcon() => "fa-solid fa-person-walking";
+    public static string GetDistanceIcon() => "person-walking";
 }

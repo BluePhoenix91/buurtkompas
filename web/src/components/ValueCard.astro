@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 interface Props {
   icon: string;
   title: string;
@@ -12,7 +13,7 @@ const {
   icon,
   title,
   distance,
-  distanceIcon = "fa-regular fa-person-walking",
+  distanceIcon = "person-walking",
   description,
   detail,
 } = Astro.props;
@@ -21,11 +22,11 @@ const {
 <article class="value-card">
   <header>
     <div>
-      <i class={icon}></i>
+      <Icon name={icon} />
       <h3>{title}</h3>
     </div>
     <span class="distance">
-      <i class={distanceIcon}></i>
+      {distanceIcon && <Icon name={distanceIcon} />}
       {distance}
     </span>
   </header>
@@ -33,7 +34,7 @@ const {
   <div class="value-content">
     <p>{description}</p>
     <div>
-      <i class="fa-regular fa-map-pin"></i>
+      <Icon name="map-pin" />
       {detail}
     </div>
   </div>

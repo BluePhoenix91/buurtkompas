@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     },
     {
       "text": "Levendig",
-      "icon": "fa-solid fa-champagne-glasses"
+      "icon": "party-popper"
     }
   ],
   "intro": "Atheneum in de Stationswijk is een levendige stadswijk in hartje Antwerpen, op een steenworp van het Centraal Station. Wonen doe je hier compact en stedelijk: met meer dan 13.000 inwoners per vierkante kilometer zit je midden in de stedelijke drukte. Voor baasjes die van een actieve stadsomgeving houden en korte afstanden waarderen, heeft deze wijk veel te bieden — maar wie rust en ruimte zoekt, kijkt beter verder.\n\nDe ligging is het grootste troef: met 3 treinstations en 67 bushaltes binnen de wijk ben je in een mum van tijd overal. Het Stadspark ligt op 8 minuten wandelen en dichter bij huis vind je de compacte Samentuin De Buurt, perfect voor een snelle ochtendwandeling. Hondenparken zijn er genoeg: 5 losloopterreinen liggen binnen 20 minuten lopen, waaronder het nabije Hondenpark Frans Halsplein op 10 minuten. Het dichtstbijzijnde omheinde terrein vind je op 16 minuten.\n\nVoor de dagelijkse boodschappen hoef je niet ver: met 13 supermarkten in de buurt is alles binnen handbereik. Ook gespecialiseerde dierenbenodigdheden vind je dichtbij — dierenwinkel De Pauw op de Oudevaartplaats ligt op 11 minuten wandelen, en pet à porter op de Schrijnwerkersstraat is een kwartier lopen. Voor medische zorg moet je iets verder de wijk uit: de dichtstbijzijnde dierenarts ligt op 14 minuten, en binnen een straal van 25 minuten heb je keuze uit 5 praktijken.\n\nDe hoge dichtheid heeft ook een keerzijde: groene ruimte is schaars. De wijk telt slechts 2 parken, en hoewel het Stadspark aangenaam is, mis je de rust van grotere groene zones. Voor baasjes met energieke honden die dagelijks veel uitloop nodig hebben, kan dat beperkend voelen. De omliggende wijken zoals Borgerhout en Oostwijk bieden wel meer parken, maar dan ben je snel 20 minuten onderweg.\n\nQua karakter is de Stationswijk dynamisch en divers. Je woont tussen reizigers, studenten en jonge professionals in een buurt die constant in beweging is. Dat maakt het levendig, maar ook rumoerig — wie 's avonds rust zoekt, vindt die hier niet altijd. De centrale ligging betekent ook dat parkeren lastig is, en met de auto uitwijken naar grotere groengebieden vergt geduld.\n\nDe mediaanprijs voor een woning ligt op €353.000, wat voor een centrumwijk in Antwerpen redelijk is. De wijk is vooral interessant voor baasjes met kleinere honden die weinig buitenruimte eisen, of voor wie mobiliteit belangrijker is dan een tuin of uitgestrekte grasvelden. Met het Centraal Station om de hoek en alle voorzieningen binnen een kwartier wandelen, leef je hier efficiënt en praktisch.\n\nSamenvattend: Atheneum in de Stationswijk is een typische stadswijk voor wie stedelijk gemak waardeert boven groene ruimte. De nabijheid van treinstations, winkels en hondenparken maakt het praktisch, maar je moet bereid zijn om je comfort in een drukke, compacte omgeving te vinden. Praktisch voor baasjes die van korte wandelingen houden en geen behoefte hebben aan uitgestrekte natuur — minder geschikt als je dagelijks grote losloopgebieden nodig hebt.",
@@ -30,50 +30,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenparken binnen 20 minuten",
       "detail": "Dichtstbijzijnde op Frans Halsplein"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 praktijken binnen 25 minuten",
       "detail": "Dierenarts praktijk het dichtst"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "11 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 dierenwinkels in de buurt",
       "detail": "De Pauw op Oudevaartplaats"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Groen",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 parken nabij",
       "detail": "Stadspark en Samentuin De Buurt"
     },
     {
-      "icon": "fa-solid fa-train",
+      "icon": "train-front",
       "title": "Openbaar vervoer",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 stations en 67 bushaltes",
       "detail": "Centraal Station om de hoek"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "13 supermarkten in de wijk",
       "detail": "Alles binnen handbereik"
     }
@@ -85,10 +85,10 @@
     "intro": "Met 5 hondenparken binnen 20 minuten wandelen heb je genoeg keuze voor losloopplekken. Het dichtstbijzijnde is Hondenpark Frans Halsplein op 10 minuten, ideaal voor een snelle ochtenduitlaat. Voor omheinde terreinen loop je iets verder, maar binnen een kwartier vind je veilige speelruimte voor je viervoeter.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Frans Halsplein",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2209407,
           "lon": 4.4119228
@@ -96,10 +96,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2264241,
           "lon": 4.4290142
@@ -107,15 +107,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2271939,
           "lon": 4.4327765
@@ -123,15 +123,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2289177,
           "lon": 4.4309176
@@ -139,10 +139,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.230723,
           "lon": 4.4182077
@@ -155,56 +155,56 @@
     "intro": "Voor medische zorg moet je iets verder de wijk uit, maar binnen een straal van 25 minuten wandelen heb je keuze uit 5 dierenartspraktijken. De dichtstbijzijnde optie ligt op 14 minuten, wat voor spoedgevallen acceptabel is — hoewel je bij acute nood mogelijk de auto moet nemen.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts praktijk",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2262093,
           "lon": 4.4174961
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Tony De Vries",
         "street": "Ballaarstraat",
         "streetNumber": "6",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "22 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.204489,
           "lon": 4.404204
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts DAS",
         "street": "Nassaustraat",
         "streetNumber": "18A",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.230521,
           "lon": 4.4050374
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
@@ -216,56 +216,56 @@
     "intro": "Voor dierenbenodigdheden heb je meerdere opties nabij. De Pauw op de Oudevaartplaats is het dichtst (11 minuten wandelen), en binnen 20 minuten vind je nog 3 andere winkels zoals pet à porter en KATshop. De meeste supermarkten in de wijk hebben ook een basisassortiment voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Schrijnwerkersstraat",
         "streetNumber": "19",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2176989,
           "lon": 4.4038982
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "KATshop",
         "street": "Lange Koepoortstraat",
         "streetNumber": "54",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2221272,
           "lon": 4.4022574
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Pawlov",
         "street": "Kasteelpleinstraat",
         "streetNumber": "57",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2100286,
           "lon": 4.402138

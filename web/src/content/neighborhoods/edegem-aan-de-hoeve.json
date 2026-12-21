@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     }
   ],
   "intro": "Aan De Hoeve is een residentiële wijk in Edegem, gelegen nabij Antwerpen. Met zijn rustige karakter en ruime groenvoorziening biedt deze wijk een aangename woonomgeving voor wie het stedelijke achter zich wil laten zonder ver van de stad te wonen. De wijk herbergt ongeveer 9.500 inwoners verspreid over een relatief ruim gebied, wat zorgt voor voldoende ademruimte en een groene uitstraling.\n\nVoor een dagelijkse wandeling vind je hier een omheinde hondenspeelweide op 6 minuten, een veilige speelplek waar je hond vrij kan spelen. Daarnaast beschikt de wijk over maar liefst 12 parken en groene zones binnen handbereik, waaronder het Gemeentelijk Park Heihoefseweg en het Elysiapark. Voor de dagelijkse wandeling heb je dus volop keuze, met groengebieden al vanaf 3 minuten lopen.\n\nDe bereikbaarheid is goed geregeld met 30 bushaltes verspreid over de wijk, waardoor je vlot naar Antwerpen of andere omliggende gemeenten kunt. Voor de dagelijkse boodschappen vind je in de wijk zelf een supermarkt, en ook apotheken zijn goed vertegenwoordigd met 5 vestigingen. Scholen zijn met 2 opties aanwezig, wat de wijk geschikt maakt voor gezinnen.\n\nEen aandachtspunt is de veterinaire zorg: hoewel er één dierenarts in de wijk zelf is (op 11 minuten wandelen), liggen de overige praktijken verder weg in de omliggende wijken van Antwerpen. Dat vraagt wat planning bij niet-acute consulten, maar voor spoedgevallen ben je dus wel dichtbij. Hetzelfde geldt voor gespecialiseerde dierenwinkels — die vind je niet in de wijk zelf, maar op ongeveer een halfuur lopen in de omgeving. Voor dagelijkse benodigdheden kun je terecht bij de lokale supermarkt, en voor grotere aankopen plan je een uitstap naar een Tom & Co of De Pauw in de omgeving.\n\nDe woningmarkt laat een mediane prijs zien van €430.000, wat aan de hogere kant is vergeleken met andere wijken in de regio. Dat weerspiegelt het rustige, groene karakter en de goede ligging nabij Antwerpen. Deze wijk is praktisch voor wie ruimte en groen zoekt, en graag een rustige woonomgeving combineert met stedelijke nabijheid. Voor wie van lange wandelingen houdt en niet dagelijks een gespecialiseerde dierenwinkel nodig heeft, biedt Aan De Hoeve een fijne uitvalsbasis.\n\nWel moet je er rekening mee houden dat je zonder auto minder mobiel bent voor bepaalde voorzieningen. De 30 bushaltes compenseren dit deels, maar voor wie gewend is aan alles binnen 5 minuten te hebben, vraagt deze wijk wat meer planning. Het ontbreken van een treinstation betekent dat je voor langere ritten afhankelijk bent van de bus of de auto. Maar wie dat er graag voor over heeft, krijgt er een groene, rustige leefomgeving met volop ruimte voor dagelijkse wandelingen voor terug.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 omheinde speelweide",
       "detail": "Op 6 minuten wandelen"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "12 parken in de wijk",
       "detail": "Dichtstbijzijnde op 3 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "11 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 praktijk in de wijk",
       "detail": "Dichtstbijzijnde op 11 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "29 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 winkels in de omgeving",
       "detail": "Dichtstbijzijnde op 29 min"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Direct",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "30 bushaltes",
       "detail": "Goede bereikbaarheid"
     }
@@ -81,10 +81,10 @@
     "intro": "De wijk beschikt over één officiële hondenspeelweide op 6 minuten wandelen. Dit omheinde terrein biedt een veilige plek om vrij te spelen en te socializen met andere honden. Voor afwisseling zijn er daarnaast 12 parken en groene zones binnen handbereik, waaronder het Gemeentelijk Park Heihoefseweg en het Elysiapark.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Aan De Hoeve",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1522583,
           "lon": 4.4225606
@@ -92,7 +92,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -102,28 +102,28 @@
     "intro": "Voor veterinaire zorg kun je in de wijk terecht bij L Feyen op 11 minuten wandelen. Andere praktijken liggen verder weg in de omliggende wijken van Antwerpen, wat bij niet-acute consulten wat planning vraagt.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "L Feyen",
         "street": "Ten Bogaerdeplein",
         "streetNumber": "5",
         "municipality": "Edegem",
         "postalCode": "2650",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1632823,
           "lon": 4.4245756
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Karibu",
         "street": "Frans van Dunlaan",
         "streetNumber": "81",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1731595,
           "lon": 4.4306608
@@ -135,42 +135,42 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. De dichtstbijzijnde opties zijn Petpret en Tom & Co, beide op ongeveer een halfuur lopen in de omgeving. Voor dagelijkse benodigdheden heeft de lokale supermarkt vaak een basisassortiment.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Petpret",
         "street": "Adres niet vermeld",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1763914,
           "lon": 4.4243879
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Boomsesteenweg",
         "streetNumber": "935",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "30 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1548503,
           "lon": 4.3846645
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Heistraat",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2610",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1716481,
           "lon": 4.3945334

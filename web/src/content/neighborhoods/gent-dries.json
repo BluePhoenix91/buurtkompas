@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Rustig wonen",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Woonwijk",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     }
   ],
   "intro": "Dries is een rustige woonwijk aan de zuidelijke rand van Gent, tussen Gentbrugge en Merelbeke. Met 8189 inwoners verspreid over een relatief grote oppervlakte woon je hier ruimer dan in het drukke stadscentrum, maar wel met de stad binnen handbereik. De wijk heeft een residentieel karakter met vooral eengezinswoningen en kleinere appartementscomplexen, en een bevolkingsdichtheid van 2130 inwoners per vierkante kilometer — dat is vergelijkbaar met andere randwijken rond Gent.\n\nVoor wie van rustig wonen houdt, biedt Dries een aangenaam leefritme met voldoende groene ruimte voor dagelijkse wandelingen. De wijk telt 6 parken binnen wandelafstand, waaronder het Frans Tochpark en het Arbedpark. De dichtstbijzijnde ligt op amper 4 minuten lopen vanaf het centrum van de wijk. Er is ook een hondenspeelweide op 8 minuten wandelen, al is die niet omheind — voor wie een veilige speelplek zonder leiband zoekt, vraagt dat extra oplettendheid.\n\nDe belangrijkste trade-off is de beperkte voorzieningen binnen de wijk zelf. Voor een dierenarts moet je naar buiten de wijk: de dichtstbijzijnde praktijk ligt in Destelbergen (19 minuten lopen) of Gentbrugge (21 minuten). Ook voor gespecialiseerde dierenwinkels ben je aangewezen op Aleashop in Destelbergen (18 minuten) of Maxi Zoo in Melle (24 minuten). Voor wie geen auto heeft, kan dat onpraktisch zijn bij spoedgevallen of voor het ophalen van zwaar voer. Wel vind je in de wijk zelf een supermarkt met basisassortiment voor je viervoeter, en met 21 bushaltes in de wijk ben je redelijk mobiel.\n\nDries is een wijk voor wie rust en ruimte zoekt zonder te ver van de stad te wonen. De groene wandelomgeving en het rustige straatbeeld maken het aantrekkelijk voor dagelijkse uitlaatrondes, maar je moet bereid zijn om voor specialistische zorg en spullen wat verder te rijden of lopen. Voor jonge, actieve honden die veel vrij willen lopen, is het gebrek aan een omheinde hondenspeelweide een minpunt — maar de ruime parken bieden genoeg alternatief voor wie aan de leiband blijft. De mediaanprijs van €353.000 voor een woning ligt in lijn met andere randwijken in Gent, wat de wijk toegankelijker maakt dan de duurdere centrumwijken.\n\nMet je eigen postcode (9050) is het makkelijk om woningen specifiek voor deze wijk te filteren op immowebsites. De wijk trekt vooral gezinnen en senioren die van rust houden, en minder studenten of jonge professionals die de bruisende stadsdynamiek zoeken. Praktisch voor wie rust en groen waardeert en bereid is om voor voorzieningen wat verder te gaan — minder geschikt als je specialistische hondenzorg binnen enkele minuten nodig hebt.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 hondenspeelweide in de buurt",
       "detail": "Niet omheind, 8 min lopen"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "19 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde in Destelbergen",
       "detail": "Cedivet op 19 min lopen"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "18 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Aleashop in Destelbergen",
       "detail": "18 min te voet"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "6 parken in de buurt",
       "detail": "Dichtstbijzijnde op 4 min"
     }
@@ -69,10 +69,10 @@
     "intro": "Er is één hondenspeelweide op 8 minuten wandelen vanaf het centrum van de wijk. Het terrein is niet omheind, wat betekent dat je viervoeter niet volledig vrij kan lopen. Voor wie een veilig omheind terrein zoekt waar de hond zonder leiband kan spelen, is dit een belangrijk minpunt. De 6 parken in de wijk bieden wel voldoende alternatieve wandelruimte, al blijft je hond daar aan de leiband.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Dries",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0385626,
           "lon": 3.7671307
@@ -85,56 +85,56 @@
     "intro": "In Dries zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde opties liggen in Destelbergen (19 minuten lopen) en Gentbrugge (21 minuten). Voor spoedgevallen kan die afstand onpraktisch zijn als je geen auto hebt, al zijn de praktijken wel bereikbaar met het openbaar vervoer of de fiets.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartspraktijk Cedivet",
         "street": "Dendermondesteenweg",
         "streetNumber": "24",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0518026,
           "lon": 3.7591682
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Moscou",
         "street": "Jules de Saint-Genoisstraat",
         "streetNumber": "49A",
         "municipality": "Gentbrugge",
         "postalCode": "9050",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0301719,
           "lon": 3.7593946
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Sofie Breugelmans",
         "street": "Unknown",
         "streetNumber": "Unknown",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "22 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0523672,
           "lon": 3.7550973
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Van de Walle",
         "street": "Unknown",
         "streetNumber": "Unknown",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0595905,
           "lon": 3.752562
@@ -146,42 +146,42 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. De dichtstbijzijnde opties zijn Aleashop in Destelbergen (18 minuten lopen) en Maxi Zoo in Melle (24 minuten). Voor wie geen auto heeft, kan het ophalen van zwaar voer of grote bestellingen lastig zijn. De supermarkt in de wijk heeft wel een basisassortiment voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aleashop",
         "street": "Dendermondesteenweg",
         "streetNumber": "28",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0515972,
           "lon": 3.7594452
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Brusselsesteenweg",
         "streetNumber": "2",
         "municipality": "Melle",
         "postalCode": "9090",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.025379,
           "lon": 3.7710589
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457

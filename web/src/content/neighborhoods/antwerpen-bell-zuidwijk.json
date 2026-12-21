@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Levendig",
-      "icon": "fa-solid fa-champagne-glasses"
+      "icon": "party-popper"
     }
   ],
   "intro": "Bell (Zuidwijk) is een stedelijke wijk in het zuiden van Antwerpen waar stedelijk gemak en groene ruimte samenkomen. Met het stadscentrum binnen handbereik en een uitgebreid aanbod aan parken combineer je hier alle voordelen van stadsleven met voldoende buitenruimte voor je dagelijkse wandeling. De wijk telt ruim 15.800 inwoners en heeft een compact karakter met korte afstanden naar voorzieningen.\n\nVoor wie hier woont, zijn er 6 parken verspreid over en rondom de wijk. Het dichtstbijzijnde park ligt op slechts 5 minuten wandelen, wat de dagelijkse ochtend- en avondwandelingen praktisch maakt. Voor echte uitlaatbeurten zijn er 2 hondenparken binnen 11 minuten te voet, waaronder het omheinde Hondenpark Desguinlei. Deze mix van gewone parken en specifieke hondenfaciliteiten geeft je flexibiliteit in je routine.\n\nDe bereikbaarheid is een sterk punt: met 33 bushaltes en 1 treinstation in de wijk ben je snel overal. Voor boodschappen heb je de keuze uit 5 supermarkten, en ook de dichtstbijzijnde dierenwinkel Pawlov bereik je te voet in 14 minuten. Voor medische zorg ligt Dierenarts Tony De Vries op 12 minuten wandelen, al is het aantal dierenartsen binnen korte afstand beperkt – iets om rekening mee te houden als je graag meerdere opties dichtbij hebt.\n\nWat Bell vooral typeert is de stedelijke dichtheid: met 8.068 inwoners per vierkante kilometer woon je hier tussen de bedrijvigheid. Dat betekent leven in een levendige omgeving met veel beweging op straat, maar ook met de bijbehorende geluidsoverlast en drukte. Voor wie juist op zoek is naar de energie van het stadsleven is dit een pluspunt. Wie rustige, brede wandelpaden of open velden prefereert, zal merken dat het hier compacter en drukker is.\n\nDe huizenprijzen liggen met een mediaan van €353.000 rond het gemiddelde voor Antwerpen. De wijk deelt de postcode 2000 met meerdere wijken, wat woningzoekportals minder specifiek maakt bij je zoekopdracht. Bell ligt strategisch tussen andere zuidelijke wijken als Gerechtshof en Albertpark, wat je ook extra opties geeft als je de omgeving verkent.\n\nAls stedelijk wonende die waarde hecht aan bereikbaarheid, een ruim aanbod aan parken en voorzieningen binnen loopafstand, is Bell een praktische keuze. Het is geen rustige groene wijk, maar een levendige stadswijk waar je alles dichtbij hebt. Praktisch voor wie Antwerpen graag op wandelafstand wil ervaren, minder geschikt voor wie vooral rust en ruimte zoekt.",
@@ -34,50 +34,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 hondenparken binnen 11 minuten",
       "detail": "Waaronder omheind park Desguinlei"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "12 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 dierenartsen in de wijk",
       "detail": "Dichtstbijzijnde op 12 min lopen"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 dierenwinkels beschikbaar",
       "detail": "Pawlov op 14 min, meerdere opties"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "6 parken binnen handbereik",
       "detail": "Konijnenwei op 5 min lopen"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "Binnen de wijk",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 supermarkten in de wijk",
       "detail": "Dagelijkse boodschappen dichtbij"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Binnen de wijk",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "33 bushaltes + 1 station",
       "detail": "Uitstekend bereikbaar"
     }
@@ -89,10 +89,10 @@
     "intro": "Voor wie hier woont zijn er 2 hondenparken binnen korte afstand. Het dichtstbijzijnde ligt op 10 minuten wandelen, en Hondenpark Desguinlei – met een volledige omheining – is slechts een minuut verder. Beide parken liggen buiten de wijk zelf maar zijn goed te bereiken. Daarnaast heb je 6 gewone parken in de wijk, waarvan de dichtstbijzijnde binnen 5 minuten loopt. Voor variatie in je wandelingen heb je dus meer dan genoeg opties.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Desguinlei",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1962547,
           "lon": 4.3950541
@@ -100,15 +100,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark (nabij Park aan de Stroom)",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2060348,
           "lon": 4.3801663
@@ -121,28 +121,28 @@
     "intro": "Voor medische zorg zijn er 2 dierenartsen bereikbaar vanuit Bell. De dichtstbijzijnde is Dierenarts Tony De Vries op 12 minuten wandelen. Met slechts 1 praktijk binnen 15 minuten is het aanbod wel beperkt voor wie graag meerdere opties nabij wil hebben. Voor spoedgevallen of een second opinion moet je iets verder reizen naar andere wijken of de ringzone.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Tony De Vries",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.204489,
           "lon": 4.404204
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsencentrum De Merode",
         "street": "Grotesteenweg",
         "streetNumber": "78",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1975816,
           "lon": 4.4171474
@@ -154,56 +154,56 @@
     "intro": "Voor hondenvoer en speelgoed zijn er 5 dierenwinkels in de wijk van Bell. De dichtstbijzijnde is Pawlov op de Kasteelpleinstraat, op 14 minuten wandelen. Verdere opties zoals De Pauw en pet à porter liggen op 22-23 minuten. Voor snelle aankopen hebben de meeste supermarkten in de wijk ook een basisassortiment, wat praktisch is voor de dagelijkse behoeften.",
     "stores": [
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "name": "Pawlov",
       "street": "Kasteelpleinstraat",
       "streetNumber": "57",
       "municipality": "Antwerpen",
       "postalCode": "2000",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "coordinates": {
         "lat": 51.2100286,
         "lon": 4.402138
       }
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "name": "De Pauw",
       "street": "Oudevaartplaats",
       "streetNumber": "55",
       "municipality": "Antwerpen",
       "postalCode": "2000",
       "distance": "22 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "coordinates": {
         "lat": 51.213601,
         "lon": 4.4094113
       }
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "name": "pet à porter",
       "street": "Unnamed",
       "streetNumber": "0",
       "municipality": "Antwerpen",
       "postalCode": "2000",
       "distance": "23 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "coordinates": {
         "lat": 51.2176989,
         "lon": 4.4038982
       }
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "name": "KATshop",
       "street": "Unnamed",
       "streetNumber": "0",
       "municipality": "Antwerpen",
       "postalCode": "2000",
       "distance": "28 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "coordinates": {
         "lat": 51.2221272,
         "lon": 4.4022574

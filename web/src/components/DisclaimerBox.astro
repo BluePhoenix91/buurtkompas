@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 interface Props {
   message: string;
 }
@@ -8,7 +9,7 @@ const { message } = Astro.props;
 
 <div class="disclaimer-box">
   <div class="disclaimer-icon">
-    <i class="fa-regular fa-circle-info"></i>
+    <Icon name="info" />
   </div>
   <p class="disclaimer-message">{message}</p>
 </div>

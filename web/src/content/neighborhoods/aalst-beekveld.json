@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Betaalbaar",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "Beekveld is een rustige woonwijk aan de rand van Aalst, waar je rust vindt zonder ver van de stad te zijn. Met bijna 3.000 inwoners en een lage bebouwingsdichtheid woon je hier tussen gezinnen en langdurige bewoners die de wijk goed kennen. De sfeer is residentieel en kalm — je vindt hier geen drukke winkelstraten of uitgaansleven, maar wel groene pleinen op wandelafstand en voldoende ruimte voor je dagelijkse routine met je hond.\n\nWat voorzieningen betreft moet je in Beekveld realistisch zijn. Een officiële hondenspeelweide met omheining vind je niet in de wijk, al zijn er wel twee speelweiden in de nabije omgeving waar honden los mogen lopen — beide zonder omheining en op ongeveer 12 tot 16 minuten wandelen. Voor de gewone ochtendwandeling heb je drie parken binnen bereik, waarvan het dichtstbijzijnde op slechts 4 minuten ligt. Dierenarts De Mey zit op 8 minuten wandelen in de Sint Jobstraat, wat praktisch is voor controles en noodgevallen. Voor hondenvoeding en benodigdheden moet je iets verder: Tom & Co op de Geraardsbergsestraat ligt op 18 minuten te voet, Maxi Zoo aan de Gentse steenweg op 20 minuten.\n\nDe beperkte voorzieningen binnen de wijk zelf zijn de keerzijde van het rustige karakter. Als je een hond hebt die veel sociale interactie met andere honden nodig heeft, of als je graag binnen 5 minuten bij een omheinde speelplek wilt zijn, dan is Beekveld misschien niet de beste keuze. Voor wie eerder zoekt naar een rustige uitvalsbasis met groene wandelroutes en betaalbare woningen — de mediane prijs ligt op €265.000 — past deze wijk wel goed. De combinatie van rust, ruimte en betaalbaarheid trekt vooral gezinnen en mensen die hun dagelijkse routine graag voorspelbaar en overzichtelijk houden.\n\nWat Beekveld ook interessant maakt, is de nabijheid van andere wijken met meer voorzieningen. Het centrum van Aalst ligt op korte rijafstand, en buurtwijk Maal — op minder dan 10 minuten wandelen — biedt aanvullende winkels en horecagelegenheden. Je woont hier dus rustig, maar niet geïsoleerd. Voor de dagelijkse wandeling met je hond betekent dat: groene routes in de wijk zelf, voorzieningen op korte afstand, en de stad binnen handbereik wanneer je die nodig hebt. Praktisch voor wie rust en betaalbaarheid zoekt zonder volledig buiten de stad te willen wonen.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 parken voor wandelingen",
       "detail": "Dichtstbijzijnde op 4 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 praktijk in de wijk",
       "detail": "Dierenarts De Mey"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "12 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 speelweiden nabij",
       "detail": "Niet omheind"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "18 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co en Maxi Zoo",
       "detail": "Beide buiten de wijk"
     }
@@ -69,10 +69,10 @@
     "intro": "Een omheinde hondenspeelweide vind je niet in Beekveld zelf. Er zijn wel twee speelweiden waar honden los mogen lopen in de nabije omgeving, beide op 12 tot 16 minuten wandelen. Ze zijn niet omheind, wat betekent dat je hond goed moet luisteren voor je hem of haar vrijlaat. Voor de dagelijkse wandeling zijn de drie parken in de wijk een praktisch alternatief — het dichtstbijzijnde ligt op slechts 4 minuten, goed voor een snelle ochtend- of avondwandeling.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (onbekend)",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9350663,
           "lon": 4.0328311
@@ -80,10 +80,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (onbekend)",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9447523,
           "lon": 4.0210659
@@ -91,7 +91,7 @@
         "features": [
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       }
@@ -101,14 +101,14 @@
     "intro": "Voor medische zorg vind je dierenarts De Mey op 8 minuten wandelen in de Sint Jobstraat. Met slechts één praktijk in de directe omgeving is het handig om een vaste relatie op te bouwen en het telefoonnummer bij de hand te hebben. Voor spoedgevallen buiten openingstijden moet je uitwijken naar een dierenartsenpraktijk in Aalst centrum of omgeving.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Mey",
         "street": "Sint Jobstraat",
         "streetNumber": "260",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9313446,
           "lon": 4.027274
@@ -120,28 +120,28 @@
     "intro": "Een dierenwinkel in de wijk zelf is er niet. Tom & Co op de Geraardsbergsestraat ligt op 18 minuten te voet, Maxi Zoo aan de Gentse steenweg op 20 minuten. Voor wie met de auto rijdt is dat natuurlijk snel gepiept, maar te voet vraagt het wat planning. De supermarkt in de wijk heeft vaak een basisassortiment hondenvoer en snacks voor de dagelijkse nood.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Geraardsbergsestraat",
         "streetNumber": "260A",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9266741,
           "lon": 4.0359197
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Gentse steenweg",
         "streetNumber": "327",
         "municipality": "Aalst",
         "postalCode": "9300",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9419909,
           "lon": 4.00041

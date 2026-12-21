@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig wonen",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     }
   ],
   "intro": "'t Mestputteke is een rustige woonwijk in het Antwerpse stadsdeel Deurne, waar je woont in een omgeving met veel groen op wandelafstand. Met een hoge bevolkingsdichtheid van 9.314 inwoners per km² is het hier wel drukkerbevolkt dan sommige andere wijken, maar de nabijheid van parken en groenzones zorgt voor voldoende ademruimte. De wijk combineert stedelijke dichtheid met toegang tot natuur, wat het interessant maakt voor wie een mix zoekt tussen levendigheid en groene rust.\n\nVoor wie hier woont, biedt de wijk een praktische uitvalsbasis. Je vindt hier geen dierenarts of dierenwinkel in de wijk zelf, wat betekent dat je voor die voorzieningen naar aangrenzende wijken moet. De dichtstbijzijnde dierenarts, Valérie Monster, ligt op 17 minuten wandelen in een naburige wijk. Voor gespecialiseerde dierenbenodigdheden is Tom & Co op 25 minuten te voet de meest nabije optie, al hebben veel supermarkten ook een basisassortiment voor je viervoeter. Deze afstand kan bij spoedgevallen minder handig zijn, maar voor reguliere zorg en boodschappen is het goed te doen.\n\nWat de wijk wél biedt, is groen. Met 10 parken binnen redelijke wandelafstand heb je geen gebrek aan plekken voor de dagelijkse wandeling. Het dichtstbijzijnde groene plekje ligt op slechts 6 minuten lopen, en grotere parken zoals het Rivierenhof (11 minuten), Boekenbergpark (14 minuten) en Eksterlaer (10 minuten) bieden uitgestrekte ruimte voor langere uitstapjes. Vooral het Rivierenhof is populair onder lokale wandelaars vanwege de ruime wandelpaden en waterpartijen. Er is ook een hondenspeelweide op 7 minuten wandelen, hoewel dit niet omheind is — wat betekent dat je hier wel oplettend moet blijven.\n\nHet stedelijke karakter van de wijk betekent dat je dicht bij voorzieningen woont. Met 4 supermarkten en 3 apotheken in de wijk heb je het dagelijkse leven op loopafstand. Ook het openbaar vervoer is goed geregeld met 18 bushaltes, al ligt er geen treinstation in de wijk zelf. Voor wie regelmatig naar het centrum van Antwerpen moet, is dat goed bereikbaar via de bus.\n\nEen belangrijk aandachtspunt is de beperkte aanwezigheid van medische voorzieningen voor huisdieren binnen de wijk. Bij acute nood betekent dat een snelle wandeling van 17 minuten naar de dichtstbijzijnde dierenarts. Voor wie een auto heeft, is dit minder problematisch, maar voor wie te voet of per fiets gaat, is het iets om rekening mee te houden. Aan de andere kant zijn er in een straal van 20-30 minuten wandelen meerdere dierenartspraktijken beschikbaar, waaronder Algemene Dierenkliniek Randstad (20 minuten) en AniCura (29 minuten), wat keuzemogelijkheden biedt.\n\nDe wijk is vooral geschikt voor wie waarde hecht aan groen en rust, en die bereid is voor veterinaire zorg en gespecialiseerde dierenbenodigdheden een stukje te wandelen. Het is een fijne plek voor wie dagelijks wil wandelen in parken zonder ver te hoeven reizen, maar minder praktisch voor wie alle voorzieningen direct om de hoek verwacht. Het Rivierenhof en de andere nabijgelegen parken maken dit echter ruimschoots goed, vooral voor wie veel beweging nodig heeft.\n\nMet een mediane huizenprijs van €353.000 voor deze regio past 't Mestputteke in het middensegment van de Antwerpse woningmarkt. De combinatie van rust, groen en stedelijke voorzieningen op redelijke afstand maakt het een interessante optie voor wie zoekt naar een evenwichtige woonplek in Antwerpen.",
@@ -30,50 +30,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 hondenspeelweide in de wijk",
       "detail": "Niet omheind, op loopafstand"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "10 parken binnen bereik",
       "detail": "Rivierenhof en Boekenbergpark"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere praktijken nabij",
       "detail": "Valérie Monster dichtst bij"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "25 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co en Maxi Zoo",
       "detail": "Gespecialiseerd aanbod"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "kort",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 supermarkten in de wijk",
       "detail": "Basisbenodigdheden nabij"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "18 bushaltes",
       "detail": "Goed verbonden met Antwerpen"
     }
@@ -85,10 +85,10 @@
     "intro": "In de wijk ligt één hondenspeelweide op 7 minuten wandelen. Het terrein is niet omheind, wat betekent dat je viervoeter vrij kan bewegen maar je wel alert moet blijven. Voor veilig los laten lopen is het minder geschikt, maar voor een rustige wandeling met andere honden werkt het prima. Daarnaast bieden de vele nabijgelegen parken zoals het Rivierenhof ruime wandelmogelijkheden.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark nabij 't Mestputteke",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2107069,
           "lon": 4.470864
@@ -101,56 +101,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Valérie Monster op de Eduard van Steenbergenlaan, op 17 minuten wandelen. Voor wie verschillende keuzes wil, liggen binnen een straal van 20-30 minuten nog drie andere praktijken, waaronder Algemene Dierenkliniek Randstad en AniCura.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Valérie Monster",
         "street": "Eduard van Steenbergenlaan",
         "streetNumber": "16",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1957937,
           "lon": 4.461436
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Algemene Dierenkliniek Randstad",
         "street": "Frans Beirenslaan",
         "streetNumber": "155",
         "municipality": "Borsbeek",
         "postalCode": "2150",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1977726,
           "lon": 4.4811983
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Eddy Janssens",
         "street": "Generaal Eisenhowerlei",
         "streetNumber": "291",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1930795,
           "lon": 4.4461398
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
@@ -162,28 +162,28 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. De dichtstbijzijnde opties zijn Tom & Co (25 minuten) en Maxi Zoo (29 minuten), beide te voet bereikbaar. Voor dagelijkse basisbenodigdheden hebben de meeste supermarkten in de wijk ook een assortiment voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Diksmuidelaan",
         "streetNumber": "79-83",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Ter Heydelaan",
         "streetNumber": "235",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2283151,
           "lon": 4.4684619

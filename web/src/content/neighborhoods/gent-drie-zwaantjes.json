@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Woonwijk",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Groene uitvalsbasis",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "Drie Zwaantjes is een rustige woonwijk in het noordoosten van Gent, tussen het stadscentrum en de groene buitenrand. Met ongeveer 8.100 inwoners biedt de wijk een evenwichtige mix van residentiële rust en stedelijke bereikbaarheid. Het Sint-Laurentiuspark ligt op een paar minuten wandelen, en dankzij 40 bushaltes in en rond de wijk ben je snel verbonden met andere delen van de stad.\n\nVoor wie rust en groene ruimte belangrijk vindt, is Drie Zwaantjes een interessante uitvalsbasis, maar je moet wel bereid zijn om voor bepaalde voorzieningen iets verder te reizen. De wijk heeft zelf beperkte hondenspecifieke infrastructuur: de dichtstbijzijnde dierenarts ligt op bijna 40 minuten wandelen, en ook gespecialiseerde dierenwinkels vind je op vergelijkbare afstand. Dat maakt een auto of fiets praktisch als je regelmatig naar de dierenarts of dierenwinkel moet.\n\nWat de wijk wel biedt is toegang tot groen. Met zeven parken binnen handbereik, waarvan twee in de directe omgeving, heb je voldoende opties voor de dagelijkse wandeling. Het Sint-Laurentiuspark is het meest nabije groene plekje en populair bij lokale bewoners voor een ontspannen rondje. Voor wie een echte losloopruimte zoekt: er ligt een hondenweide op 19 minuten wandelen, al is die onbegrend en heeft deze geen voorzieningen zoals drinkwater.\n\nDe wijk is geen bruisend stadscentrum. Het karakter is rustig en residentieel, met vooral gezinnen en mensen die de voorkeur geven aan een kalme woonomgeving. Dat betekent weinig straatcafés of winkels om de hoek, maar wel voldoende supermarkten en basisvoorzieningen. Voor wie een actief sociaal buurtleven met terrasjes en evenementen verwacht, is dit waarschijnlijk niet de juiste match. Maar als je rust, ruimte en een goede uitvalsbasis richting zowel het centrum als de natuur zoekt, scoort Drie Zwaantjes goed.\n\nHet openbaar vervoer is een sterk punt: met 40 bushaltes in de omgeving ben je uitstekend verbonden. Dat compenseert het gebrek aan een treinstation in de buurt en maakt de wijk geschikt voor wie zonder auto wil leven, zolang je bereid bent om ook langere wandelingen of de bus in te plannen voor bepaalde voorzieningen.\n\nVoor je hond biedt de wijk vooral rust en groen. De parken zijn divers genoeg om dagelijks af te wisselen, en de wijk zelf is veilig en rustig om te wandelen. Wie een omheinde speelweide essentieel vindt, zal de 19 minuten wandelen naar de dichtstbijzijnde hondenweide moeten accepteren. Dat is haalbaar voor gezonde honden en wie graag wandelt, maar kan een drempel zijn voor wie korte, snelle uitlaatrondes wil of met een oudere hond wandelt.\n\nTer vergelijking: de mediaan woningprijs in de omgeving Gent ligt rond €353.000, wat de wijk toegankelijk maakt voor wie op zoek is naar een betaalbare optie met groene ruimte en goede mobiliteit, zonder de premie van een centrumlocatie. Drie Zwaantjes is daarmee vooral geschikt voor wie waarde hecht aan een rustige, groene woonomgeving en bereid is om voor specialistische voorzieningen iets verder te reizen. Als je een auto hebt, of graag fietst, wordt dit een stuk praktischer.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-leaf",
+      "icon": "leaf",
       "title": "Groene ruimte",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "7 parken in de omgeving",
       "detail": "Sint-Laurentiuspark op 6 min"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenweide",
       "distance": "19 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 speelweide in de buurt",
       "detail": "Onbegrend terrein"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "39 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 praktijken bereikbaar",
       "detail": "Dichtstbijzijnde: Ch. Barbiers"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "33 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 winkels in de omgeving",
       "detail": "Tom & Co en Kippentuin"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "40 bushaltes in de wijk",
       "detail": "Uitstekende bereikbaarheid"
     }
@@ -77,10 +77,10 @@
     "intro": "In Drie Zwaantjes zelf is geen omheinde hondenspeelweide. De dichtstbijzijnde hondenweide ligt op 19 minuten wandelen, maar heeft geen omheining of watervoorzieningen. Voor dagelijkse wandelingen kun je terecht in een van de zeven nabijgelegen parken, waarvan het Sint-Laurentiuspark het dichtst bij is.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenweide (onbenoemd)",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.091333,
           "lon": 3.7921609
@@ -93,42 +93,42 @@
     "intro": "In Drie Zwaantjes zelf is geen dierenarts gevestigd. De dichtstbijzijnde praktijk, Ch. Barbiers op de Waterstraat, ligt op 39 minuten wandelen. Voor reguliere controles of spoedgevallen is een auto of fiets praktisch.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Ch. Barbiers",
         "street": "Waterstraat",
         "streetNumber": "86",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "39 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0726377,
           "lon": 3.7555827
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Tania Maenhout",
         "street": "Hogeweg",
         "streetNumber": "203",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "46 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0691142,
           "lon": 3.7489475
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Benoît Fiers",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "51 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0631388,
           "lon": 3.7569615
@@ -140,28 +140,28 @@
     "intro": "Gespecialiseerde dierenwinkels liggen op afstand: Tom & Co en Kippentuin zijn beide op 33 minuten wandelen bereikbaar. Voor wie regelmatig naar de dierenwinkel moet, is een fiets of auto handig. De lokale supermarkten hebben wel een basisassortiment voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Antwerpse Steenweg",
         "streetNumber": "100",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "33 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0885319,
           "lon": 3.806785
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Kippentuin",
         "street": "Waterstraat",
         "streetNumber": "207",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "33 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0757366,
           "lon": 3.7613707

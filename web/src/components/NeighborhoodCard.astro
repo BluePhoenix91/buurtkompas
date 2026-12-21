@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 interface Props {
   title: string;
   date?: string;
@@ -12,7 +13,7 @@ interface Props {
 const {
   title,
   date,
-  dateIcon = "fa-regular fa-clock",
+  dateIcon = "clock",
   showDate = false,
   description,
   tags,
@@ -28,7 +29,7 @@ const colorClass = `neighborhood-card--${color}`;
     {
       showDate && date && (
         <div class="neighborhood-card__date">
-          <i class={dateIcon} />
+          <Icon name={dateIcon} />
           <span>{date}</span>
         </div>
       )
@@ -42,7 +43,7 @@ const colorClass = `neighborhood-card--${color}`;
       <div class="neighborhood-card__tags">
         {tags.map((tag) => (
           <span class="neighborhood-card__tag">
-            <i class={tag.icon} />
+            <Icon name={tag.icon} />
             <span>{tag.text}</span>
           </span>
         ))}
@@ -52,6 +53,6 @@ const colorClass = `neighborhood-card--${color}`;
 
   <div class="neighborhood-card__cta">
     <span>Lees meer</span>
-    <i class="fa-solid fa-arrow-right"></i>
+    <Icon name="arrow-right" />
   </div>
 </div>

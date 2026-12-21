@@ -22,7 +22,7 @@
   @include base-card($accent-2);
 
   header {
-    @include card-header($accent-2, $font-weight-bold, true, false);
+    @include card-header($accent-2, true, false);
   }
 
   .value-content {
@@ -35,11 +35,8 @@
       font-size: $size-body-small;
       color: $calm-grey-600;
 
-      i {
-        flex-shrink: 0;
+      .icon {
         font-size: $size-body;
-        font-weight: $font-weight-light;
-        transform: rotate(36deg);
       }
     }
   }

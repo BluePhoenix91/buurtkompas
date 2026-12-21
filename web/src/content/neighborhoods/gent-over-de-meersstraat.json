@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groene wijk",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     }
   ],
   "intro": "Over de Meersstraat is een kleine, rustige wijk aan de westelijke rand van Gent. Met slechts 187 inwoners en een lage bebouwingsdichtheid vind je hier vooral ruimte en groen. Het Natuurpark Overmeers ligt op 6 minuten wandelen en vormt het groene hart van de omgeving, met daaromheen meerdere kleine parken en groenstroken die perfect zijn voor de dagelijkse wandeling.\n\nDe ligging aan de rand van de stad brengt wel een belangrijk nadeel met zich mee: voorzieningen zijn schaars. Er is geen dierenarts, dierenwinkel of gespecialiseerde hondenspeelweide in de wijk zelf. Voor medische zorg rij je naar Kat&Ko op 18 minuten wandelen, voor hondenvoer is Tom & Co op de Martelaarslaan je beste optie op 24 minuten. Ook het openbaar vervoer is beperkt tot 3 bushaltes — een auto of fiets is hier praktisch onmisbaar.\n\nWat Over de Meersstraat wél biedt, is rust en ruimte. De lage bevolkingsdichtheid betekent rustige straten en weinig verkeer, wat fijn is voor wie van lange, ongestoorde wandelingen houdt. Het Natuurpark Overmeers en de omliggende groenzones geven je volop variatie voor de dagelijkse routine. Voor wie flexibiliteit heeft in vervoer en niet dagelijks afhankelijk wil zijn van directe voorzieningen, is dit een rustige uitvalsbasis met natuur als buur.\n\nDeze wijk past het best bij wie rust en groen prioriteit geeft boven stedelijk gemak. Wie waarde hecht aan winkels, cafés of een druk buurtleven op loopafstand zal zich hier waarschijnlijk geïsoleerd voelen. Maar wie de voorkeur geeft aan een rustige, groene omgeving en bereid is om voor voorzieningen wat verder te reizen, vindt hier een serene plek met veel wandelmogelijkheden.\n\nDe mediaanprijs voor een woning in Gent ligt rond 353.000 euro, maar de beschikbaarheid in deze kleine wijk is beperkt. Met zo weinig inwoners komen er niet vaak woningen vrij, dus geduld en opportuniteit zijn hier key. De postcode 9000 deel je met het bredere Gentse centrum, wat betekent dat je bij een woningzoekopdracht ook veel centrumwoningen zult zien — filter daarom altijd op de specifieke wijk.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-leaf",
+      "icon": "leaf",
       "title": "Groene ruimte",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Natuurpark Overmeers en meerdere groenzones",
       "detail": "Dichtste park op 2 minuten"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Geen omheinde weide in de wijk zelf",
       "detail": "Dichtstbijzijnde op 14 min wandelen"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "18 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Kat&Ko op 18 minuten wandelen",
       "detail": "Geen praktijk in de wijk"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "24 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co op Martelaarslaan",
       "detail": "24 minuten wandelen"
     }
@@ -69,10 +69,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet in de wijk zelf. De dichtstbijzijnde omheinde weide ligt op 14 minuten wandelen. Wat je wél hebt, is Natuurpark Overmeers op 6 minuten en meerdere kleinere groenzones direct om de hoek — perfect voor de dagelijkse wandeling, maar zonder specifieke hondenvoorzieningen zoals omheining of drinkwater.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (onbekend)",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0413171,
           "lon": 3.7006241
@@ -85,14 +85,14 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Kat&Ko op 18 minuten wandelen. Voor spoedgevallen of gespecialiseerde zorg plan je best vooruit en bereid je voor op wat extra reistijd.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Kat&Ko",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0339439,
           "lon": 3.7101744

@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Rustige wijk",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Watergebied",
-      "icon": "fa-solid fa-water"
+      "icon": "waves-horizontal"
     },
     {
       "text": "Groene omgeving",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "Darsen is een rustige havenwijk in het noordwesten van Gent, een plek waar je de bedrijvigheid van de stad inruilt voor open ruimte en water. Met slechts 771 inwoners per vierkante kilometer is dit een van de minder dichtbevolkte wijken van de stad. Dat merk je meteen: brede straten, industrieel erfgoed, en een uitgestrekt havengebied dat de wijk z'n naam geeft. Het is niet de klassieke stadswijk met winkels om de hoek, maar dat is precies waar sommige mensen naar op zoek zijn.\n\nDarsen ligt letterlijk naast het water — de Gentse havens bepalen het karakter van de wijk. Voor je dagelijkse wandeling vind je binnen 15 minuten parken zoals Meulestedepark en Driemasterpark. De dichtstbijzijnde hondenspeelweide ligt op 18 minuten wandelen, net buiten de wijk bij Meulestedepark. Met 6 parken in de wijk en meerdere hondenspeelweiden in de omgeving heb je meer dan genoeg groene ruimte.\n\nWaar moet je eerlijk over zijn? Winkels zijn hier schaars. Geen supermarkt, geen dierenwinkel, en ook geen dierenarts binnen de wijk. Voor boodschappen en voorzieningen moet je naar aangrenzende wijken of richting het centrum van Gent. De dichtstbijzijnde dierenarts zit op 26 minuten te voet, en voor je hondenbrokken moet je vergelijkbare afstanden afleggen. Dat vraagt om planning. Als je een auto hebt, is dat geen probleem. Zonder auto wordt het meer puzzelen — of je bestelt online.\n\nOp het gebied van openbaar vervoer ben je afhankelijk van de bus. Met 12 bushaltes in de wijk ben je niet geïsoleerd, maar een treinstation vind je hier niet. Voor een verbinding met de rest van Gent en daarbuiten reken je op buslijnen of je fietst naar Gent-Dampoort of Gent-Sint-Pieters.\n\nWie past hier? Darsen is geschikt voor wie rust en ruimte belangrijker vindt dan directe winkelvoorzieningen. Als je het fijn vindt om te wandelen, een auto hebt voor praktische zaken, en graag een lage woondichtheid hebt, dan kan deze wijk goed bij je passen. Voor wie elke ochtend snel een supermarkt wil bereiken of vaak naar de dierenarts moet zonder vervoer, wordt het uitdagender.\n\nHet gebied kenmerkt zich door een mix van industrie, woningbouw, en groen. Je vindt er geen gezellig dorpsplein of uitgaansbuurt, maar wel stilte, weinig verkeer, en een hoge luchtkwaliteit door de afwezigheid van doorstromend autoverkeer. Voor wie 's avonds graag een terrasje pakt, is dit niet de wijk. Voor wie 's ochtends een rustige wandeling langs het water wil maken, juist wel.\n\nDe mediaanprijs voor een woning ligt op 353.000 euro, vergelijkbaar met veel andere Gentse wijken maar met het voordeel van meer ruimte per euro. Huizen zijn hier vaak ruimer en met tuin, wat voor een hond natuurlijk fijn is. Het is een wijk in ontwikkeling — sommige delen zijn nog industrieel, andere delen zijn opgeknapt tot rustige woongebieden.\n\nDe nabijheid van het havengebied betekent ook dat er overdag bedrijvigheid is, maar dat is grotendeels op afstand. Het geluid en de drukte van een stadscentrum ontbreekt hier volledig. Je woont hier niet voor de bruisende sfeer of de historische gevelrijen, maar voor de ruimte, de rust, en de betaalbare vierkante meters.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "18 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere hondenspeelweiden nabij",
       "detail": "Dichtstbijzijnde omheind bij Meulestedepark"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "11 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "6 parken binnen bereik",
       "detail": "Meulestedepark en Driemasterpark dichtbij"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "26 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde buiten wijk",
       "detail": "Ch. Barbiers in aangrenzende wijk"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "26 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 opties binnen 30 min wandelen",
       "detail": "Kippentuin en Tom & Co nabij"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Lokaal",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "12 bushaltes in de wijk",
       "detail": "Geen treinstation in de buurt"
     }
@@ -77,10 +77,10 @@
     "intro": "Darsen heeft geen eigen hondenspeelweide binnen de wijk, maar binnen 20 minuten wandelen vind je meerdere omheinde speelterreinen. De dichtstbijzijnde ligt bij Meulestedepark op 18 minuten. Daarnaast zijn er hondenspeelweiden bij Citadelpark (23 minuten) en Cirkelspark (25 minuten). Alle drie zijn omheind, wat betekent dat je viervoeter er veilig kan spelen. Voor wie verder wil wandelen, zijn er nog meer opties binnen 30 tot 40 minuten.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dog Park near Meulestedepark",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0872656,
           "lon": 3.7206783
@@ -88,15 +88,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dog Park near Citadelpark",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0734578,
           "lon": 3.7315395
@@ -104,19 +104,19 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dog Park near Cirkelspark",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.072154,
           "lon": 3.7516795
@@ -124,15 +124,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dog Park near Honfleurpark",
         "distance": "28 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0762807,
           "lon": 3.7157256
@@ -140,11 +140,11 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       }
@@ -154,56 +154,56 @@
     "intro": "In Darsen zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Ch. Barbiers in de aangrenzende wijk, op 26 minuten wandelen. Tania Maenhout ligt iets verder op 29 minuten. Voor spoedgevallen is het handig om een auto te hebben, of je plant vooruit met openbaar vervoer. Binnen een straal van 30-45 minuten te voet zijn er meerdere praktijken beschikbaar.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Ch. Barbiers",
         "street": "Waterstraat",
         "streetNumber": "86",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0726377,
           "lon": 3.7555827
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Tania Maenhout",
         "street": "Hogeweg",
         "streetNumber": "203",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0691142,
           "lon": 3.7489475
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr. H.P. Grootveld",
         "street": "Grensstraat",
         "streetNumber": "193",
         "municipality": "Gent",
         "postalCode": "9032",
         "distance": "32 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0761925,
           "lon": 3.7098784
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Benoît Fiers",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "39 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0631388,
           "lon": 3.7569615
@@ -215,28 +215,28 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in Darsen. De dichtstbijzijnde opties zijn Kippentuin (26 minuten) en Tom & Co (29 minuten), beide in naburige wijken. Voor de standaard benodigdheden is online bestellen vaak praktischer. Als je liever fysiek winkelt, plan dan je bezoek in tijdens een trip naar een van de naburige wijken of het centrum.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Kippentuin",
         "street": "Waterstraat",
         "streetNumber": "207",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0757366,
           "lon": 3.7613707
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Botestraat",
         "streetNumber": "14",
         "municipality": "Gent",
         "postalCode": "9032",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0891227,
           "lon": 3.7079612

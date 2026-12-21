@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     },
     {
       "text": "Dichtbevolkt",
-      "icon": "fa-solid fa-people-roof"
+      "icon": "users-round"
     }
   ],
   "intro": "Dambruggestraat-N.(Stationswijk) is een compacte, dichtbevolkte stadswijk in Antwerpen, vlak bij het stadscentrum en met uitzonderlijke verbindingen naar de rest van de stad. Met 3 treinstations en 24 bushaltes binnen handbereik, is dit een wijk voor wie mobiliteit prioriteit geeft. Wil je snel naar werk maar ook snel naar groenere omgevingen wanneer je wat meer ruimte nodig hebt? Dan biedt deze wijk dat stedelijke gemak.\n\nMet 17.313 inwoners per vierkante kilometer is dit een van de dichter bevolkte wijken van Antwerpen. Dat merk je in de dagelijkse gang van zaken: straten zijn levendig, parkeerplaatsen schaars, en rustige groene plekken zijn beperkt. De wijk heeft slechts 1 park binnen de wijkgrenzen (Zusters-Der-Armenplein op 838 meter), maar dat wordt gecompenseerd door de aanwezigheid van meerdere hondenspeelweiden op loopafstand. Twee omheinde terreinen liggen op slechts 6 minuten wandelen — praktisch voor wie even snel wil uitlaten zonder ver te hoeven gaan.\n\nDe voorzieningen in de wijk zijn behoorlijk praktisch georganiseerd. Je vindt 4 supermarkten voor de dagelijkse boodschappen, en met 6 scholen in de buurt is dit ook een gezinsvriendelijke omgeving. Wat medische zorg voor je viervoeter betreft, moet je wel iets verder zoeken: de dichtstbijzijnde dierenarts ligt op 14 minuten wandelen in een aangrenzende wijk. Dat is geen probleem voor routinecontroles, maar bij spoedgevallen zul je sneller met de auto of fiets moeten zijn.\n\nDe wijk heeft geen gespecialiseerde dierenwinkels binnen de grenzen, maar De Pauw op de Oudevaartplaats ligt op 24 minuten te voet — haalbaar voor wie graag wandelt, of een snelle fietsrit voor grotere voorraden. Voor dagelijkse benodigdheden kun je ook terecht bij de supermarkten in de wijk, die vaak een basisassortiment aan honden- en kattenvoer hebben.\n\nWat Dambruggestraat-N.(Stationswijk) bijzonder maakt, is de combinatie van stedelijke levendigheid met goede bereikbaarheid. Dit is een wijk voor wie het bruisende stadsleven waardeert, flexibel wil zijn in verplaatsingen, en geen problemen heeft om voor specifieke behoeften een klein stukje verder te lopen of te fietsen. Als je rust en ruimte zoekt, of een grote tuin belangrijk vindt, is dit waarschijnlijk niet je beste match. Maar als je houdt van de energie van een stadswijk en graag alle voorzieningen binnen handbereik hebt, biedt deze wijk een praktische uitvalsbasis.\n\nEen eerlijke kanttekening: door de hoge bevolkingsdichtheid kan het druk zijn op straat, en je deelt de openbare ruimte met veel andere bewoners. Voor wie niet goed overweg kan met drukte of veel prikkels, vraagt dit wat extra training en geduld. Maar voor wie van ontmoetingen houdt, is dit juist een pluspunt — tijdens de dagelijkse wandeling kom je gegarandeerd andere mensen tegen.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 omheinde terreinen op 6 minuten",
       "detail": "Meerdere opties binnen bereik"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde praktijk",
       "detail": "Dierenarts praktijk in naburige wijk"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "24 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "De Pauw op de Oudevaartplaats",
       "detail": "Gespecialiseerde dierenwinkel"
     },
     {
-      "icon": "fa-solid fa-train",
+      "icon": "train-front",
       "title": "Openbaar vervoer",
       "distance": "Uitstekend",
-      "distanceIcon": "fa-solid fa-train",
+      "distanceIcon": "train-front",
       "description": "3 treinstations en 24 bushaltes",
       "detail": "Topverbindingen door heel Antwerpen"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "Nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 supermarkten in de wijk",
       "detail": "Praktisch voor dagelijkse boodschappen"
     }
@@ -77,10 +77,10 @@
     "intro": "Voor uitlaatplekken zit je in deze wijk verrassend goed. Er zijn twee omheinde hondenspeelweiden op slechts 6 minuten wandelen, ideaal voor een snelle ochtenduitlaatsessie of om wat te laten rennen. Daarnaast liggen er nog drie andere hondenparken binnen 15 minuten te voet. De wijk heeft zelf maar 1 regulier park (Zusters-Der-Armenplein), dus voor grotere wandelingen en meer groen moet je naar de randen van de wijk of verder.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide bij Dambruggestraat",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2264241,
           "lon": 4.4290142
@@ -88,15 +88,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide bij Stationswijk",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2271939,
           "lon": 4.4327765
@@ -104,15 +104,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark nabij Noordwijk",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2289177,
           "lon": 4.4309176
@@ -120,10 +120,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark richting Borgerhout",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.216655,
           "lon": 4.4404228
@@ -131,10 +131,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Borgerhout",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2150439,
           "lon": 4.444237
@@ -147,56 +147,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd, dus voor veterinaire zorg moet je naar een aangrenzende wijk. De dichtstbijzijnde optie ligt op 14 minuten wandelen — prima te doen voor routinecontroles of geplande afspraken. Voor spoedgevallen is het handig om met de fiets of auto te gaan, zeker als je viervoeter minder goed te been is.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts praktijk",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2262093,
           "lon": 4.4174961
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts DAS",
         "street": "Nassaustraat",
         "streetNumber": "18A",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.230521,
           "lon": 4.4050374
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "32 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsencentrum De Merode",
         "street": "Grotesteenweg",
         "streetNumber": "78",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "38 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1975816,
           "lon": 4.4171474
@@ -208,56 +208,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf, maar De Pauw op de Oudevaartplaats ligt op 24 minuten te voet — een leuke wandeling als je even tijd hebt, of een snelle fietsrit voor grotere voorraden. Voor dagelijkse benodigdheden zoals hondenvoer of snacks kun je ook terecht bij de 4 supermarkten in de wijk, die vaak een basisassortiment hebben.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "pet à porter",
         "street": "Schrijnwerkersstraat",
         "streetNumber": "19",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2176989,
           "lon": 4.4038982
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "KATshop",
         "street": "Lange Koepoortstraat",
         "streetNumber": "54",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "27 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2221272,
           "lon": 4.4022574
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Diksmuidelaan",
         "streetNumber": "79-83",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835

@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Veel groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Woonwijk",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     }
   ],
   "intro": "Begijnhofdries is een groene stadswijk in het noordwesten van Gent waar stedelijk comfort en ruime buitenruimte elkaar ontmoeten. Met een opvallende concentratie van 20 parken binnen handbereik combineer je hier de voorzieningen van een stad met de dagelijkse rust die je nodig hebt voor wandelingen en buitenmomenten. De wijk telt bijna 12.000 inwoners en heeft een levendig maar tegelijk aangenaam karakter — geschikt voor wie bereikbaarheid en groen wil verenigen.\n\nWat Begijnhofdries aantrekkelijk maakt, is de mix van kleinschalige parken en groene pleinen die je overal tegenkomt. Het Appelbrugparkje ligt op nog geen 200 meter, het Willem De Beer park op een kleine 5 minuten wandelen, en het Begijnhofdriespark is eveneens op loopafstand. Voor de ochtendwandeling hoef je nooit ver te zoeken — je hebt altijd wel een groene plek binnen bereik. De dichtstbijzijnde hondenspeelweide ligt op 10 minuten wandelen, wat voor een stedelijke wijk uitstekend is. In totaal zijn er 5 omheinde speelweiden in de omgeving, zodat je hond ook zonder lijn kan ravotten.\n\nOp het vlak van bereikbaarheid scoort de wijk hoog. Met 41 bushaltes binnen de wijk en aangrenzende straten ben je snel waar je moet zijn. Naar het Gentse centrum is het een korte rit, en ook richting de E40 ben je vlot onderweg. Een treinstation ontbreekt wel in de directe omgeving — dat is het enige minpunt voor wie dagelijks met de trein pendelt. Voor de meeste bewoners weegt dit echter niet op tegen het gemak van de busverbindingen en de nabijheid van alle andere voorzieningen.\n\nWat voorzieningen betreft, vind je in Begijnhofdries zelf geen dierenarts of dierenwinkel, maar dat is geen probleem. De dichtstbijzijnde dierenartspraktijk (Heughebaert Anne) ligt op 11 minuten lopen in aangrenzend gebied, en je hebt keuze uit 5 praktijken binnen een straal van 30 minuten. Voor dierenvoeding kun je terecht bij Tom & Co op de Martelaarslaan (18 minuten) of op de Dendermondsesteenweg (19 minuten). De meeste supermarkten in de wijk hebben trouwens ook een basisassortiment voor huisdieren, dus voor je dagelijkse benodigdheden hoef je niet ver.\n\nVoor dagelijkse boodschappen is de wijk goed uitgerust. Met 11 supermarkten, 13 apotheken en 13 scholen is dit een volwaardige woonwijk waar gezinnen en alleenstaanden zich thuis voelen. De combinatie van groene ruimte, goede bereikbaarheid en stedelijke voorzieningen maakt Begijnhofdries geschikt voor wie de drukte van het centrum wil vermijden zonder inlevering op comfort. De populatiedichtheid is met 7.291 inwoners per km² wel hoger dan in buitenwijken, dus je moet kunnen leven met wat meer bedrijvigheid en minder privacy.\n\nBegijnhofdries past bij wie groene ruimte waardeert maar ook stedelijk gemak wil. Als je op zoek bent naar een rustig dorp met eindeloze wandelroutes, is dit niet de juiste plek. Maar als je elke dag wilt kunnen kiezen uit verschillende parken, snel bij de dierenarts wilt zijn, en waardeert dat je zonder auto alles kunt bereiken, dan is Begijnhofdries zeker de moeite waard. De mediane huisprijs ligt op €353.000, wat voor Gent in lijn is met andere stadsdelige wijken met vergelijkbaar aanbod.",
@@ -34,50 +34,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenspeelweiden binnen bereik",
       "detail": "Dichtstbijzijnde omheind op 10 min"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "20 parken in de buurt",
       "detail": "Appelbrugparkje op 2 min lopen"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "11 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 praktijken binnen 30 min",
       "detail": "Heughebaert Anne op 11 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "18 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co op korte afstand",
       "detail": "2 vestigingen binnen 20 min"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "11 supermarkten in de wijk",
       "detail": "Dagelijkse boodschappen dichtbij"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "41 bushaltes in de wijk",
       "detail": "Uitstekende busverbindingen"
     }
@@ -89,10 +89,10 @@
     "intro": "Met 5 omheinde hondenspeelweiden binnen een straal van 25 minuten wandelen zit je hier goed. De dichtstbijzijnde ligt op slechts 10 minuten en is omheind, zodat je viervoeter veilig kan spelen. Voor wie liever in een gewoon park wandelt: met 20 groene plekken binnen handbereik heb je elke dag een andere route.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (nabij Vogelenzangpark)",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0637741,
           "lon": 3.717675
@@ -100,15 +100,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (nabij Tolhuispark)",
         "distance": "14 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0669876,
           "lon": 3.7266103
@@ -116,15 +116,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (westelijke wijk)",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0549021,
           "lon": 3.7033851
@@ -132,15 +132,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (noordelijk)",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0692342,
           "lon": 3.7116159
@@ -148,10 +148,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (noordoost)",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0734578,
           "lon": 3.7315395
@@ -159,11 +159,11 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       }
@@ -173,56 +173,56 @@
     "intro": "In de wijk zelf vind je geen dierenarts, maar de dichtstbijzijnde praktijk ligt op slechts 11 minuten wandelen. Je hebt keuze uit 5 praktijken binnen een straal van 30 minuten, zodat je voor routinecontroles en spoedgevallen goed terecht kunt.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Heughebaert Anne",
         "street": "Recollettenlei",
         "streetNumber": "18",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0497844,
           "lon": 3.7195429
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "J. Van den Daele",
         "street": "Graaf van Vlaanderenplein",
         "streetNumber": "30",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0468627,
           "lon": 3.7328363
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Viervoeter",
         "street": "Frans Spaestraat",
         "streetNumber": "27",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "28 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0388816,
           "lon": 3.73474
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr. Paul Panis",
         "street": "Koning Albertlaan",
         "streetNumber": "25",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0378647,
           "lon": 3.7106911
@@ -234,56 +234,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf, maar Tom & Co heeft twee vestigingen op respectievelijk 18 en 19 minuten lopen. Voor je dagelijkse benodigdheden hebben de meeste supermarkten in de wijk ook een basisassortiment.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Dendermondsesteenweg",
         "streetNumber": "134b",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0529158,
           "lon": 3.7426457
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aleashop",
         "street": "Dendermondesteenweg",
         "streetNumber": "28",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "33 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0515972,
           "lon": 3.7594452
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Kippentuin",
         "street": "Waterstraat",
         "streetNumber": "207",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "43 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0757366,
           "lon": 3.7613707

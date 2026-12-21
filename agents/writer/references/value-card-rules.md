@@ -8,12 +8,12 @@ Only create value cards for these categories:
 
 | Category | When to Include | Icon |
 |----------|-----------------|------|
-| Dog parks / Hondenspeelweiden | Always if data exists | `fa-solid fa-dog` |
-| Vets / Dierenartsen | Always if data exists | `fa-solid fa-stethoscope` |
-| Pet stores / Dierenwinkels | Always if data exists | `fa-solid fa-store` |
-| Supermarkets | If count > 3 | `fa-solid fa-cart-shopping` |
-| Transport / Openbaar vervoer | If busStops + trainStations > 10 | `fa-solid fa-bus` |
-| Green space summary | **Fallback only** when no dog parks | `fa-solid fa-tree` |
+| Dog parks / Hondenspeelweiden | Always if data exists | `dog` |
+| Vets / Dierenartsen | Always if data exists | `stethoscope` |
+| Pet stores / Dierenwinkels | Always if data exists | `store` |
+| Supermarkets | If count > 3 | `shopping-cart` |
+| Transport / Openbaar vervoer | If busStops + trainStations > 10 | `bus` |
+| Green space summary | **Fallback only** when no dog parks | `tree-deciduous` |
 
 ## Do NOT Create Cards For
 
@@ -28,10 +28,10 @@ If there are no dog parks, you may create ONE "Groene ruimte" card showing the n
 
 ```json
 {
-  "icon": "fa-solid fa-dog",
+  "icon": "dog",
   "title": "Hondenparken",
   "distance": "12 mins",
-  "distanceIcon": "fa-solid fa-person-walking",
+  "distanceIcon": "person-walking",
   "description": "1 hondenspeelweide",
   "detail": "Omheind, grasondergrond"
 }
@@ -50,10 +50,10 @@ If there are no dog parks, you may create ONE "Groene ruimte" card showing the n
 **Dog Parks:**
 ```json
 {
-  "icon": "fa-solid fa-dog",
+  "icon": "dog",
   "title": "Hondenspeelweide",
   "distance": "12 mins",
-  "distanceIcon": "fa-solid fa-person-walking",
+  "distanceIcon": "person-walking",
   "description": "1 omheinde speelweide",
   "detail": "Hondenweide Dampoort"
 }
@@ -62,10 +62,10 @@ If there are no dog parks, you may create ONE "Groene ruimte" card showing the n
 **Vets:**
 ```json
 {
-  "icon": "fa-solid fa-stethoscope",
+  "icon": "stethoscope",
   "title": "Dierenartsen",
   "distance": "7 mins",
-  "distanceIcon": "fa-solid fa-person-walking",
+  "distanceIcon": "person-walking",
   "description": "4 praktijken binnen bereik",
   "detail": "Dichtstbijzijnde op 7 min"
 }
@@ -74,10 +74,10 @@ If there are no dog parks, you may create ONE "Groene ruimte" card showing the n
 **Green Space Fallback (only when no dog parks):**
 ```json
 {
-  "icon": "fa-solid fa-tree",
+  "icon": "tree-deciduous",
   "title": "Groene ruimte",
   "distance": "5 mins",
-  "distanceIcon": "fa-solid fa-person-walking",
+  "distanceIcon": "person-walking",
   "description": "8 parken en pleinen",
   "detail": "Dichtstbijzijnde op 5 min"
 }

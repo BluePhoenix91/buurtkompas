@@ -1,5 +1,11 @@
 import { defineCollection, z } from "astro:content";
 import { glob } from "astro/loaders";
+import { isIconName } from "../lib/icons";
+
+// Lucide icon name. An unknown name fails the build.
+const iconSchema = z.string().refine(isIconName, (name) => ({
+  message: `Unknown Lucide icon "${name}"`,
+}));
 
 // Shared schemas for nested objects
 const coordinatesSchema = z.object({
@@ -13,34 +19,34 @@ const coordinatesWithZoomSchema = coordinatesSchema.extend({
 
 const labelSchema = z.object({
   text: z.string(),
-  icon: z.string(),
+  icon: iconSchema,
 });
 
 const valueCardSchema = z.object({
-  icon: z.string(),
+  icon: iconSchema,
   title: z.string(),
   distance: z.string(),
-  distanceIcon: z.string().optional(),
+  distanceIcon: iconSchema.or(z.literal("")).optional(), // Empty for cards without a distance
   description: z.string(),
   detail: z.string(),
 });
 
 const featureSchema = z.object({
   text: z.string(),
-  icon: z.string(),
+  icon: iconSchema,
 });
 
 const dogParkSchema = z.object({
-  icon: z.string(),
+  icon: iconSchema,
   name: z.string(),
   distance: z.string(),
-  distanceIcon: z.string().optional(),
+  distanceIcon: iconSchema.optional(),
   coordinates: coordinatesSchema,
   features: z.array(featureSchema),
 });
 
 const vetSchema = z.object({
-  icon: z.string(),
+  icon: iconSchema,
   name: z.string(),
   street: z.string(),
   streetNumber: z.string(),
@@ -48,12 +54,12 @@ const vetSchema = z.object({
   municipality: z.string(), // Required - fix at data source if null
   postalCode: z.string(), // Required - fix at data source if null
   distance: z.string(),
-  distanceIcon: z.string().optional(),
+  distanceIcon: iconSchema.optional(),
   coordinates: coordinatesSchema,
 });
 
 const petStoreSchema = z.object({
-  icon: z.string(),
+  icon: iconSchema,
   name: z.string(),
   street: z.string(),
   streetNumber: z.string(),
@@ -61,7 +67,7 @@ const petStoreSchema = z.object({
   municipality: z.string(), // Required - fix at data source if null
   postalCode: z.string(), // Required - fix at data source if null
   distance: z.string(),
-  distanceIcon: z.string().optional(),
+  distanceIcon: iconSchema.optional(),
   coordinates: coordinatesSchema,
 });
 

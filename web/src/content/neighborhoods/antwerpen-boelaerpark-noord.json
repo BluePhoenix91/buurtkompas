@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Woonwijk",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     }
   ],
   "intro": "Boelaerpark-Noord is een compacte, dichtbevolkte woonwijk in het noordoosten van Antwerpen. Met bijna 9.000 inwoners op een klein oppervlak leef je hier in een typisch stedelijke omgeving waar de wijkbewoners dicht op elkaar wonen. De wijk grenst aan Borgerhout en Deurne, en je vindt hier vooral residentiële straten met rijtjeswoningen en laagbouw. Wat meteen opvalt is het groene karakter: ondanks de stedelijke dichtheid beschikt de wijk over meerdere parken, waaronder het naamgevende Te Boelaarpark en het Krugerpark, die zorgen voor ademruimte tussen de bebouwing.\n\nVoor wie met een hond woont biedt Boelaerpark-Noord een verrassend goede uitgangspositie. De wijk telt maar liefst 5 hondenparken binnen wandelafstand, waarvan 2 omheind zijn. De dichtstbijzijnde ligt op slechts 7 minuten lopen, wat betekent dat je voor de ochtendwandeling niet ver hoeft te gaan. Daarnaast zijn er 8 parken verspreid over en rondom de wijk, waaronder kleinere groene plekken en grotere parken met schaduwrijke paden. Met 20 bushaltes in de wijk ben je goed aangesloten op het openbaar vervoer, al is er geen treinstation in de directe omgeving — je moet naar Berchem of het centrum voor een treinverbinding.\n\nEen eerlijk verhaal: de wijk is niet overvloedig voorzien van hondenspecifieke voorzieningen binnen de wijkgrenzen zelf. Er is geen dierenarts gevestigd in Boelaerpark-Noord, en ook dierenwinkels moet je even verderop zoeken. De dichtstbijzijnde dierenartspraktijk (AniCura aan de Borsbeeksebrug) ligt op 19 minuten wandelen, en Tom & Co op de Diksmuidelaan is op 17 minuten te voet te bereiken. Voor dagelijkse boodschappen is dat geen groot probleem — de meeste supermarkten hebben basisbenodigdheden — maar voor specifieke dieetwensen of medische zorg moet je rekening houden met iets langere afstanden. Gelukkig zijn er meerdere dierenartsen binnen redelijk bereik, dus voor spoedgevallen ben je niet ver van hulp.\n\nDe wijk is vooral geschikt voor wie van een groene, rustige woonwijk houdt maar de stedelijke voorzieningen en bereikbaarheid niet wil missen. Het dichte karakter zorgt voor een wijkgevoel waarbij je snel lokale bewoners leert kennen in de parken. De hondenparken worden actief gebruikt, en je ziet veel wandelaars in de groene zones. Anderzijds is de wijk minder geschikt als je op zoek bent naar ruime, uitgestrekte wandelgebieden of als je een grote hond hebt die veel ruimte nodig heeft — daarvoor moet je echt de wijk uit richting grotere groene longen zoals het Rivierenhof of Park Spoor Oost.\n\nMet een mediaan huisprijs van €353.000 ligt Boelaerpark-Noord in lijn met het Antwerpse gemiddelde. Je krijgt hier een betaalbare stadswijk met groen karakter en goede hondenvoorzieningen op wandelafstand, zonder de premium prijzen van het stadscentrum of de Zuid. De hoge dichtheid betekent wel dat je compact woont — verwacht hier geen grote tuinen of ruime opritten. Maar voor wie genoegen neemt met een praktische woonplek met voldoende mogelijkheden voor wandelingen en een levendige wijk, biedt Boelaerpark-Noord een fijne balans tussen stedelijk leven en groene rustpunten.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenparken in de wijk",
       "detail": "Dichtstbijzijnde op 7 min, 2 omheind"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "19 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 dierenartsen binnen bereik",
       "detail": "AniCura op 19 min wandelen"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co op 17 minuten",
       "detail": "4 dierenwinkels in de omgeving"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "8 parken in de wijk",
       "detail": "Te Boelaarpark en Krugerpark"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Direct",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "20 bushaltes in de wijk",
       "detail": "Goed aangesloten op stad"
     }
@@ -81,10 +81,10 @@
     "intro": "Met 5 hondenparken binnen loopafstand heeft Boelaerpark-Noord een prima aanbod voor dagelijkse wandelingen. De dichtstbijzijnde ligt op slechts 7 minuten wandelen, en 2 van de 5 parken zijn omheind — ideaal als je je hond veilig los wil laten lopen. De parken zijn compacter dan de grote speelweiden in andere stadsdelen, maar bieden voldoende ruimte voor een sociale ontmoeting met lokale bewoners.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Boelaerpark-Noord",
         "distance": "7 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2057609,
           "lon": 4.4443902
@@ -92,10 +92,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark nabij Cruyslei",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2089408,
           "lon": 4.4384917
@@ -103,15 +103,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark noord",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2150439,
           "lon": 4.444237
@@ -119,10 +119,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark Krugerpark",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.216655,
           "lon": 4.4404228
@@ -130,10 +130,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark zuid",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2011308,
           "lon": 4.4382762
@@ -141,7 +141,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -151,56 +151,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd, maar binnen een straal van 20 tot 30 minuten wandelen zijn er meerdere opties. De dichtstbijzijnde is AniCura aan de Borsbeeksebrug op 19 minuten lopen. Voor spoedgevallen zijn er in totaal 4 praktijken binnen bereik, verspreid over de aangrenzende wijken, wat betekent dat je nooit ver van medische hulp bent.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "AniCura",
         "street": "Borsbeeksebrug",
         "streetNumber": "34",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1999622,
           "lon": 4.4337817
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Valérie Monster",
         "street": "Eduard van Steenbergenlaan",
         "streetNumber": "16",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1957937,
           "lon": 4.461436
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Eddy Janssens",
         "street": "Generaal Eisenhowerlei",
         "streetNumber": "291",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "22 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1930795,
           "lon": 4.4461398
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Algemene Dierenkliniek Randstad",
         "street": "Frans Beirenslaan",
         "streetNumber": "155",
         "municipality": "Borsbeek",
         "postalCode": "2150",
         "distance": "30 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1977726,
           "lon": 4.4811983
@@ -212,42 +212,42 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf, maar Tom & Co op de Diksmuidelaan is op 17 minuten te voet. Daarnaast liggen er nog 3 andere dierenwinkels binnen bereik, waaronder Maxi Zoo en De Pauw. Voor dagelijkse boodschappen hebben de meeste supermarkten in de wijk ook een basisassortiment, wat handig is voor snelle aankopen.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Diksmuidelaan",
         "streetNumber": "79-83",
         "municipality": "Antwerpen",
         "postalCode": "2600",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1985998,
           "lon": 4.4397835
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Ter Heydelaan",
         "streetNumber": "235",
         "municipality": "Antwerpen",
         "postalCode": "2100",
         "distance": "32 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2283151,
           "lon": 4.4684619
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "De Pauw",
         "street": "Oudevaartplaats",
         "streetNumber": "55",
         "municipality": "Antwerpen",
         "postalCode": "2000",
         "distance": "37 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.213601,
           "lon": 4.4094113

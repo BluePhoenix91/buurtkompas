@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Groene wijk",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig wonen",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-bus"
+      "icon": "bus"
     }
   ],
   "intro": "Afrikalaan is een rustige woonwijk in het noorden van Gent, die stedelijk gemak combineert met een verrassend groene omgeving. Met 2.332 inwoners verspreid over een kleinschalig gebied vind je hier een aangename balans tussen de drukte van het centrum en de rust van een woonwijk. De nabijheid van het Dampoortstation en de goede busverbindingen maken de wijk bijzonder praktisch voor wie regelmatig onderweg is.\n\nWat Afrikalaan aantrekkelijk maakt is vooral de concentratie van groen binnen handbereik. Je vindt hier 5 parken binnen comfortabele loopafstand, waaronder het Robinson Crusoëpark en de Groene Banaan. Voor wie graag wandelt is dit een luxe: je hoeft niet ver te gaan voor een frisse neus. De dichtstbijzijnde hondenspeelweide ligt op slechts 4 minuten lopen, ideaal voor een snelle uitlaatsessie voor het werk of een korte speelpauze tussen twee vergaderingen.\n\nToch zijn er praktische overwegingen. De wijk heeft zelf geen dierenarts of dierenwinkel. De dichtstbijzijnde dierenarts, Tania Maenhout, vind je op 9 minuten wandelen aan de Hogeweg in de aangrenzende wijk. Voor je regelmatige benodigdheden kun je terecht bij de lokale supermarkten die vaak een basisassortiment hebben, maar voor gespecialiseerd voer of speelgoed plan je best een uitstap naar Tom & Co of een vergelijkbare winkel verder in de stad. Als je regelmatig medische zorg voor je viervoeter nodig hebt, is de wijk dus minder handig dan wijken waar een dierenarts om de hoek zit.\n\nMet een bevolkingsdichtheid van 1.781 inwoners per vierkante kilometer is Afrikalaan rustiger dan veel andere Gentse wijken. Je merkt dat vooral 's avonds en in het weekend, wanneer de wijk een dorps karakter krijgt. De 19 bushaltes maken dat je ondanks die rust goed verbonden blijft met de rest van Gent. Het Dampoortstation ligt op fietsafstand, wat handig is als je vaak naar Brussel of Antwerpen moet.\n\nDe wijk heeft wel zijn eigenheden. Er is weinig horeca of winkelaanbod direct in de wijk, wat betekent dat je voor een koffie of een boodschap vaak naar het centrum trekt of naar aangrenzende wijken. Voor wie van een levendige sfeer houdt met terrasjes en winkeltjes kan dat een gemis zijn. Aan de andere kant: de rust en het groen compenseren dat ruimschoots, vooral als je dagelijks de deur uit gaat en meer waarde hecht aan natuur dan aan stedelijke drukte.\n\nQua huisvesting ligt de mediane prijs rond de €353.000, vergelijkbaar met andere Gentse wijken net buiten het centrum. Je krijgt hier vaak wat meer ruimte voor je geld dan in het hypercentrum, met woningen die vaker een tuintje hebben — een pluspunt voor wie een viervoeter heeft. De wijk trekt vooral jonge gezinnen en mensen die stedelijk wonen combineren met rust en groen.\n\nAfrikolaan is praktisch voor wie rust en groen prioriteit geeft boven stedelijke voorzieningen, die niet afhankelijk is van een dierenarts om de hoek en die het fijn vindt om in een kleinschalige, overzichtelijke wijk te wonen waar je snel de parken in kunt duiken voor een wandeling.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "4 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere speelweiden in de buurt",
       "detail": "Dichtstbijzijnde op 4 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "9 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 praktijken binnen bereik",
       "detail": "Tania Maenhout op 9 min"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 parken binnen loopafstand",
       "detail": "Groenzone Scandinaviëstraat"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "19 bushaltes in de wijk",
       "detail": "Station Dampoort nabij"
     }
@@ -69,10 +69,10 @@
     "intro": "Met meerdere hondenspeelweiden binnen handbereik zit je in Afrikalaan goed. De dichtstbijzijnde vind je al op 4 minuten wandelen, ideaal voor een snelle uitlaatsessie. Op 10 en 11 minuten lopen tref je omheinde terreinen met grasondergrond, populair bij lokale bewoners voor sociale contacten tussen viervoeters. Als je graag afwisselt, zijn er voldoende alternatieven binnen 15 minuten.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "4 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0708109,
           "lon": 3.7398369
@@ -80,10 +80,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0734578,
           "lon": 3.7315395
@@ -91,19 +91,19 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0669876,
           "lon": 3.7266103
@@ -111,15 +111,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.072154,
           "lon": 3.7516795
@@ -127,15 +127,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide",
         "distance": "15 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0601233,
           "lon": 3.7509435
@@ -148,56 +148,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd, maar binnen 10 minuten wandelen vind je Tania Maenhout aan de Hogeweg. Voor meer keuze zijn er binnen 20 minuten nog 4 andere praktijken bereikbaar, waaronder Ch. Barbiers en Van de Walle. Voor spoedgevallen is het dus zaak om te weten waar je naartoe kunt.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Tania Maenhout",
         "street": "Hogeweg",
         "streetNumber": "203",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "9 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0691142,
           "lon": 3.7489475
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Ch. Barbiers",
         "street": "Waterstraat",
         "streetNumber": "86",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0726377,
           "lon": 3.7555827
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Van de Walle",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0595905,
           "lon": 3.752562
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Benoît Fiers",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0631388,
           "lon": 3.7569615

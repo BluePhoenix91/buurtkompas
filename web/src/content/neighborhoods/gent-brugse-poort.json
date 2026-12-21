@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Stedelijk",
-      "icon": "fa-solid fa-city"
+      "icon": "building-complex"
     },
     {
       "text": "Veel groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Dicht bevolkt",
-      "icon": "fa-solid fa-people-roof"
+      "icon": "users-round"
     },
     {
       "text": "Nabij centrum",
-      "icon": "fa-solid fa-landmark"
+      "icon": "landmark"
     }
   ],
   "intro": "Brugse Poort is een levendige stadswijk aan de noordkant van het Gentse centrum. Met bijna 18.000 inwoners op een relatief compacte oppervlakte is dit een dichtbevolkte wijk waar je het stadsleven volop proeft. Toch vind je hier verrassend veel groen: 15 parken liggen verspreid over de wijk, waaronder charmante plekjes zoals het Acaciapark, Pierkespark en het Boerderijpark. Voor wie hier woont betekent dit dat je nooit ver van een groene wandeling zit — het dichtstbijzijnde park ligt op amper een paar minuten lopen.\n\nDe wijk heeft een authentiek, gemengd karakter. Je vindt er sociale woningbouw naast gerenoveerde huizen, kleine buurtpleintjes en een diversiteit aan bewoners. Brugse Poort is in volle transformatie: waar vroeger industrie en leegstand de straten kleurden, zie je nu steeds meer renovatieprojecten, jonge gezinnen en creatieve ondernemers. Dat geeft de wijk energie en dynamiek, maar ook wat bouwwerven en veranderingen waarmee je moet leren leven.\n\nAls je een hond hebt, biedt Brugse Poort een goede basis. Je hebt toegang tot meerdere hondenspeelweiden, waarvan de dichtstbijzijnde op slechts 6 minuten wandelen ligt. Deze omheinde speelweide is ideaal voor het uitlaten zonder lijn en sociale contacten tussen viervoeters. Daarnaast kun je terecht in talloze parken voor gevarieerde wandelingen — van korte rondes in het nabijgelegen Kokerpark tot langere trektochten richting de grotere groenzones aan de rand van de wijk. Met zo'n gevarieerd aanbod aan groen kom je niet snel in een routine vast te zitten.\n\nOp het vlak van voorzieningen moet je rekening houden met iets langere afstanden. De dichtstbijzijnde dierenarts ligt op 13 minuten wandelen aan de Brugsesteenweg, net buiten de wijk zelf. Voor spoedgevallen is dat prima te doen, maar voor wie geen auto heeft kan het handig zijn om een praktijk in de wijk te kiezen die ook thuisbezoeken doet. Hetzelfde geldt voor dierenwinkels: de gespecialiseerde Tom & Co ligt op 22 minuten te voet. Veel bewoners in de wijk kiezen ervoor om hun hondenvoer online te bestellen of in bulk te kopen tijdens een bezoek aan de winkel, zodat je niet elke week die afstand hoeft af te leggen. De meeste supermarkten in de wijk hebben wel een basisassortiment voor huisdieren.\n\nMet 5 supermarkten, 7 scholen en 22 bushaltes in de wijk is het dagelijks leven goed georganiseerd. De bereikbaarheid is uitstekend: je zit op fietsafstand van het centrum en de vele buslijnen brengen je snel naar andere delen van Gent. Parkeren kan in sommige straten wel een uitdaging zijn — zeker tijdens piekuren. Als je een auto hebt, is een bewonerskaart vaak noodzakelijk.\n\nBrugse Poort is geschikt voor wie van stadsleven houdt, geen probleem heeft met drukte en waardeert dat er overal groen binnen handbereik is. Het is een wijk voor mensen die kunnen omgaan met de dynamiek van een groeiende wijk — met alle bouwprojecten, veranderingen en diversiteit die daarbij horen. Als je op zoek bent naar rust en ruimte, of juist een wijk waar alle voorzieningen om de hoek liggen, dan past Brugse Poort misschien minder goed bij je. Maar voor wie stedelijk gemak wil combineren met voldoende parken voor de dagelijkse wandeling, biedt deze wijk een fijne balans.",
@@ -34,50 +34,50 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenparken",
       "distance": "6 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenspeelweiden in de wijk",
       "detail": "Dichtstbijzijnde op 6 min lopen"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "13 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Meerdere praktijken bereikbaar",
       "detail": "Jan-Pieter Vandenbussche op 13 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "22 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Tom & Co voor specialistische voeding",
       "detail": "Op 22 min te voet"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "15 parken verspreid over de wijk",
       "detail": "Overal groen op wandelafstand"
     },
     {
-      "icon": "fa-solid fa-cart-shopping",
+      "icon": "shopping-cart",
       "title": "Supermarkten",
       "distance": "3 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 supermarkten voor dagelijkse boodschappen",
       "detail": "Ook basisassortiment voor je hond"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "2 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "22 bushaltes in de wijk",
       "detail": "Uitstekende verbindingen met Gent"
     }
@@ -89,10 +89,10 @@
     "intro": "Met 5 hondenspeelweiden binnen wandelafstand zit je in Brugse Poort goed. De dichtstbijzijnde omheinde speelweide ligt op slechts 6 minuten lopen — ideaal voor dagelijkse bezoekjes. Alle speelweiden zijn omheind, wat betekent dat viervoeters veilig kunnen spelen en rennen zonder lijn.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Brugse Poort",
         "distance": "6 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0612926,
           "lon": 3.6886939
@@ -100,15 +100,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide nabij centrum",
         "distance": "11 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0549021,
           "lon": 3.7033851
@@ -116,15 +116,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide noord",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0692342,
           "lon": 3.7116159
@@ -132,10 +132,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide zuid",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0464956,
           "lon": 3.7000542
@@ -143,19 +143,19 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           },
           {
             "text": "Drinkwater aanwezig",
-            "icon": "fa-solid fa-droplet"
+            "icon": "droplet"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide oost",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0637741,
           "lon": 3.717675
@@ -163,7 +163,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -173,56 +173,56 @@
     "intro": "In de wijk zelf is geen dierenartspraktijk gevestigd, maar de dichtstbijzijnde optie ligt op 13 minuten wandelen aan de Brugsesteenweg. Met meerdere praktijken binnen redelijke afstand heb je voldoende keuze voor veterinaire zorg.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Jan-Pieter Vandenbussche",
         "street": "Brugsesteenweg",
         "streetNumber": "330-334",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "13 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.06805,
           "lon": 3.6863284
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsencentrum De Brug",
         "street": "Brugsesteenweg",
         "streetNumber": "588",
         "municipality": "Mariakerke",
         "postalCode": "9030",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.074023,
           "lon": 3.6807839
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dr. H.P. Grootveld",
         "street": "Grensstraat",
         "streetNumber": "193",
         "municipality": "Gent",
         "postalCode": "9032",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0761925,
           "lon": 3.7098784
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Heughebaert Anne",
         "street": "Recollettenlei",
         "streetNumber": "18",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "26 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0497844,
           "lon": 3.7195429
@@ -234,14 +234,14 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf, maar Tom & Co op de Martelaarslaan is op 22 minuten te voet. Voor het gemak bestellen veel bewoners hun hondenvoer online of doen een grotere voorraadaankoop. De meeste supermarkten in de wijk hebben ook een basisassortiment voor huisdieren.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Martelaarslaan",
         "streetNumber": "307",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "22 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.047314,
           "lon": 3.7086601

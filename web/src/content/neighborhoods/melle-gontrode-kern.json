@@ -9,9 +9,9 @@
   "dateAdded": "2026-01-07",
   "inhabitants": 1000,
   "labels": [
-    { "text": "Rustig dorpskern", "icon": "fa-solid fa-house" },
-    { "text": "Groen", "icon": "fa-solid fa-leaf" },
-    { "text": "Laagbebouwd", "icon": "fa-solid fa-house-chimney" }
+    { "text": "Rustig dorpskern", "icon": "house" },
+    { "text": "Groen", "icon": "leaf" },
+    { "text": "Laagbebouwd", "icon": "houses" }
   ],
   "intro": "Gontrode Kern is een kleine, rustige wijk in Melle met amper 1000 inwoners. Het is een typisch dorpscentrum waar je de drukte van de stad ver achter je laat. Met een bevolkingsdichtheid van slechts 351 inwoners per vierkante kilometer heb je hier ruimte om te ademen — en om alle bewegingsruimte te hebben die nodig is voor een ontspannen dagelijkse routine.\n\nWat Gontrode Kern kenmerkt, is de combinatie van dorpse rust en toegang tot groene ruimte. Je vindt hier 5 parks binnen 20 minuten wandelen, waaronder het Franz Van De Veldetuin en het Elsdriespark. Voor wie specifiek op zoek is naar speelruimte, liggen er 5 hondenspeelweiden op zo'n 20 minuten lopen. Dat is niet om de hoek, maar voor een dagelijkse wandeling door het groen is het een prima afstand.\n\nDe wijk zelf is beperkt in voorzieningen. Je vindt hier geen supermarkt, geen dierenwinkel en nauwelijks horeca. Wat je wel hebt, is één dierenartspraktijk — De Rhode Gond — op 8 minuten wandelen. Voor noodgevallen is dat een geruststellende nabijheid. Voor dagelijkse boodschappen of gespecialiseerd voer moet je naar de aangrenzende wijken of richting het centrum van Melle. De dichtstbijzijnde dierenwinkel, Maxi Zoo, ligt op ruim een uur lopen aan de Brusselsesteenweg — praktisch gezien rijd je daar met de auto naartoe.\n\nGontrode Kern is een plek voor wie rust zoekt, van groen houdt, en bereid is om voor voorzieningen wat verder te rijden of te fietsen. De wijk heeft 11 bushaltes en een treinstation, dus openbaar vervoer is beschikbaar als je richting Gent of andere steden wilt. Maar verwacht hier geen bruisende winkelstraat of hip terrasje om de hoek. Dit is een wijk waar je écht op het platteland woont, met alle voor- en nadelen van dien.\n\nVoor wie van lange wandelingen door groene omgevingen houdt en niet afhankelijk is van een speelweide binnen 5 minuten, is Gontrode Kern geschikt. De afwezigheid van lokale dierenwinkels betekent dat je goed moet plannen en op voorraad moet werken. Wie een auto heeft en zijn boodschappen bewust plant, zal hier weinig problemen mee hebben. Wie afhankelijk is van loopafstand en spontane uitstapjes, zal Gontrode Kern beperkend vinden.\n\nEen eerlijke inschatting: dit is een fijne plek voor wie actief is, van rust houdt, en vooral wandelingen door de natuur waardeert. Niet voor wie verwacht dat alles binnen handbereik ligt.",
   "coordinates": {
@@ -21,34 +21,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "22 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 speelweiden binnen bereik",
       "detail": "Dichtstbijzijnde op 22 minuten"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 praktijk in de wijk",
       "detail": "De Rhode Gond"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 parken in de omgeving",
       "detail": "Groen op wandelafstand"
     },
     {
-      "icon": "fa-solid fa-train",
+      "icon": "train-front",
       "title": "Treinstation",
       "distance": "nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 station in de wijk",
       "detail": "Verbinding met Gent"
     }
@@ -60,23 +60,23 @@
     "intro": "In Gontrode Kern zelf zijn geen hondenspeelweiden, maar in de nabije omgeving vind je er 5 op ongeveer 20 minuten wandelen — waaronder Bosweide, Dirty Dogz en Vijverweide. Dat maakt een uitstapje naar een speelweide eerder een bewuste activiteit dan een spontaan tussendoortje. Voor de dagelijkse wandeling kun je prima terecht in de 5 parken die verspreid liggen rondom de wijk, zoals het Franz Van De Veldetuin en het Elsdriespark.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Bosweide",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9838204,
           "lon": 3.8211395
         },
         "features": [
-          { "text": "Grasondergrond", "icon": "fa-solid fa-seedling" }
+          { "text": "Grasondergrond", "icon": "sprout" }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dirty Dogz",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9837535,
           "lon": 3.8212664
@@ -84,16 +84,16 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Vijverweide",
         "distance": "23 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9833274,
           "lon": 3.8220301
         },
         "features": [
-          { "text": "Grasondergrond", "icon": "fa-solid fa-seedling" }
+          { "text": "Grasondergrond", "icon": "sprout" }
         ]
       }
     ]
@@ -102,14 +102,14 @@
     "intro": "Voor medische zorg zit je in Gontrode Kern goed met De Rhode Gond op slechts 8 minuten wandelen. Dat is een geruststellende nabijheid — je bent snel ter plaatse als er iets aan de hand is.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Rhode Gond",
         "street": "Unnamed",
         "streetNumber": "Unnamed",
         "municipality": "Melle",
         "postalCode": "9090",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9878355,
           "lon": 3.796353

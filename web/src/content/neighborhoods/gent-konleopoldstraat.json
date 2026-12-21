@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Landelijk",
-      "icon": "fa-solid fa-tractor"
+      "icon": "tractor"
     },
     {
       "text": "Ruim en groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Beperkte voorzieningen",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "Kon.Leopoldstraat is een uitgestrekt, landelijk gebied aan de zuidwestelijke rand van Gent. Met amper 371 inwoners verspreid over 2,43 vierkante kilometer is dit een van de dunst bevolkte wijken van de stad — waar je meer kans maakt op een weiland dan op een buur. Voor wie zoekt naar rust, ruimte en lange wandelingen zonder drukke trottoirs biedt deze wijk precies dat: ongerepte ruimte en vrijheid. Maar die rust komt met een duidelijke afweging: voorzieningen zijn schaars tot afwezig.\n\nIn de wijk zelf vind je geen supermarkt, geen apotheek, geen dierenarts en geen school. Ook een hondenspeelweide binnen de wijkgrenzen is er niet. Wat je wel hebt, zijn uitgestrekte landbouwpercelen, kleinschalige woningclusters en een handvol bushaltes (5 in totaal) die je verbinden met het centrum van Gent en omliggende dorpen zoals Merelbeke. Dit is een wijk voor mensen die bewust kiezen voor afstand van de drukte, die een auto als vanzelfsprekend beschouwen en die hun hond liever meenemen naar groene ruimte buiten de stad dan naar een omheind speelterrein.\n\nWat betreft groen: er liggen 15 parken binnen 2 kilometer, waaronder het Liedermeerspark en Zonnebloempark, beide op ongeveer 17 minuten wandelen. De dichtstbijzijnde hondenspeelweide ligt op 16 minuten (ongeveer 1,3 kilometer), maar is niet omheind. Voor echte off-leash vrijheid rijd je naar een van de grotere hondenspeelweiden in Gent-centrum of richting de buitengebieden van Merelbeke. De ruimte om te wandelen is er meer dan genoeg — denk aan landwegen, dijken en onverharde paden — maar verwacht geen gebaande wandelroutes of gezellige hondenkoffiebarretjes.\n\nVoor medische zorg moet je de wijk uit. De dichtstbijzijnde dierenarts is Dierenarts Marty in Zwijnaarde, op 10 minuten wandelen (830 meter). Dat is nog te doen voor een routine-afspraak, maar voor spoedgevallen of intensievere begeleiding moet je rekenen op de auto. Dierenartspraktijk Thas ligt op 16 minuten, en voor gespecialiseerde zorg kun je terecht bij Wellopet in Merelbeke (29 minuten wandelen, beter met de auto).\n\nDierenvoeding en benodigdheden? Die haal je niet in de wijk. Er zijn geen dierenwinkels binnen redelijke loopafstand. De meeste mensen hier doen hun boodschappen in Merelbeke of Gent-centrum, waar supermarkten zoals Colruyt of Carrefour een basisassortiment hebben, of bestellen online bij Tom & Co of Medpets. Plan dus vooruit en zorg dat je voorraad op orde is.\n\nDit is een wijk voor wie houdt van stilte, die zelfvoorzienend wil zijn en die de auto niet als last maar als logische keuze ziet. Wie zoekt naar een compact, goed voorzien stadswijkje met alles binnen handbereik, kan hier beter niet terecht. Maar wie droomt van ochtendwandelingen door ongerepte velden, waar je hond vrij kan rennen zonder andere honden tegen te komen, en waar het geluid van vogels het straatrumoer vervangt — die vindt in Kon.Leopoldstraat precies die rust en ruimte.",
@@ -34,34 +34,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "7 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "15 parken binnen 2 km",
       "detail": "Liedermeerspark en Zonnebloempark nabij"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "16 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "6 hondenspeelweiden binnen 3 km",
       "detail": "Geen omheind terrein, open ruimte"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "10 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dierenarts Marty in Zwijnaarde",
       "detail": "Dichtsbijzijnde op 830 m"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Variabel",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 bushaltes",
       "detail": "Verbinding naar Gent en Merelbeke"
     }
@@ -73,10 +73,10 @@
     "intro": "Een officiële, omheinde hondenspeelweide vind je niet in de directe omgeving van Kon.Leopoldstraat. Wel liggen er 6 hondenspeelweiden binnen 3 kilometer, maar geen enkele is omheind of voorzien van voorzieningen zoals drinkwater. De dichtstbijzijnde ligt op 16 minuten wandelen. Voor echte off-leash vrijheid zoek je beter naar grotere hondenspeelweiden in Gent-centrum of rijd je naar buitengebieden waar meer ruimte is.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0207354,
           "lon": 3.7259168
@@ -84,10 +84,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0231235,
           "lon": 3.7462904
@@ -95,10 +95,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "31 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0056376,
           "lon": 3.7633826
@@ -106,10 +106,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenpark",
         "distance": "33 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9992683,
           "lon": 3.7627393
@@ -122,56 +122,56 @@
     "intro": "In Kon.Leopoldstraat zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde optie is Dierenarts Marty in Zwijnaarde, op 10 minuten wandelen. Voor spoedgevallen of uitgebreidere zorg kun je terecht bij praktijken in Merelbeke of Gent-centrum, maar reken dan op de auto.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Marty",
         "street": "Heerweg-Noord",
         "streetNumber": "88",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "10 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0066818,
           "lon": 3.7173101
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartspraktijk Thas",
         "street": "Heerweg-Zuid",
         "streetNumber": "9",
         "municipality": "Gent",
         "postalCode": "9052",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0025368,
           "lon": 3.7139738
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Clos Fleuri",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Merelbeke",
         "postalCode": "9820",
         "distance": "19 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0053406,
           "lon": 3.7491428
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Wellopet",
         "street": "Fraterstraat",
         "streetNumber": "111",
         "municipality": "Merelbeke",
         "postalCode": "9820",
         "distance": "29 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.00313,
           "lon": 3.7596242

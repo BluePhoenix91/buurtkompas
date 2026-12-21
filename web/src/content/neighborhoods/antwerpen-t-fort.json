@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Landelijk",
-      "icon": "fa-solid fa-tractor"
+      "icon": "tractor"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     }
   ],
   "intro": "'t Fort is een uitzonderlijk rustige woonwijk in Antwerpen met slechts 260 inwoners. Deze kleinschalige wijk combineert de voordelen van een lage bevolkingsdichtheid (221 inwoners per km²) met de nabijheid van stedelijke voorzieningen. Voor wie ruimte en rust zoekt, biedt 't Fort een interessante balans.\n\nDe wijk heeft een landelijk karakter met open ruimte rondom. Je vindt hier vooral residentiële bebouwing met grotere percelen, wat zorgt voor een gevoel van weidsheid dat je in dichtbevolkte Antwerpse wijken niet snel tegenkomt. Voor je dagelijkse wandeling beschik je over meerdere hondenloopzones in de omgeving, met de dichtstbijzijnde op 17 minuten te voet. De Hondenloopzone Laarsebaan is een populaire optie voor baasjes.\n\nVoor voorzieningen ben je afhankelijk van de omliggende wijken, en dat is de belangrijkste trade-off van 't Fort. De dichtstbijzijnde dierenwinkel, Tom & Co, ligt op 9 minuten wandelen aan de Bredabaan. Veterinaire zorg vind je bij Dierenartsenpraktijk Sinjan, eveneens op de Bredabaan, op 13 minuten. Maxi Zoo ligt op 12 minuten als je een alternatief zoekt voor je hondenboodschappen. Deze concentratie van dierengerelateerde diensten langs de Bredabaan maakt het praktisch om meerdere zaken te combineren.\n\nHet groen in en rond de wijk is gevarieerd. Kwadeveldenplein ligt op korte afstand en biedt een eerste groene plek voor de ochtendwandeling. Voor meer variatie vind je binnen 15 minuten wandelen meerdere parken: Hof ter Heide, Groenzone IJsvogelstraat, en verder weg Roosendaelpark en Runcvoortpark. Met in totaal 10 parken binnen wandelafstand heb je voldoende afwisseling voor je wekelijkse routine.\n\nQua bereikbaarheid is 't Fort bescheiden uitgerust. Met 7 bushaltes in de buurt ben je niet volledig afgesloten, maar een auto is hier praktischer dan in dichtbevolkte wijken. Er is geen treinstation in de directe omgeving, wat betekent dat je voor woon-werkverkeer per openbaar vervoer afhankelijk bent van de bus richting knooppunten in Antwerpen of Schoten.\n\nDeze wijk is ideaal voor wie zoekt naar rust, ruimte en een kleinschalige woonomgeving met je viervoeter. Denk aan mensen die thuiswerken, gepensioneerden, of gezinnen die bewust kiezen voor meer vierkante meters buitenruimte in plaats van een drukke stadsbuurt. Wie dagelijks naar Antwerpen centrum moet voor werk en geen auto heeft, zal de beperkte OV-opties als nadeel ervaren. Voor wie een hond heeft die veel ruimte nodig heeft om los te lopen, is het gebrek aan omheinde hondenspeelweiden een aandachtspunt — de loopzones zijn open terreinen.\n\nDe mediaanprijs voor woningen in Antwerpen bedraagt €353.000, wat 't Fort toegankelijker maakt dan centrale wijken waar je voor dezelfde prijs aanzienlijk minder woonoppervlak krijgt. De lage bevolkingsdichtheid weerspiegelt zich in het type bebouwing: vrijstaande woningen en ruime halfopen bebouwing domineren het straatbeeld.\n\nIn de praktijk betekent wonen in 't Fort dat je bewust kiest voor stilte en ruimte boven directe nabijheid van voorzieningen. Je plant je boodschappen en dierenartsenbezoeken, en combineert dat met een wandeling naar de Bredabaan. Voor de dagelijkse uitlaatroutine beschik je over voldoende variatie in groene plekken en hondenloopzones, ook al zijn deze niet binnen 5 minuten bereikbaar. Als je bereid bent die kleine extra moeite te doen voor een rustiger leefklimaat, is 't Fort een unieke plek in het Antwerpse.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenloopzones",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 loopzones in de omgeving",
       "detail": "Hondenloopzone Laarsebaan op 17 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "9 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 winkels nabij Bredabaan",
       "detail": "Tom & Co en Maxi Zoo binnen 12 min"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "13 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Praktijk op de Bredabaan",
       "detail": "Dierenartsenpraktijk Sinjan"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "14 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "10 parken in de omgeving",
       "detail": "Kwadeveldenplein, Hof ter Heide"
     }
@@ -69,10 +69,10 @@
     "intro": "De wijk heeft geen omheinde hondenspeelweide binnen de eigen grenzen. Wel vind je meerdere hondenloopzones in de omliggende gebieden, waarvan de Hondenloopzone Laarsebaan de dichtstbijzijnde is op 17 minuten wandelen. Let op: geen van deze loopzones is omheind, wat betekent dat je hond goed moet luisteren voor vrij spel. Voor wie een omheind terrein zoekt, vraagt dit een iets langere verplaatsing naar aangrenzende wijken.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenloopzone Laarsebaan",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2605229,
           "lon": 4.4370271
@@ -85,56 +85,56 @@
     "intro": "Voor veterinaire zorg ben je aangewezen op praktijken buiten de wijk. Dierenartsenpraktijk Sinjan op de Bredabaan is de dichtstbijzijnde optie op 13 minuten wandelen. Met meerdere dierenartsen binnen 30 tot 40 minuten heb je voldoende keuze, al vraagt spoedhulp om praktische bereikbaarheid per auto.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartsenpraktijk Sinjan",
         "street": "Ringlaan",
         "streetNumber": "180",
         "municipality": "Antwerpen",
         "postalCode": "2170",
         "distance": "13 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2543585,
           "lon": 4.4495427
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenartspraktijk Van Tilburg",
         "street": "Kopstraat",
         "streetNumber": "246",
         "municipality": "Schoten",
         "postalCode": "2900",
         "distance": "38 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2588248,
           "lon": 4.4999002
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Francken",
         "street": "Hemelakkers",
         "streetNumber": "26",
         "municipality": "Brasschaat",
         "postalCode": "2930",
         "distance": "41 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2854549,
           "lon": 4.4872085
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Curavida",
         "street": "Paalstraat",
         "streetNumber": "235",
         "municipality": "Schoten",
         "postalCode": "2900",
         "distance": "43 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.258035,
           "lon": 4.5052653
@@ -146,42 +146,42 @@
     "intro": "Dierenwinkels vind je geconcentreerd langs de Bredabaan. Tom & Co ligt op 9 minuten wandelen, Maxi Zoo op 12 minuten. Deze nabijheid maakt het praktisch om regelmatig vers voer of speelgoed op te halen zonder auto. Voor gespecialiseerde producten bieden beide winkels een breed assortiment.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Bredabaan",
         "streetNumber": "1301",
         "municipality": "Schoten",
         "postalCode": "2900",
         "distance": "9 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2674586,
           "lon": 4.4636543
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Bredabaan",
         "streetNumber": "891-893",
         "municipality": "Antwerpen",
         "postalCode": "2170",
         "distance": "12 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2552932,
           "lon": 4.4622253
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Antwerps Cichliden Center",
         "street": "Annuntiatenstraat",
         "streetNumber": "16",
         "municipality": "Antwerpen",
         "postalCode": "2170",
         "distance": "24 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.24693,
           "lon": 4.4463608

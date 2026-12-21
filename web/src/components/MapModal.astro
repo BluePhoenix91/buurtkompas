@@ -1,4 +1,5 @@
 ---
+import Icon from "./Icon.astro";
 import InteractiveMap from "./InteractiveMap.astro";
 
 interface Marker {
@@ -30,7 +31,7 @@ const modalId = `map-modal-${id}`;
     <header class="map-modal-header">
       <h2 id={`${modalId}-title`} class="map-modal-title">{title}</h2>
       <button class="map-modal-close" data-close-modal={modalId} aria-label="Sluit kaart">
-        <i class="fa-regular fa-xmark"></i>
+        <Icon name="x" />
       </button>
     </header>
     <div class="map-modal-body">

@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Natuurgebied",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Waterrijk",
-      "icon": "fa-solid fa-water"
+      "icon": "waves-horizontal"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     }
   ],
   "intro": "De Keuzemeersen zijn geen woonwijk, maar een uitgestrekt natuurgebied aan de rand van Gent, tussen de Leie en de Ringvaart. Dit voormalige overstromingsgebied is getransformeerd tot een groene long met wandelpaden, waterpartijen en open graslanden. Voor baasjes uit Drongen, Afsnee en omliggende wijken is dit een geliefd uitstapje voor langere wandelingen, vooral in het weekend of na het werk.\n\nWat je hier vindt is ruimte — veel ruimte. Geen drukke straten, geen winkels, geen woningen. Enkel natuur en water. De wandelpaden lopen langs de Leie en door het grasland, met voldoende ruimte voor je viervoeter om te rennen en te snuffelen. Op zonnige dagen zie je hier gezinnen picknicken, joggers trainen en mensen hun hond uitlaten. In de winter is het er stiller, met mist boven het water en modderige paden.\n\nDe Keuzemeersen zijn vooral interessant als je in een van de omliggende wijken woont — Drongen, Afsnee of het centrum van Gent — en op zoek bent naar een alternatief voor je dagelijkse parkenrondje. Met de auto ben je er vanuit het centrum in een kwartier. Met de fiets is het een fijne uitstap vanaf verschillende wijken. Te voet is het alleen haalbaar als je heel dicht in de buurt woont.\n\nWat je hier niet vindt: voorzieningen. Geen dierenartsen, geen dierenwinkels, geen hondenparken met omheining. De dichtstbijzijnde dierenarts staat in Drongen, op 17 minuten wandelen vanaf de rand van het gebied. Voor een hondenspeelweide moet je naar Gentbrugge of Mariakerke, beide zo'n half uur verderop. Supermarkten en andere voorzieningen liggen in de omliggende woonwijken.\n\nDe Keuzemeersen zijn dus geen plek om te wonen, maar wel een waardevol gebied om te bezoeken. Als je op zoek bent naar een wijk met goede voorzieningen én toegang tot groen, bekijk dan de omliggende wijken zoals Drongen-Dorp, Afsnee-Centrum of Heilig Huizeken. Deze woonwijken liggen op fietsafstand van de Keuzemeersen en bieden wél de dagelijkse voorzieningen die je nodig hebt.\n\nDe informatie op deze pagina is vooral bedoeld om te laten zien wat je in dit gebied kunt verwachten als je het bezoekt vanuit een andere wijk. De statistieken over woningprijzen verwijzen naar de gemeente Gent, omdat er in de Keuzemeersen zelf geen woningen staan. Als baasje zoek je waarschijnlijk een woonwijk met goede toegang tot natuur — en dan zijn de buurten rond de Keuzemeersen een betere keuze dan het gebied zelf.",
@@ -30,34 +30,34 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-leaf",
+      "icon": "leaf",
       "title": "Groene wandelruimte",
       "distance": "0 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Uitgestrekt natuurgebied",
       "detail": "Open graslanden en waterkanten"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "27 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "2 omheinde speelweiden",
       "detail": "Gentbrugge en Mariakerke"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "17 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 praktijken in de buurt",
       "detail": "Dichtsbijzijnde in Drongen"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Extra parkruimte",
       "distance": "20 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "4 extra parken in omgeving",
       "detail": "Drongen en Afsnee"
     }
@@ -69,10 +69,10 @@
     "intro": "In de Keuzemeersen zelf is geen hondenspeelweide, en dat past ook bij het karakter van het gebied — dit is open natuur, geen park met omheiningen. Voor een officiële hondenweide kun je naar Gentbrugge (27 minuten) of Mariakerke (32 minuten). De meeste baasjes die hier komen, zijn vooral op zoek naar ruimte om te wandelen, niet naar een omheind speelterrein.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Gentbrugge",
         "distance": "27 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0152033,
           "lon": 3.6622439
@@ -80,15 +80,15 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Mariakerke",
         "distance": "32 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0061531,
           "lon": 3.6396207
@@ -101,56 +101,56 @@
     "intro": "De dichtstbijzijnde dierenarts ligt in Drongen, op 17 minuten wandelen vanaf de rand van de Keuzemeersen. Voor wie in de omliggende wijken woont is dat goed bereikbaar. Als je het gebied bezoekt voor een wandeling en je hond raakt gewond, houd er dan rekening mee dat je een flink stuk moet lopen of fietsen naar medische hulp.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Bart Verstuyft",
         "street": "Deinsesteenweg",
         "streetNumber": "13",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "17 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0417527,
           "lon": 3.6423883
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Harlekijn",
         "street": "Varendriesstraat",
         "streetNumber": "5",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "27 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0476244,
           "lon": 3.6312444
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Jana Meyers",
         "street": "Kortrijksesteenweg",
         "streetNumber": "1132",
         "municipality": "Gent",
         "postalCode": "9051",
         "distance": "33 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0188576,
           "lon": 3.6745676
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenarts Inge Verboven",
         "street": "Congregatiestraat",
         "streetNumber": "12A",
         "municipality": "Gent",
         "postalCode": "9031",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0520524,
           "lon": 3.6536824

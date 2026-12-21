@@ -93,7 +93,6 @@
 /// Common header layout with responsive behavior.
 /// Includes icon, title, and optional distance display.
 /// @param {Color} $color - Theme color for icon and title
-/// @param {Number} $icon-weight [$font-weight-normal] - Font weight for the icon
 /// @param {Bool} $include-wrapper [true] - Whether to style a wrapper div for icon+title
 /// @param {Bool} $h3-flex [false] - Whether h3 should flex to fill available space
 /// @group components
@@ -103,7 +102,6 @@
 ///   }
 @mixin card-header(
   $color,
-  $icon-weight: $font-weight-normal,
   $include-wrapper: true,
   $h3-flex: false
 ) {
@@ -126,10 +124,9 @@
     }
   }
 
-  i {
+  .icon {
     flex-shrink: 0;
     font-size: $size-body;
-    font-weight: $icon-weight;
     color: $color;
   }
 
@@ -164,10 +161,9 @@
   color: rgba($color: $color, $alpha: 75%);
   white-space: nowrap;
 
-  i {
+  .icon {
     flex-shrink: 0;
     font-size: $size-body-small;
-    font-weight: $font-weight-normal;
     color: $color;
   }
 }
@@ -271,7 +267,7 @@
 
   .neighborhood-card__title,
   .neighborhood-card__tag,
-  .neighborhood-card__tag i,
+  .neighborhood-card__tag .icon,
   .neighborhood-card__cta {
     color: if($text-color, $text-color, $color);
   }

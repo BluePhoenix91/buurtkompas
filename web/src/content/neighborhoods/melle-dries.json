@@ -11,19 +11,19 @@
   "labels": [
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Goed bereikbaar",
-      "icon": "fa-solid fa-train"
+      "icon": "train-front"
     }
   ],
   "intro": "De Dries is een residentiële wijk in Melle, vlak bij Gent. Met 5661 inwoners verspreid over een relatief groot gebied (715 inwoners per km²) woon je hier in een rustige, groene omgeving zonder de drukte van het stadscentrum. De wijk combineert het beste van twee werelden: de rust van voorstedelijk wonen met snelle toegang tot stedelijke voorzieningen via de nabijgelegen stationsomgeving.\n\nVoor wie een hond heeft, biedt de Dries een fijne balans tussen groen en praktische voorzieningen. Met 6 parken binnen handbereik en 5 hondenspeelweiden op 20-21 minuten wandelen in het nabijgelegen natuurgebied, heb je meer dan genoeg ruimte voor dagelijkse wandelingen. De dichtstbijzijnde parken liggen op amper 5 minuten wandelen, fijn voor een snelle ochtendwandeling voordat je naar je werk vertrekt.\n\nDe wijk zelf is eerder gericht op rust en wonen dan op commerciële voorzieningen. Je vindt hier slechts 2 supermarkten en 3 apotheken in de directe omgeving. Voor gespecialiseerde zaken zoals een dierenarts of dierenwinkel moet je uitwijken naar buurgemeenten. De dichtstbijzijnde dierenarts, De Rhode Gond, ligt op 8 minuten wandelen - nog net aanvaardbaar voor routinebezoeken, maar voor spoedgevallen moet je rekening houden met deze afstand. Voor een gespecialiseerde dierenwinkel zoals Maxi Zoo rijd je best, want op 53 minuten wandelen is het geen optie om te voet te gaan.\n\nDat gezegd hebbende, de bereikbaarheid van de wijk compenseert veel. Met 38 bushaltes verspreid over het gebied en een treinstation in de wijk ben je snel in Gent voor wat je lokaal mist. De lage bevolkingsdichtheid betekent ook rustigere straten en meer ruimte - fijn als je viervoeter niet houdt van drukke, lawaaierige omgevingen.\n\nDe Dries is geschikt voor wie de voorkeur geeft aan een rustige woonomgeving en bereid is om voor bepaalde voorzieningen een klein stukje te rijden of naar buurgemeenten te gaan. Als je op zoek bent naar een wijk waar je viervoeter veel ruimte heeft, waar je niet constant in de file staat, en waar je toch snel in de stad bent als dat nodig is, dan vind je hier een fijne thuisbasis. Voor wie juist alles binnen wandelafstand wil - de dierenarts, de dierenwinkel, het terrasje - is dit waarschijnlijk niet de beste match.\n\nWat statistieken betreft: concrete prijsinformatie voor woningen in de Dries is niet beschikbaar op wijkniveau, maar Melle is over het algemeen een betaalbare gemeente vergeleken met Gent-centrum. De wijk heeft momenteel geen woningen te koop volgens de meest recente data, wat typisch is voor rustige residentiële wijken met weinig verloop.",
@@ -34,42 +34,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Parken",
       "distance": "5 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "6 parken in de wijk",
       "detail": "Dichtstbijzijnde op 5 min"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweiden",
       "distance": "20 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 hondenspeelweiden nabij",
       "detail": "In natuurgebied, 20 min wandelen"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenarts",
       "distance": "8 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde praktijk",
       "detail": "De Rhode Gond, 8 min"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "53 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Maxi Zoo",
       "detail": "Beter met de auto"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "38 bushaltes + treinstation",
       "detail": "Goede verbinding naar Gent"
     }
@@ -81,10 +81,10 @@
     "intro": "De Dries heeft geen officiële hondenspeelweide binnen de wijkgrenzen zelf, maar het nabijgelegen natuurgebied beschikt over 5 hondenspeelweiden op ongeveer 20 minuten wandelen. Deze parken liggen gegroepeerd in een groen gebied: Bosweide, Vijverweide, en een paar kleinere speelweiden. Let wel: geen van deze parken heeft officiële omheining of voorzieningen zoals drinkwater - het zijn eerder natuurlijke speelruimtes. Voor dagelijkse uitlaatrondes heb je gelukkig de 6 reguliere parken veel dichterbij, waarvan de eerste op amper 5 minuten ligt.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Bosweide",
         "distance": "20 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9838204,
           "lon": 3.8211395
@@ -92,15 +92,15 @@
         "features": [
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Dirty Dogz",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9837535,
           "lon": 3.8212664
@@ -108,10 +108,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Vijverweide",
         "distance": "21 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9833274,
           "lon": 3.8220301
@@ -119,7 +119,7 @@
         "features": [
           {
             "text": "Grasondergrond",
-            "icon": "fa-solid fa-seedling"
+            "icon": "sprout"
           }
         ]
       }
@@ -129,56 +129,56 @@
     "intro": "Voor medische zorg voor je viervoeter vind je De Rhode Gond op 8 minuten wandelen - nog net binnen aanvaardbare loopafstand voor routinecontroles of vaccinaties. Voor spoedgevallen is dit wel iets om rekening mee te houden. Alternatieve praktijken zoals Wellopet in Merelbeke liggen verder weg (40 minuten wandelen), dus met de auto is vaak praktischer voor niet-acute zorg.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Rhode Gond",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Melle",
         "postalCode": "9090",
         "distance": "8 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9878355,
           "lon": 3.796353
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Wellopet",
         "street": "Fraterstraat",
         "streetNumber": "111",
         "municipality": "Merelbeke",
         "postalCode": "9820",
         "distance": "40 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.00313,
           "lon": 3.7596242
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Clos Fleuri",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Merelbeke",
         "postalCode": "9820",
         "distance": "50 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0053406,
           "lon": 3.7491428
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Malpertuus",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "55 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0309594,
           "lon": 3.812795
@@ -190,56 +190,56 @@
     "intro": "Een gespecialiseerde dierenwinkel vind je niet in de wijk zelf. Maxi Zoo op de Brusselsesteenweg in Melle ligt op 53 minuten wandelen - reken er dus op om met de auto te gaan voor hondenvoer en speelgoed. De meeste lokale supermarkten hebben wel een basisassortiment, handig voor noodgevallen. Voor een grotere keuze aan producten zijn er verder nog opties zoals Topdog in Wetteren (69 minuten) of Aleashop in Destelbergen (91 minuten), maar ook die zijn praktischer bereikbaar met de wagen.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo",
         "street": "Brusselsesteenweg",
         "streetNumber": "2",
         "municipality": "Melle",
         "postalCode": "9090",
         "distance": "53 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.025379,
           "lon": 3.7710589
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Topdog",
         "street": "Zuidlaan",
         "streetNumber": "128B",
         "municipality": "Wetteren",
         "postalCode": "9230",
         "distance": "69 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 50.9992129,
           "lon": 3.8802044
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Groovy Dogs",
         "street": "Unnamed",
         "streetNumber": "0",
         "municipality": "Laarne",
         "postalCode": "9270",
         "distance": "84 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.048506,
           "lon": 3.8374464
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aleashop",
         "street": "Dendermondesteenweg",
         "streetNumber": "28",
         "municipality": "Destelbergen",
         "postalCode": "9070",
         "distance": "91 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0515972,
           "lon": 3.7594452

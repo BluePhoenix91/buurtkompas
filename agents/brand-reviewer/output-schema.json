@@ -53,7 +53,7 @@
               },
               "icon": {
                 "type": "string",
-                "description": "FontAwesome icon class, e.g., 'fa-regular fa-monument'"
+                "description": "Lucide icon name, e.g., 'landmark'"
               }
             },
             "required": [
@@ -100,7 +100,7 @@
             "properties": {
               "icon": {
                 "type": "string",
-                "description": "FontAwesome icon class"
+                "description": "Lucide icon name"
               },
               "title": {
                 "type": "string",
@@ -112,7 +112,7 @@
               },
               "distanceIcon": {
                 "type": "string",
-                "description": "Icon for distance type, e.g., 'fa-regular fa-person-walking'"
+                "description": "Icon for distance type, e.g., 'person-walking'"
               },
               "description": {
                 "type": "string",
@@ -163,7 +163,7 @@
                 "properties": {
                   "icon": {
                     "type": "string",
-                    "description": "FontAwesome icon class"
+                    "description": "Lucide icon name"
                   },
                   "name": {
                     "type": "string"
@@ -204,7 +204,7 @@
                         },
                         "icon": {
                           "type": "string",
-                          "description": "FontAwesome icon class"
+                          "description": "Lucide icon name"
                         }
                       },
                       "required": [
@@ -247,7 +247,7 @@
                 "properties": {
                   "icon": {
                     "type": "string",
-                    "description": "FontAwesome icon class"
+                    "description": "Lucide icon name"
                   },
                   "name": {
                     "type": "string"
@@ -327,7 +327,7 @@
                 "properties": {
                   "icon": {
                     "type": "string",
-                    "description": "FontAwesome icon class"
+                    "description": "Lucide icon name"
                   },
                   "name": {
                     "type": "string"

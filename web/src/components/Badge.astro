@@ -1,7 +1,8 @@
 ---
+import Icon from "./Icon.astro";
 interface Props {
   variant?: 'default' | 'primary' | 'secondary' | 'accent' | 'outline' | 'muted';
-  icon?: string; // Font Awesome icon class (e.g., 'fa-solid fa-location-dot')
+  icon?: string; // Lucide icon name (e.g., 'map-pin')
 }
 
 const { variant = 'default', icon } = Astro.props;
@@ -10,6 +11,6 @@ const variantClass = variant === 'outline' ? 'badge-outline' : variant !== 'defa
 ---
 
 <span class:list={['badge', variantClass]}>
-  {icon && <i class={icon}></i>}
+  {icon && <Icon name={icon} />}
   <slot />
 </span>

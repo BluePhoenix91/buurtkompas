@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Landelijk",
-      "icon": "fa-solid fa-tractor"
+      "icon": "tractor"
     },
     {
       "text": "Rustig",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Lage dichtheid",
-      "icon": "fa-solid fa-house"
+      "icon": "house"
     }
   ],
   "intro": "Mendonk is een landelijk deelgebied aan de noordelijke rand van Gent, waar je nog echt ruimte om je heen hebt. Met slechts 162 inwoners per vierkante kilometer en een totale bevolking van 1533 mensen is dit een van de rustigste plekken in de Gentse regio. De wijk ligt verscholen tussen de velden, met een karakter dat meer doet denken aan een kleine dorpskern dan aan een stadswijk.\n\nVoor wie hier wil wonen geldt: je kiest bewust voor een landelijke levensstijl. Hier vind je geen drukke winkelstraten, geen hondenparken om de hoek en geen dierenarts in de buurt. Wat je wel hebt is ruimte, stilte en open landschap. Voor dagelijkse wandelingen zijn er voldoende onverharde paden en landelijke wegen waar je nauwelijks verkeer tegenkomt. De vraag is dus: ben je bereid om voor voorzieningen de auto te nemen of een flinke wandeling te maken?\n\nDe dichtstbijzijnde dierenarts ligt in Lochristi, op 50 minuten wandelen (bijna 4 kilometer) — een afstand die je eerder met de auto aflegt. Voor hondenvoeding en benodigdheden is de situatie vergelijkbaar: Vogelparadijs Wachtebeke ligt op 45 minuten lopen, terwijl Maxi Zoo en Tom & Co in Lochristi beide ruim een uur wandelen betekenen. Dit is duidelijk geen wijk waar je even snel naar de dierenwinkel stapt.\n\nWat Mendonk interessant maakt voor wie hier wil wonen, is juist die afzondering. Als je veel ruimte nodig hebt om te rennen, als je houdt van lange wandelingen door open landschap, en als je de voorkeur geeft aan stilte boven stedelijk gemak, dan biedt deze wijk precies dat. De 18 bushaltes in de buurt zorgen voor een minimale verbinding met het centrum van Gent, maar verwacht geen stedelijke frequentie.\n\nDe mediaanprijs voor een woning ligt op 353.000 euro — vergelijkbaar met het Gentse gemiddelde, maar dan met aanzienlijk meer ruimte en grond voor dat bedrag. Je krijgt hier eerder een vrijstaande woning met tuin dan een rijtjeshuis, wat voor veel mensen met grote honden een belangrijke overweging is.\n\nMendonk is dus een keuze voor wie bewust afstand neemt van de stedelijke drukte. Je mist het gemak van voorzieningen om de hoek, maar wint aan ruimte, rust en vrijheid. Voor wie graag uitgebreide wandelingen maakt en niet afhankelijk wil zijn van kleine omheinde speelterreinen, kan dit aantrekkelijk zijn. Voor wie regelmatig naar de dierenarts moet of snel boodschappen wil doen, is de afstand tot voorzieningen een dagelijkse realiteit waarmee je rekening moet houden.\n\nEr zijn geen officiële hondenspeelweiden in of vlakbij de wijk. De dichtstbijzijnde optie is een hondentoilet in Wachtebeke op 36 minuten wandelen, en een bos met losloopgebied (Kloosterbos) op 45 minuten. Dat betekent dat je voor socialisatie met andere honden moet reizen, en dat dagelijkse uitlaatrondes vooral plaatsvinden langs landwegen en door open veld.\n\nDe wijk heeft één school, wat wijst op de bescheiden omvang van de gemeenschap. Voor supermarkten, apotheken of andere dagelijkse voorzieningen moet je naar de omliggende wijken zoals Rostijne, Desteldonk-Dorp of Langerbrugge, die op 2 tot 3 kilometer afstand liggen. Dit is geen probleem als je een auto hebt, maar maakt het gebied minder geschikt voor wie op loopafstand afhankelijk wil zijn van winkels en diensten.\n\nMendonk is dus een wijk voor wie rust en ruimte prioriteit geeft, en bereid is om voor alle voorzieningen een stuk te reizen. Het is een plek waar je vrij kan bewegen in open landschap, waar je 's avonds stilte hebt in plaats van verkeerslawaai, en waar je buren op behoorlijke afstand wonen. Maar het vraagt ook planning: dierenarts bezoeken, boodschappen doen en sociale contacten vereisen allemaal mobiliteit en bereidheid om kilometers te overbruggen.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondentoilet",
       "distance": "36 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Dichtstbijzijnde voorziening",
       "detail": "In Wachtebeke, 2.9 km"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "50 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 praktijken in de regio",
       "detail": "Dichtstbijzijnde in Lochristi"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkels",
       "distance": "45 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 winkels in omliggende kernen",
       "detail": "Vogelparadijs op 3.6 km"
     },
     {
-      "icon": "fa-solid fa-tree",
+      "icon": "tree-deciduous",
       "title": "Groene ruimte",
       "distance": "In de wijk",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "Open landschap rondom",
       "detail": "Onverharde paden en velden"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "In de wijk",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "18 bushaltes",
       "detail": "Verbinding met Gent centrum"
     }
@@ -77,10 +77,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet in Mendonk of in de directe omgeving. De dichtstbijzijnde voorziening is een hondentoilet in Wachtebeke op 36 minuten wandelen — niet echt een plek om vrij te laten rennen. Voor een echt losloopgebied moet je naar Kloosterbos, ook in Wachtebeke, op 45 minuten lopen. Wat de wijk wel biedt is veel open ruimte: onverharde paden, velden en landwegen waar je tijdens wandelingen weinig verkeer tegenkomt. Je hebt hier dus ruimte, maar geen omheind terrein om veilig te spelen of andere honden te ontmoeten.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "hondentoilet",
         "distance": "36 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1654214,
           "lon": 3.8462281
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Kloosterbos",
         "distance": "45 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1778079,
           "lon": 3.8391072
@@ -99,7 +99,7 @@
         "features": [
           {
             "text": "Gemengde ondergrond",
-            "icon": "fa-solid fa-layer-group"
+            "icon": "layers"
           }
         ]
       }
@@ -109,42 +109,42 @@
     "intro": "Voor veterinaire zorg moet je Mendonk uit. De dichtstbijzijnde dierenarts is De Zaffelbeek in Lochristi, op 50 minuten wandelen — in de praktijk betekent dit dat je met de auto gaat. WelloPet (77 minuten lopen) en Dierenkliniek Sas van Gent (108 minuten lopen) liggen nog verder. Voor spoedgevallen is het belangrijk om deze afstanden in gedachten te houden en altijd te zorgen dat je mobiel bent.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "De Zaffelbeek",
         "street": "Unknown",
         "streetNumber": "Unknown",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "50 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1324189,
           "lon": 3.8623004
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "WelloPet",
         "street": "Bosdreef",
         "streetNumber": "1D",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "77 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.097247,
           "lon": 3.8390069
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Dierenkliniek Sas van Gent",
         "street": "Zusterstraat",
         "streetNumber": "3",
         "municipality": "Sas van Gent",
         "postalCode": "4551 ER",
         "distance": "108 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.2274887,
           "lon": 3.7991515
@@ -156,56 +156,56 @@
     "intro": "Een dierenwinkel in loopafstand is er niet. Vogelparadijs Wachtebeke ligt op 45 minuten wandelen, terwijl de bekendere ketens zoals Maxi Zoo, Tom & Co en Aquarium Neon allemaal in Lochristi zitten op 76 tot 86 minuten lopen. In de praktijk betekent dit dat je voor hondenvoeding, speelgoed of andere benodigdheden de auto neemt. Lokale supermarkten in de omliggende kernen hebben vaak wel basisartikelen, maar voor een breed assortiment ben je afhankelijk van winkels buiten de wijk.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Vogelparadijs Wachtebeke",
         "street": "Unknown",
         "streetNumber": "Unknown",
         "municipality": "Wachtebeke",
         "postalCode": "9185",
         "distance": "45 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.1766518,
           "lon": 3.8415737
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Maxi Zoo Lochristi",
         "street": "Bosdreef",
         "streetNumber": "1A",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "77 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0970977,
           "lon": 3.8385171
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Aquarium Neon",
         "street": "Dorp-Oost",
         "streetNumber": "100",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "76 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.098288,
           "lon": 3.8420863
         }
       },
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Tom & Co",
         "street": "Antwerpse Steenweg",
         "streetNumber": "100",
         "municipality": "Lochristi",
         "postalCode": "9080",
         "distance": "86 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0885319,
           "lon": 3.806785

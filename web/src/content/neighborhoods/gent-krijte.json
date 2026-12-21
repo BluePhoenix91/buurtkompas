@@ -11,15 +11,15 @@
   "labels": [
     {
       "text": "Rustige woonwijk",
-      "icon": "fa-solid fa-volume-off"
+      "icon": "volume-off"
     },
     {
       "text": "Groen",
-      "icon": "fa-solid fa-leaf"
+      "icon": "leaf"
     },
     {
       "text": "Residentieel",
-      "icon": "fa-solid fa-house-chimney"
+      "icon": "houses"
     }
   ],
   "intro": "Krijte is een rustige woonwijk in het noordoosten van Gent, waar je woont tussen groen en open ruimte. Met vijf parken binnen enkele minuten wandelen combineer je hier de voordelen van een residentiële wijk met directe toegang tot natuur. Het Honorine Deschryverpark ligt op amper 56 meter van het wijkcentrum — je bent er letterlijk voor je hond zijn riem hebt vastgemaakt.\n\nDe wijk kenmerkt zich door een lage bebouwingsdichtheid en veel groene zones. Met 1.247 inwoners per vierkante kilometer is het hier ruimer en rustiger dan in het Gentse stadscentrum. Voor je dagelijkse wandeling heb je keuze uit meerdere parken: naast het Honorine Deschryverpark vind je ook het Celie Rebbepark en verschillende kleinere groenzones binnen 5 minuten lopen. Het dichtstbijzijnde omheinde speelterrein voor honden ligt op 16 minuten wandelen — niet direct om de hoek, maar wel goed bereikbaar voor een uitgebreidere ochtend- of avondwandeling.\n\nDe voorzieningen in Krijte zijn bescheiden. Er is één supermarkt in de wijk, wat voldoende is voor de dagelijkse boodschappen. Voor meer keuze of gespecialiseerde zaken rijd je richting het centrum van Gent. Dierenartsen vind je niet in de wijk zelf — de dichtstbijzijnde praktijk staat op 25 minuten wandelen in aangrenzende wijken. Dat is een wezenlijk nadeel als je hond plots medische zorg nodig heeft. Voor routinecontroles of geplande afspraken is het prima te doen, maar in spoedgevallen betekent het een rit met de auto of een lange wandeling. Wel ligt Kippentuin, een dierenspeciaalzaak, op 18 minuten lopen — handig voor voeding en andere benodigdheden.\n\nMet 23 bushaltes ben je redelijk goed verbonden met de rest van Gent, al ontbreekt een treinstation in de onmiddellijke omgeving. Voor baasjes die pendelen, betekent dat een extra overstap of een langere aanloop. Wie vanuit huis werkt of lokaal tewerkgesteld is, ervaart dit minder als een gemis. De wijk trekt vooral gezinnen en mensen die rust en ruimte zoeken zonder te ver van de stad te zitten.\n\nKrijte is een fijne keuze als je hecht aan groen, weinig lawaai en een huiselijk karakter. Je viervoeter heeft hier voldoende ruimte voor dagelijkse beweging, al moet je voor omheinde speelterreinen en dierenartsen buiten de wijk kijken. Praktisch voor wie rust en wandelafstand tot groen prioriteert boven stedelijk gemak. Minder geschikt als je directe toegang tot dierenartsen of uitgebreide commerciële voorzieningen nodig hebt. Maar als je graag wakker wordt met uitzicht op groen en je wandelingen begint vanuit je eigen straat, dan biedt Krijte precies wat je zoekt.",
@@ -30,42 +30,42 @@
   },
   "valueCards": [
     {
-      "icon": "fa-solid fa-leaf",
+      "icon": "leaf",
       "title": "Parken",
       "distance": "1 min",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "5 parken binnen 5 minuten",
       "detail": "Honorine Deschryverpark op 56 meter"
     },
     {
-      "icon": "fa-solid fa-dog",
+      "icon": "dog",
       "title": "Hondenspeelweide",
       "distance": "16 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 omheind speelterrein",
       "detail": "Buiten de wijk zelf"
     },
     {
-      "icon": "fa-solid fa-stethoscope",
+      "icon": "stethoscope",
       "title": "Dierenartsen",
       "distance": "25 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "3 praktijken in de wijk",
       "detail": "Ch. Barbiers op Waterstraat"
     },
     {
-      "icon": "fa-solid fa-bone",
+      "icon": "bone",
       "title": "Dierenwinkel",
       "distance": "18 mins",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "1 gespecialiseerde zaak",
       "detail": "Kippentuin op Waterstraat"
     },
     {
-      "icon": "fa-solid fa-bus",
+      "icon": "bus",
       "title": "Openbaar vervoer",
       "distance": "Nabij",
-      "distanceIcon": "fa-solid fa-person-walking",
+      "distanceIcon": "person-walking",
       "description": "23 bushaltes in de wijk",
       "detail": "Verbinding met Gent centrum"
     }
@@ -77,10 +77,10 @@
     "intro": "Een officiële hondenspeelweide vind je niet direct in Krijte zelf. Het dichtstbijzijnde omheinde terrein ligt op 16 minuten wandelen — goed te doen voor een uitgebreide ochtendwandeling, maar niet ideaal voor een snelle avondronde. Met vijf parken vlakbij, waaronder het Honorine Deschryverpark en het Celie Rebbepark, heb je wel meer dan genoeg alternatieven voor dagelijkse beweging en sociale contacten met andere baasjes.",
     "parks": [
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide (onbenoemd)",
         "distance": "16 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.091333,
           "lon": 3.7921609
@@ -88,10 +88,10 @@
         "features": []
       },
       {
-        "icon": "fa-solid fa-dog",
+        "icon": "dog",
         "name": "Hondenspeelweide Dampoort",
         "distance": "28 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.072154,
           "lon": 3.7516795
@@ -99,7 +99,7 @@
         "features": [
           {
             "text": "Omheind terrein",
-            "icon": "fa-solid fa-fence"
+            "icon": "fence"
           }
         ]
       }
@@ -109,42 +109,42 @@
     "intro": "In Krijte zelf is geen dierenartspraktijk gevestigd. De dichtstbijzijnde opties bevinden zich in aangrenzende wijken. Ch. Barbiers op Waterstraat ligt op 25 minuten wandelen — voor routinecontroles prima planbaar, maar voor spoedgevallen minder handig. Een auto of taxirit is dan de beste oplossing.",
     "practices": [
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Ch. Barbiers",
         "street": "Waterstraat",
         "streetNumber": "86",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "25 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0726377,
           "lon": 3.7555827
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Tania Maenhout",
         "street": "Hogeweg",
         "streetNumber": "203",
         "municipality": "Gent",
         "postalCode": "9000",
         "distance": "33 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0691142,
           "lon": 3.7489475
         }
       },
       {
-        "icon": "fa-solid fa-stethoscope",
+        "icon": "stethoscope",
         "name": "Benoît Fiers",
         "street": "Unknown",
         "streetNumber": "0",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "34 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0631388,
           "lon": 3.7569615
@@ -156,14 +156,14 @@
     "intro": "Voor hondenvoeding en benodigdheden ligt Kippentuin op 18 minuten wandelen aan de Waterstraat. Dat is goed te doen voor een geplande aankoop. Voor spoedaankopen op een regenachtige avond kun je ook terecht bij de lokale supermarkt, waar je een basisassortiment vindt voor je viervoeter.",
     "stores": [
       {
-        "icon": "fa-solid fa-bone",
+        "icon": "bone",
         "name": "Kippentuin",
         "street": "Waterstraat",
         "streetNumber": "207",
         "municipality": "Gent",
         "postalCode": "9040",
         "distance": "18 mins",
-        "distanceIcon": "fa-solid fa-person-walking",
+        "distanceIcon": "person-walking",
         "coordinates": {
           "lat": 51.0757366,
           "lon": 3.7613707
