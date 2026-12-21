@@ -224,7 +224,7 @@ dotnet run -- import-boundaries --dry-run
 
 ---
 
-## Story O4: Create POI Materialized Views
+## Story O4: Create POI Materialized Views ✅
 
 > As a pipeline operator, I want pre-computed POI aggregates per neighborhood, so that value card generation queries run in milliseconds instead of seconds.
 
@@ -244,14 +244,14 @@ dotnet run -- import-boundaries --dry-run
 
 **Acceptance Criteria:**
 
-- [ ] EF Core migration creates `gis.mv_neighborhood_poi_counts` with `WITH NO DATA`
-- [ ] EF Core migration creates `gis.mv_neighborhood_nearest_pois` with `WITH NO DATA`
-- [ ] Unique indexes on `(nis_code, category)` for both views (enables `REFRESH CONCURRENTLY`)
-- [ ] Migration Down drops both views
-- [ ] Column names match `GisRepository` query expectations exactly
-- [ ] Uses `ST_DistanceSphere` for meter-accurate distances
-- [ ] Uses KNN operator (`<->`) with `CROSS JOIN LATERAL` for nearest-POI lookups
-- [ ] Categories derived from `SELECT DISTINCT category FROM gis.pois`
+- [x] EF Core migration creates `gis.mv_neighborhood_poi_counts` with `WITH NO DATA`
+- [x] EF Core migration creates `gis.mv_neighborhood_nearest_pois` with `WITH NO DATA`
+- [x] Unique indexes on `(nis_code, category)` for both views (enables `REFRESH CONCURRENTLY`)
+- [x] Migration Down drops both views
+- [x] Column names match `GisRepository` query expectations exactly
+- [x] Uses `ST_DistanceSphere` for meter-accurate distances
+- [x] Uses KNN operator (`<->`) with `CROSS JOIN LATERAL` for nearest-POI lookups
+- [x] Categories derived from `SELECT DISTINCT category FROM gis.pois`
 
 **Technical Notes:**
 
@@ -267,6 +267,13 @@ dotnet run -- import-boundaries --dry-run
 - `Pipeline.Core/Mappers/PoiCategoryMapper.cs` — Category list reference
 
 **Depends on:** O1 (POI data), O3 (neighborhoods)
+
+**Implementation Notes:**
+
+- Migration `20261221120142_CreateGisSchema` creates the views, together with the `gis` schema, its tables and `get_poi_neighborhood()`. None of those had been recorded in code before.
+- Deviation: created with data instead of `WITH NO DATA`. PostgreSQL refuses `REFRESH CONCURRENTLY` on a view that was never populated.
+- Nearest-POI lookups use `<->` on `geography`. On lon/lat geometry it compares degrees and picked the wrong vet for 461 of 2,800 neighborhoods in a test.
+- The imports empty and refill the tables instead of dropping them, because a drop takes the views with it.
 
 ---
 

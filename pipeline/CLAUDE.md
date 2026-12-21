@@ -131,6 +131,19 @@ The PostgreSQL database uses three schemas:
 | `pipeline` | Pipeline job tracking |
 | `content` | AI-generated content (prose, templates, rules) |
 
+The `gis` tables, views and functions are created by EF migrations. The import commands only fill the tables.
+Do not drop or recreate a `gis` table: that takes the materialized views with it.
+
+## Running .NET
+
+Smart App Control on Windows blocks our unsigned DLLs, so run everything in the container, from the repo root:
+
+```bash
+docker compose run --rm dotnet dotnet test tests/Pipeline.Core.Tests
+docker compose run --rm dotnet bash     # shell. For EF: dotnet tool restore, then dotnet ef ...
+docker compose run --rm rebuild         # migrations and all imports, see rebuild-database.sh
+```
+
 ## EF Core Migrations
 
 ### IMPORTANT: Human-Only Operation

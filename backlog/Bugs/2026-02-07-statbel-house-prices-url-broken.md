@@ -5,6 +5,7 @@
 **Severity:** Medium
 **Component:** Statbel import pipeline (`import-statbel --dataset house-prices`)
 **Discovered during:** Story O3 chain test (Epic O - ETL Automation)
+**Status:** RESOLVED, 21 December 2026. The import now reads Statbel's yearly file (`NL_immo_statbel_jaar.xlsx`), not the quarterly file proposed below: a yearly median cannot be derived from quarterly medians. It takes the median of all houses, stores it under its own year, and stops with an error when a year is missing.
 
 ---
 

@@ -35,9 +35,10 @@ The platform provides a **SmartScore** system that quantifies neighborhood livea
 - **Single database: `buurtkompas_dev`** — all schemas live here. Do NOT use the legacy `GIS` database or other databases on the server.
 - Schema management via EF Core migrations in the .NET pipeline project (not raw SQL scripts)
 - The `database/` folder is legacy reference only — do not run those SQL scripts
-- MCP integration for Claude Code queries (read-only, via `buurtkompas_dev` MCP server)
+- Runs in Docker: `docker compose up -d --wait` starts it, `docker compose run --rm rebuild` builds it up from nothing
+- MCP integration for Claude Code queries (read-only, via `buurtkompas_dev` MCP server). Needs a local `.mcp.json`, which is not in the repo
 - Schemas: `gis` (spatial data, POIs, neighborhoods), `content` (prose, templates, label rules)
-- Tables: `gis.neighborhoods`, `gis.statistical_sectors`, `gis.pois`, `gis.neighborhood_statistics`, `content.value_card_templates`, `content.label_rules`, `content.neighborhood_prose`
+- Tables: `gis.neighborhoods`, `gis.statistical_sectors`, `gis.pois`, `gis.neighborhood_statistics`, `gis.sector_postal_codes`, `gis.poi_address_fixes`, `content.value_card_templates`, `content.label_rules`, `content.neighborhood_prose`
 
 **Frontend (Astro):**
 - Static site generation with Content Collections

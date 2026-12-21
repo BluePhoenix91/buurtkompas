@@ -1,6 +1,7 @@
 # Phase 1 brief: repair the 91 pages
 
 **Written:** 21 December 2026, as a handoff from the planning chat to Claude Code.
+**Updated:** 21 December 2026, after Task 0 was finished. Task 1 is next.
 **Owner:** Jason. He works alone, runs the dev server and pushes himself. Leave changes uncommitted unless he says otherwise.
 **Full plan:** Claude Doc "Buurtkompas: plan to rank in Google" (not in this repo). This file carries everything from it that the build needs.
 
@@ -12,27 +13,47 @@ The plan: add no new neighbourhood pages for now. Repair the 91 that exist, then
 
 Phase 1 is the repair. Target date for the first release: 15 January 2027.
 
-## State of the machine (21 December 2026)
+## Working rules
 
-- The local database was lost in a PC reset. Nothing in `buurtkompas_dev` exists any more.
-- The Lightsail server database `buurtkompas` is empty (PostGIS only). It was never loaded. Do not look there for data.
-- The live site does not depend on a database: Amplify builds from the JSON files in `web/src/content/neighborhoods/` on push to `main`. There is no `.github` folder; the content workflow in Epic Q was never built.
-- This repo equals GitHub (last commit 22 July 2026). Live deploy dates from 17 June 2026.
-- Docker is installed on the PC. PostgreSQL is not.
-- Raw data that survived: `D:\data\statbel\OPENDATA_SECTOREN_2024.txt` (population). The house price file and the OSM extract are gone.
+- Do not commit or push unless Jason asks for it.
+- Never put a number on a page that the database doesn't hold.
+- If a Statbel download fails, tell Jason which file to fetch by hand. Don't work around it.
+- Ask before generating an EF migration, and again before applying it to `buurtkompas_dev`. Test it on a throwaway copy first: `createdb -T buurtkompas_dev <name>`.
+- The repo is public. No keys or passwords in it.
 
-## Task 0: get a database back, in Docker
+## State of the machine
 
-1. Add a `docker-compose.yml` at the repo root with a PostGIS container, database `buurtkompas_dev`, port 5432, a named volume. Match PostgreSQL 18 and PostGIS 3.5 or newer if an image exists, otherwise the newest PostGIS image available.
-2. Apply the EF Core migrations (`pipeline/src/Pipeline.Core/Migrations`). Project rule: schema changes go through EF Core, never the legacy SQL in `database/`.
-3. Check whether the EF migrations create the `gis` schema at all. Only content migrations are visible (`CreateContentSchema`, `SeedValueCardTemplates`); the `gis` tables may have been created by the staging repositories or by the legacy scripts. Find out and report before working around it.
-4. Run the imports: `ImportBoundariesCommand`, `ImportStatbelCommand`, `ImportOsmCommand`, then `RefreshViewsCommand`. Expected size from the project notes: about 2,800 neighbourhoods and about 63,000 POIs.
-5. Fix the house price import first, see the bug below.
-6. Write the whole rebuild as one script so it can be repeated.
+- `buurtkompas_dev` runs in Docker and is complete. `docker compose up -d --wait` starts it, `docker compose run --rm rebuild` builds it up from nothing. Steps and years are in `pipeline/rebuild-database.sh`.
+- .NET code only runs in the container (`docker compose run --rm dotnet`). Smart App Control on Windows blocks our own DLLs.
+- The Lightsail server database `buurtkompas` is empty and nothing deploys to it. Do not look there for data.
+- The live site does not depend on a database: Amplify builds from the JSON files in `web/src/content/neighborhoods/` on push to `main`.
+- The site stood still from 17 June to 21 December 2026, although web changes were pushed in July. Most likely cause: Font Awesome rejected the key that `npm ci` needed. Font Awesome is now replaced by Lucide, which needs no key. The first deploy that works also puts July's changes live (feedback form hidden, map pop-ups changed), on both halves of the test.
+- `.mcp.json` was lost in a PC reset, so the content agents have no database connection. Queries from a session work through `docker exec -i buurtkompas-db psql -U postgres -d buurtkompas_dev`.
 
-Known bugs in `backlog/Bugs/`:
-- `2026-02-07-statbel-house-prices-url-broken.md`: Statbel moved the price file, the import gets a 404 and `median_house_price` stays NULL. The new URLs are in that file. Statbel blocks some automated downloads; if the download fails, ask Jason to fetch the file by hand.
-- `2026-01-06-poi-address-fields-not-extracted.md`: likely source of the "Unnamed" values on live pages. Confirm.
+## Task 0: get a database back, in Docker (done)
+
+| In the database | Rows | Source |
+|---|---|---|
+| `gis.neighborhoods` / `gis.statistical_sectors` | 2,800 / 9,919 | Statbel sectors of 2024 |
+| `gis.pois` | 64,093 | OpenStreetMap, 21 December 2026 |
+| `gis.neighborhood_statistics`, year 2024 | 2,800 | Statbel population |
+| `gis.neighborhood_statistics`, year 2025 | 2,794 | Statbel house prices |
+| `gis.sector_postal_codes`, view `gis.neighborhood_postal_codes` | all neighbourhoods | list in the repo, agrees with OSM's own postcodes in 99.1% of 3,214 cases |
+| `gis.poi_address_fixes` | 389 | address fixes from January 2026, 50 by hand and 339 automatic |
+
+## Decisions
+
+| Topic | Decision | Why |
+|---|---|---|
+| House price | Median of all houses, 2025, per municipality | Newest full year, and what a reader expects "median house price" to mean |
+| Price file | Statbel's yearly file, not the quarterly one | A yearly median cannot be derived from quarterly medians |
+| Population | 2024 | Has to match the sector boundaries, which are from 2024 |
+| Figures of different years | Take each figure from the latest year that has it | Population is in the 2024 rows, prices in the 2025 rows |
+| Merged municipalities | Show the price of the merged municipality and say so on the page | Statbel only publishes that one |
+| Postcode of a neighbourhood | The one that covers most of its area (`is_main`) | The old query picked one without looking at area |
+| Addresses | OpenStreetMap first, then the address fixes. Unknown stays null | Never "Unnamed", 0 or a guess |
+| `gis` schema | Owned by EF migrations. Imports only fill the tables | Dropping a table takes the views with it |
+| Icons | Lucide, by name, through `web/src/components/Icon.astro` | Free, no key. An unknown name in the page data fails the build |
 
 ## Task 1: the data fix, on all 91 pages
 
@@ -45,15 +66,62 @@ Findings from a check of the 91 page JSONs:
 | `medianPrice` is 0 | 7 pages (Melle 4, Wachtebeke 3) |
 | contains the string "Unnamed" | 35 pages, mostly vet and pet-store street and house-number fields |
 
-**Where 353,000 comes from.** It is hard-coded as the example value in `agents/writer/prompt-v1.md` (line 181), `agents/writer/references/output-example.json` and `agents/researcher/references/output-example.json`. Gent and Antwerpen cannot share a municipal median to the euro, so at least the Antwerpen value was copied from the example and not read from data. Nine Gent pages carry other round figures (275000, 285000, 425000 and so on) with no sector price source in the pipeline; treat those as invented until checked. Whether 353,000 is right for Gent is open: check it against the Statbel file once loaded.
+**353,000 is wrong everywhere.** Statbel's file has it for neither Gent nor Antwerpen, in any year since 2010 or for any house type. It is still hard-coded as the example value in `agents/writer/prompt-v1.md` (line 181), `agents/writer/references/output-example.json` and `agents/researcher/references/output-example.json`. None of the 91 pages shows the right price:
+
+| Municipality | On the pages | Statbel 2025 |
+|---|---|---|
+| Gent | 353,000 on 45 pages, 8 other figures on 9 pages | 386,100 |
+| Antwerpen | 353,000 | 369,000 |
+| Aalst | 265,000 | 305,000 |
+| Aalter | 276,250 | 367,000 |
+| Edegem | 430,000 | 515,000 |
+| Drogenbos | 360,500 | 419,500 |
+| Melle | 0 | 412,589 (Merelbeke-Melle) |
+| Wachtebeke | 0 | 419,000 (Lochristi) |
+
+**Prices and postcodes are also in the running text.** 82 pages mention a price in a sentence (mostly `intro` and `statistics.intro`), 84 mention a postcode. Changing only the number fields leaves pages that contradict themselves. Dampoort for example says that 353,000 is "onder het Gentse gemiddelde", which can't be said at all with one price per municipality.
+
+**Where "Unnamed" comes from.** OSM has no street for many vets and pet stores, the output format did not allow an empty field, and an example query filled in "Unnamed". With the address fixes, 21 of the 719 vets and pet stores in Flanders and Brussels still have no street. The automatic fixes are the nearest address and can be the neighbour's: check the ones that end up on a page.
+
+**Wrong postcodes on the pages**, compared with `is_main`:
+
+| Page | Shows | Should be |
+|---|---|---|
+| `aalter-bellem-centrum` | 9880 | 9881 |
+| `antwerpen-astrid-bad-oostwijk` | 2000 | 2018 |
+| `antwerpen-atheneum-stationswijk` | 2000 | 2018 (58% of the area) |
+| `antwerpen-blokken-kruishofstr-wilrpl` | 2018 | 2020 (60%) |
+| `edegem-boerenleger` | 2610 | 2650 |
+| `gent-belle-vue` | 9000 | 9050 |
+| `gent-bugten` | 9000 | 9051 |
+| `gent-drie-zwaantjes` | 9000 | 9041 |
+| `gent-groot-begijnhof` | 9000 | 9040 |
+| `gent-konleopoldstraat` | 9000 | 9052 |
+| `gent-mendonk` | 9000 | 9042 |
+
+`gent-jfkennedylaan` is an exact tie between 9000 and 9042 and stays at 9000. `gent-achtendries` covers both 9040 (55%) and 9041 (45%), which explains the council file.
+
+**Which page belongs to which neighbourhood.** 76 of the 91 page slugs are also the `id` in `gis.neighborhoods`, and their inhabitants are all correct. The other 15:
+
+| Page | In the database |
+|---|---|
+| `antwerpen-antwerpen-kern-oude-stad-spaanse-wallen-` | `antwerpen-antwerpen-kern-oude-stad-spaanse-wallen` |
+| `antwerpen-dam-lobroekdok-schijnpoort` | `antwerpen-dam-dam-schijnpoort` |
+| `antwerpen-t-eilandje` | `antwerpen-an-luchtbal-noord` |
+| `antwerpen-t-fort` | `antwerpen-kleine-bareel` |
+| `antwerpen-t-mestputteke` | `antwerpen-arena` |
+| `gent-t-schaarken` | `gent-hutsepot` |
+| `gent-binnenstad`, `gent-bloemekenswijk`, `gent-elisabethbegijnhof`, `gent-kanaaldorpen`, `gent-macharius-heirnis`, `gent-muide`, `gent-sluizeken-tolhuis-ham`, `gent-watersportbaan-ekkergem`, `gent-wondelgem` | No match. Their inhabitants occur nowhere in the Statbel data for Gent |
+
+The first six have the same inhabitants under another name. The nine Gent pages are the open question: decide with Jason which sectors each one covers, before giving them figures. Wondelgem comes first, because the new design is made for it. Candidate: `gent-gavers-wondelgem` (16,427) plus `gent-wondelgemse-meersen` (1,411), against 18,212 on the page. Page URLs do not change.
 
 What to do:
-1. **Stop the agents inventing numbers.** A statistic may only appear in output when the researcher's query returned it. Replace the example values in the prompt and example files with obviously fake placeholders or nulls, and add a check in the pipeline that compares every numeric statistic in the writer's output with the researcher's input.
+1. **Stop the agents inventing numbers.** The researcher is done: its queries match the database and unknown values stay null. Still open is the writer, whose output format still requires every address field. A statistic may only appear in output when the researcher's query returned it. Replace the example values in the prompt and example files with obviously fake placeholders or nulls, and add a check in the pipeline that compares every numeric statistic in the writer's output with the researcher's input.
 2. Replace every price with the value from the database, or null.
-3. Where Statbel publishes no figure (it only publishes a sector price from 16 sales a year), the page says "te weinig verkopen om te publiceren". No €0, no empty tile.
-4. Remove "Unnamed" and other null leftovers from rendered output.
+3. Where Statbel publishes no figure, the page says "te weinig verkopen om te publiceren". No €0, no empty tile. None of the 91 pages needs this now: all eight municipalities have a price. `pricePerSqm` and `availableHomes` have no source at all, so those tiles go.
+4. Remove "Unnamed" and other null leftovers from rendered output. Take the addresses from `gis.pois`. `web/src/content/config.ts` still requires street and house number, so it has to allow null first.
 5. **Add a data check that fails the build**: no price of 0, no "Unnamed", no null rendered as text, no number that is identical across two municipalities.
-6. Map each page's sector to the Statbel 2025 sector codes, and to its wijk and deelgemeente. Check postcode and inhabitants per page. Known case: Achtendries shows postcode 9040, a council file says 9041.
+6. Map each page's sector to the Statbel 2025 sector codes, and to its wijk and deelgemeente. The database holds the 2024 sectors. Postcodes and inhabitants are checked, see the tables above.
 
 ## Task 2: the new page, on the test half only
 
@@ -108,6 +176,8 @@ Still valid from HANDOFF.md, keep them: all claim content is in the initial HTML
 - Changes to the Lightsail server.
 
 ## How the test is read
+
+The Lucide icons and July's changes go live on both halves in the same deploy, so they do not affect the comparison.
 
 Release by 15 January. On 15 February, compare average position over the four weeks from 16 January, each half against its own four weeks before. New design ahead by one position or more: roll out to all pages. Within one position: roll out anyway. Behind by one or more: keep the old page.
 
