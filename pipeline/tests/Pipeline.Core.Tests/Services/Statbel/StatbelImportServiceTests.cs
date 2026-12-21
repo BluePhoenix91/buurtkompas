@@ -70,7 +70,8 @@ public class StatbelImportServiceTests
         var result = await _service.ImportAsync(year: 2024);
 
         // Assert
-        result.Year.Should().Be(2024);
+        result.PopulationYear.Should().Be(2024);
+        result.HousePriceYear.Should().Be(2024);
         await _downloader.DidNotReceive().DetectLatestPopulationYearAsync(Arg.Any<CancellationToken>());
     }
 
@@ -87,21 +88,23 @@ public class StatbelImportServiceTests
 
         _populationParser.Parse("/tmp/pop.txt")
             .Returns(new List<NeighborhoodPopulation>());
-        _housePriceParser.Parse("/tmp/prices.xlsx", 2025)
-            .Returns((new List<MunicipalityHousePrice>(), 2025));
+        _housePriceParser.Parse("/tmp/prices.xlsx", null)
+            .Returns((new List<MunicipalityHousePrice>(), 2024));
 
         _repository.GetCurrentCountsAsync(2025, Arg.Any<CancellationToken>())
             .Returns((0, 0));
         _repository.MergePopulationAsync(2025, Arg.Any<List<NeighborhoodPopulation>>(), Arg.Any<CancellationToken>())
             .Returns(new DatasetImportResult(100, 95, 5, []));
-        _repository.MergeHousePricesAsync(2025, Arg.Any<List<MunicipalityHousePrice>>(), Arg.Any<CancellationToken>())
+        _repository.MergeHousePricesAsync(2024, Arg.Any<List<MunicipalityHousePrice>>(), Arg.Any<CancellationToken>())
             .Returns(new DatasetImportResult(50, 45, 5, []));
 
         // Act
         var result = await _service.ImportAsync(year: null);
 
-        // Assert
-        result.Year.Should().Be(2025);
+        // Assert: each dataset keeps its own latest year
+        result.PopulationYear.Should().Be(2025);
+        result.HousePriceYear.Should().Be(2024);
+        await _repository.Received(1).MergeHousePricesAsync(2024, Arg.Any<List<MunicipalityHousePrice>>(), Arg.Any<CancellationToken>());
         await _downloader.Received(1).DetectLatestPopulationYearAsync(Arg.Any<CancellationToken>());
     }
 

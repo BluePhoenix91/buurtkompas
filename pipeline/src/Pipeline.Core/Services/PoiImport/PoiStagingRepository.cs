@@ -1,11 +1,14 @@
 using Microsoft.Extensions.Logging;
 using Npgsql;
+using NpgsqlTypes;
+using Pipeline.Core.Entities.Gis;
 
 namespace Pipeline.Core.Services.PoiImport;
 
 /// <summary>
 /// Repository for POI staging table operations.
-/// Handles staging table creation, bulk insert, and atomic swap.
+/// Handles staging table creation, bulk insert, and replacing gis.pois.
+/// The gis tables themselves are created by EF Core migrations.
 /// </summary>
 public interface IPoiStagingRepository
 {
@@ -27,10 +30,17 @@ public interface IPoiStagingRepository
     Task BulkInsertAsync(List<PoiRecord> pois, CancellationToken cancellationToken);
 
     /// <summary>
-    /// Atomically swaps staging table with production table.
-    /// Uses transaction to ensure consistency.
+    /// Replaces the contents of gis.pois with the staging table, in one transaction.
     /// </summary>
-    Task SwapTablesAsync(CancellationToken cancellationToken);
+    Task ReplacePoisAsync(CancellationToken cancellationToken);
+
+    /// <summary>
+    /// Recalculates street, house number, postal code and city of all POIs.
+    /// Order of preference: OpenStreetMap, then the address fixes, then the statistical sector (postal code and city).
+    /// Can be repeated: it always starts from the raw OpenStreetMap tags.
+    /// </summary>
+    /// <returns>The number of POIs that changed</returns>
+    Task<int> FillAddressesAsync(IReadOnlyCollection<PoiAddressFix> fixes, CancellationToken cancellationToken);
 }
 
 public class PoiStagingRepository : IPoiStagingRepository
@@ -56,7 +66,7 @@ public class PoiStagingRepository : IPoiStagingRepository
         await using var conn = await _dataSource.OpenConnectionAsync(cancellationToken);
                 // Check if table exists first (gracefully handle fresh database)
         await using var checkCmd = new NpgsqlCommand(
-            "SELECT EXISTS (SELECT FROM information_schema.tables WHERE table_schema = 'public' AND table_name = 'pois')",
+            "SELECT EXISTS (SELECT FROM information_schema.tables WHERE table_schema = 'gis' AND table_name = 'pois')",
             conn);
         var tableExists = (bool)(await checkCmd.ExecuteScalarAsync(cancellationToken))!;
 
@@ -67,7 +77,7 @@ public class PoiStagingRepository : IPoiStagingRepository
         }
 
         await using var cmd = new NpgsqlCommand(
-            "SELECT category, COUNT(*)::int FROM pois GROUP BY category",
+            "SELECT category, COUNT(*)::int FROM gis.pois GROUP BY category",
             conn);
 
         var counts = new Dictionary<string, int>();
@@ -88,12 +98,12 @@ public class PoiStagingRepository : IPoiStagingRepository
     {
         await using var conn = await _dataSource.OpenConnectionAsync(cancellationToken);
                 // Drop existing staging table if it exists
-        await using var dropCmd = new NpgsqlCommand("DROP TABLE IF EXISTS pois_staging CASCADE", conn);
+        await using var dropCmd = new NpgsqlCommand("DROP TABLE IF EXISTS gis.pois_staging CASCADE", conn);
         await dropCmd.ExecuteNonQueryAsync(cancellationToken);
 
         // Create staging table with same structure as pois
         await using var createCmd = new NpgsqlCommand("""
-            CREATE TABLE pois_staging (
+            CREATE TABLE gis.pois_staging (
                 id SERIAL PRIMARY KEY,
                 osm_id BIGINT,
                 name TEXT,
@@ -114,15 +124,6 @@ public class PoiStagingRepository : IPoiStagingRepository
             )
             """, conn);
         await createCmd.ExecuteNonQueryAsync(cancellationToken);
-
-        // Create indexes on staging table
-        await using var indexCmd = new NpgsqlCommand("""
-            CREATE INDEX idx_pois_staging_location ON pois_staging USING GIST (location);
-            CREATE INDEX idx_pois_staging_category ON pois_staging (category);
-            CREATE INDEX idx_pois_staging_domain ON pois_staging (domain);
-            CREATE INDEX idx_pois_staging_city ON pois_staging (city);
-            """, conn);
-        await indexCmd.ExecuteNonQueryAsync(cancellationToken);
     }
 
     /// <summary>
@@ -134,7 +135,7 @@ public class PoiStagingRepository : IPoiStagingRepository
                 // Use COPY for bulk insert (much faster than individual INSERTs)
         await using var writer = await conn.BeginBinaryImportAsync(
             """
-            COPY pois_staging (osm_id, name, category, domain, location, street, house_number, postal_code, city, phone, website, opening_hours, osm_tags)
+            COPY gis.pois_staging (osm_id, name, category, domain, location, street, house_number, postal_code, city, phone, website, opening_hours, osm_tags)
             FROM STDIN (FORMAT BINARY)
             """,
             cancellationToken);
@@ -165,62 +166,121 @@ public class PoiStagingRepository : IPoiStagingRepository
     }
 
     /// <summary>
-    /// Atomically swaps staging table with production table.
-    /// Uses transaction to ensure consistency.
+    /// Replaces the contents of gis.pois with the staging table, in one transaction.
     /// </summary>
-    public async Task SwapTablesAsync(CancellationToken cancellationToken)
+    public async Task ReplacePoisAsync(CancellationToken cancellationToken)
     {
         await using var conn = await _dataSource.OpenConnectionAsync(cancellationToken);
-                // Check if original pois table exists
-        await using var checkCmd = new NpgsqlCommand(
-            "SELECT EXISTS (SELECT FROM information_schema.tables WHERE table_schema = 'public' AND table_name = 'pois')",
-            conn);
-        var tableExists = (bool)(await checkCmd.ExecuteScalarAsync(cancellationToken))!;
-
-        // Atomic table swap within a transaction
         await using var transaction = await conn.BeginTransactionAsync(cancellationToken);
 
         try
         {
-            if (tableExists)
-            {
-                // Rename current table to old
-                await using var renameOldCmd = new NpgsqlCommand(
-                    "ALTER TABLE pois RENAME TO pois_old", conn, transaction);
-                await renameOldCmd.ExecuteNonQueryAsync(cancellationToken);
-            }
+            // Keep the table itself: dropping it would take the materialized views with it.
+            await using var replaceCmd = new NpgsqlCommand("""
+                TRUNCATE gis.pois RESTART IDENTITY;
 
-            // Rename staging to production
-            await using var renameNewCmd = new NpgsqlCommand(
-                "ALTER TABLE pois_staging RENAME TO pois", conn, transaction);
-            await renameNewCmd.ExecuteNonQueryAsync(cancellationToken);
+                INSERT INTO gis.pois (osm_id, name, category, domain, location, street, house_number, postal_code, city, phone, website, opening_hours, osm_tags)
+                SELECT osm_id, name, category, domain, location, street, house_number, postal_code, city, phone, website, opening_hours, osm_tags
+                FROM gis.pois_staging
+                ORDER BY id;
 
-            // Rename indexes to match expected names
-            await using var renameIndexesCmd = new NpgsqlCommand("""
-                ALTER INDEX idx_pois_staging_location RENAME TO idx_pois_location;
-                ALTER INDEX idx_pois_staging_category RENAME TO idx_pois_category;
-                ALTER INDEX idx_pois_staging_domain RENAME TO idx_pois_domain;
-                ALTER INDEX idx_pois_staging_city RENAME TO idx_pois_city;
+                DROP TABLE gis.pois_staging;
                 """, conn, transaction);
-            await renameIndexesCmd.ExecuteNonQueryAsync(cancellationToken);
-
-            if (tableExists)
-            {
-                // Drop old table
-                await using var dropOldCmd = new NpgsqlCommand(
-                    "DROP TABLE pois_old CASCADE", conn, transaction);
-                await dropOldCmd.ExecuteNonQueryAsync(cancellationToken);
-            }
+            replaceCmd.CommandTimeout = 300;
+            await replaceCmd.ExecuteNonQueryAsync(cancellationToken);
 
             await transaction.CommitAsync(cancellationToken);
 
-            _logger.LogInformation("Table swap completed successfully");
+            _logger.LogInformation("Replaced gis.pois with the imported POIs");
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "Table swap failed, rolling back");
+            _logger.LogError(ex, "Replacing gis.pois failed, rolling back");
             await transaction.RollbackAsync(cancellationToken);
             throw;
         }
+    }
+
+    public async Task<int> FillAddressesAsync(IReadOnlyCollection<PoiAddressFix> fixes, CancellationToken cancellationToken)
+    {
+        await using var conn = await _dataSource.OpenConnectionAsync(cancellationToken);
+
+        // Rolls back on dispose when anything below fails
+        await using var transaction = await conn.BeginTransactionAsync(cancellationToken);
+
+        await using var truncateCmd = new NpgsqlCommand("TRUNCATE gis.poi_address_fixes", conn, transaction);
+        await truncateCmd.ExecuteNonQueryAsync(cancellationToken);
+
+        {
+            await using var writer = await conn.BeginBinaryImportAsync(
+                "COPY gis.poi_address_fixes (osm_id, street, house_number, postal_code, city, source) FROM STDIN (FORMAT BINARY)",
+                cancellationToken);
+
+            foreach (var fix in fixes)
+            {
+                await writer.StartRowAsync(cancellationToken);
+                await writer.WriteAsync(fix.OsmId, NpgsqlDbType.Bigint, cancellationToken);
+                await writer.WriteAsync(fix.Street, NpgsqlDbType.Text, cancellationToken);
+                await writer.WriteAsync(fix.HouseNumber, NpgsqlDbType.Varchar, cancellationToken);
+                await writer.WriteAsync(fix.PostalCode, NpgsqlDbType.Varchar, cancellationToken);
+                await writer.WriteAsync(fix.City, NpgsqlDbType.Text, cancellationToken);
+                await writer.WriteAsync(fix.Source.ToString(), NpgsqlDbType.Varchar, cancellationToken);
+            }
+
+            await writer.CompleteAsync(cancellationToken);
+        }
+
+        // - A house number from a fix only goes with the street from that same fix.
+        // - A sector with several postal codes gives none: we cannot tell which one the POI has.
+        await using var fillCmd = new NpgsqlCommand("""
+            WITH osm AS (
+                SELECT
+                    id, osm_id, category, location,
+                    osm_tags->>'addr:street' AS street,
+                    osm_tags->>'addr:housenumber' AS house_number,
+                    osm_tags->>'addr:postcode' AS postal_code,
+                    osm_tags->>'addr:city' AS city
+                FROM gis.pois
+            ),
+            filled AS (
+                SELECT
+                    osm.id,
+                    COALESCE(osm.street, fix.street) AS street,
+                    COALESCE(osm.house_number,
+                        CASE WHEN osm.street IS NULL OR osm.street = fix.street THEN fix.house_number END) AS house_number,
+                    COALESCE(osm.postal_code, fix.postal_code, sector.postal_code) AS postal_code,
+                    COALESCE(osm.city, fix.city, sector.city) AS city
+                FROM osm
+                LEFT JOIN gis.poi_address_fixes fix
+                    ON fix.osm_id = osm.osm_id AND osm.category IN ('vet', 'pet_store')
+                LEFT JOIN LATERAL (
+                    SELECT
+                        s.city,
+                        (SELECT MIN(pc.postal_code) FROM gis.sector_postal_codes pc
+                         WHERE pc.nis_code = s.nis_code HAVING COUNT(*) = 1) AS postal_code
+                    FROM gis.statistical_sectors s
+                    WHERE ST_Covers(s.boundary, osm.location)
+                    ORDER BY s.id
+                    LIMIT 1
+                ) sector ON true
+            )
+            UPDATE gis.pois p
+            SET street = f.street,
+                house_number = f.house_number,
+                postal_code = f.postal_code,
+                city = f.city,
+                updated_at = NOW()
+            FROM filled f
+            WHERE f.id = p.id
+              AND (p.street, p.house_number, p.postal_code, p.city)
+                  IS DISTINCT FROM (f.street, f.house_number, f.postal_code, f.city)
+            """, conn, transaction);
+        fillCmd.CommandTimeout = 300;
+        var updated = await fillCmd.ExecuteNonQueryAsync(cancellationToken);
+
+        await transaction.CommitAsync(cancellationToken);
+
+        _logger.LogInformation("Filled in addresses: {Updated} POIs changed", updated);
+        return updated;
     }
 }

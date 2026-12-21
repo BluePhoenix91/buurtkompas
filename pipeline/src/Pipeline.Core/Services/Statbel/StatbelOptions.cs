@@ -15,10 +15,11 @@ public class StatbelOptions
         "https://statbel.fgov.be/sites/default/files/files/opendata/bevolking/sectoren/OPENDATA_SECTOREN_{year}.zip";
 
     /// <summary>
-    /// URL for house prices Excel file (contains all years as sheets).
+    /// URL for the yearly house prices Excel file (all years since 2010).
+    /// Not the quarterly file: a yearly median cannot be derived from quarterly medians.
     /// </summary>
     public string HousePricesUrl { get; set; } =
-        "https://statbel.fgov.be/sites/default/files/files/opendata/vastgoed/vastgoed_2010_9999.xlsx";
+        "https://statbel.fgov.be/sites/default/files/files/documents/Bouwen%20%26%20wonen/2.1%20Vastgoedprijzen/NM/NL_immo_statbel_jaar.xlsx";
 
     /// <summary>
     /// HTTP request timeout in seconds.

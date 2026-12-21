@@ -63,6 +63,13 @@ See [agents/README.md](./agents/README.md) for the researcher → writer → SEO
 ### Database & .NET pipeline
 
 - Database: PostgreSQL with PostGIS; primary DB is `buurtkompas_dev`. Schema changes go through EF Core migrations in `pipeline/`, not ad-hoc SQL.
+- You only need Docker. This starts the database and fills it from nothing (migrations, Statbel, OpenStreetMap):
+
+  ```bash
+  docker compose run --rm rebuild
+  ```
+
+  Only some steps: `docker compose run --rm rebuild osm views`. Steps and years are in `pipeline/rebuild-database.sh`.
 - Pipeline: open `pipeline/Pipeline.sln` (.NET). Details in `pipeline/CLAUDE.md` and [database/README.md](./database/README.md) (legacy reference).
 
 ### Git hooks (optional)

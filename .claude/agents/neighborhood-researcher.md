@@ -28,10 +28,10 @@ You receive a neighborhood identifier (`nis_code`, e.g., "41002A0").
 
 **Important**: First look up the slug-style `id` from the neighborhoods table:
 ```sql
-SELECT id, name, city FROM neighborhoods WHERE nis_code = '{nis_code}';
+SELECT id, name, city FROM gis.neighborhoods WHERE nis_code = '{nis_code}';
 ```
 
-The helper functions (`get_pois_in_neighborhood`, etc.) require the slug `id` (e.g., "aalst-aalst-station"), not the `nis_code`.
+The queries in the prompt use the slug `id` (e.g., "aalst-aalst-station"), not the `nis_code`.
 
 ## Output
 
@@ -44,14 +44,14 @@ The output must match the ResearcherOutput schema. Validate before writing.
 
 ## Database Access
 
-You have read-only access to the GIS database containing:
-- `neighborhoods` — Boundary geometries, centroids, names
-- `pois` — Points of interest with categories
-- `neighborhood_statistics` — Population, house prices
-- `statistical_sectors` — Postal codes
-- Helper functions: `get_pois_in_neighborhood()`, `get_nearest_pois_to_neighborhood()`, `get_neighborhood_poi_summary()`
-
-Use the PostgreSQL MCP tool to execute SQL queries.
+You have read-only access to `buurtkompas_dev`, schema `gis`, through `mcp__buurtkompas_dev__query`:
+- `gis.neighborhoods` — Boundary geometries, centroids, names
+- `gis.statistical_sectors` — The sectors each neighborhood consists of
+- `gis.neighborhood_postal_codes` — Postal codes per neighborhood, with the share of the area they cover
+- `gis.pois` — Points of interest with categories
+- `gis.neighborhood_statistics` — Population, house prices (each with its own year)
+- `gis.mv_neighborhood_poi_counts` — POI counts and nearest distance per category
+- `gis.mv_neighborhood_nearest_pois` — Nearest POI per category
 
 ## Error Handling
 

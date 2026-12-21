@@ -62,14 +62,12 @@ See `query-examples.md` for the full SQL query with inference logic.
 ## Query Patterns
 
 ```sql
--- Count POIs by category in neighborhood
-SELECT COUNT(*) FROM pois
-WHERE category = 'vet'
-AND ST_Contains(
-  (SELECT boundary FROM neighborhoods WHERE id = 'gent-binnenstad'),
-  location
-);
-
--- Using helper function
-SELECT * FROM get_pois_in_neighborhood('gent-binnenstad', 'vet');
+-- Count POIs of one category in a neighborhood
+SELECT COUNT(*)
+FROM gis.pois p
+JOIN gis.neighborhoods n ON ST_Covers(n.boundary, p.location)
+WHERE n.id = '{neighborhood_id}'
+AND p.category = 'vet';
 ```
+
+See `query-examples.md` for POIs with address details and for all counts at once.

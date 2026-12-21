@@ -1,63 +1,8 @@
 # Query Examples for Researcher Agent
 
 This document contains tested SQL query patterns for extracting neighborhood data.
-All queries use the MCP PostgreSQL tool.
-
-## Helper Functions
-
-The database provides these helper functions for common operations:
-
-### get_pois_in_neighborhood
-Returns POIs within a neighborhood boundary.
-```sql
-SELECT * FROM get_pois_in_neighborhood(
-  'gent-binnenstad',  -- neighborhood_id
-  'vet'               -- category (optional, NULL for all)
-);
--- Returns: poi_id, poi_name, poi_category, poi_domain, lat, lon, distance_m, osm_tags
-```
-
-### get_nearest_pois_to_neighborhood
-Returns nearest POIs to neighborhood centroid (useful when nothing inside boundary).
-```sql
-SELECT * FROM get_nearest_pois_to_neighborhood(
-  'gent-binnenstad',  -- neighborhood_id
-  'vet',              -- category
-  5                   -- limit (default 5)
-);
--- Returns: poi_id, poi_name, poi_category, poi_domain, lat, lon, distance_m, osm_tags
-```
-
-### get_neighborhood_poi_summary
-Returns POI counts and nearest distances per category.
-```sql
-SELECT * FROM get_neighborhood_poi_summary('gent-binnenstad');
--- Returns: out_category, out_domain, count_in_neighborhood, nearest_distance_m
-```
-
-### find_nearest_pois
-Returns nearest POIs to any point (by lat/lon).
-```sql
-SELECT * FROM find_nearest_pois(
-  51.0535,  -- latitude
-  3.7282,   -- longitude
-  'vet',    -- category
-  5         -- limit
-);
--- Returns: poi_id, poi_name, distance_meters
-```
-
-### count_pois_in_radius
-Count POIs within radius of a point.
-```sql
-SELECT count_pois_in_radius(
-  51.0535,  -- latitude
-  3.7282,   -- longitude
-  'vet',    -- category
-  2000      -- radius_m (default 500)
-);
--- Returns: integer count
-```
+All queries use `mcp__buurtkompas_dev__query`. All tables are in the `gis` schema.
+Replace `{neighborhood_id}` with the slug, e.g. `gent-dampoort`.
 
 ---
 
@@ -77,50 +22,39 @@ SELECT
   ST_YMin(boundary) AS bbox_south,
   ST_XMax(boundary) AS bbox_east,
   ST_XMin(boundary) AS bbox_west
-FROM neighborhoods
-WHERE id = 'gent-binnenstad';
+FROM gis.neighborhoods
+WHERE id = '{neighborhood_id}';
 ```
 
 ### 2. Get POIs with Address Details
+Nearest first, within a radius around the centroid. NULL means OpenStreetMap has no value: keep it `null`.
 ```sql
 SELECT
-  p.id,
   p.name,
-  p.category,
   p.street,
   p.house_number,
   p.postal_code,
-  p.city AS municipality,
+  COALESCE(p.city, loc.city) AS municipality,
   ST_Y(p.location) AS lat,
   ST_X(p.location) AS lon,
-  ST_Distance(
-    p.location::geography,
-    n.centroid::geography
-  ) AS distance_meters,
-  p.osm_tags
-FROM pois p
-CROSS JOIN (SELECT centroid FROM neighborhoods WHERE id = 'gent-binnenstad') n
+  ROUND(ST_DistanceSphere(p.location, n.centroid)) AS distance_meters,
+  ROUND(ST_DistanceSphere(p.location, n.centroid) / 80) AS walking_time_minutes
+FROM gis.pois p
+JOIN gis.neighborhoods n ON n.id = '{neighborhood_id}'
+LEFT JOIN gis.neighborhoods loc ON ST_Covers(loc.boundary, p.location)
 WHERE p.category = 'vet'
-AND ST_DWithin(
-  p.location::geography,
-  n.centroid::geography,
-  3000  -- radius in meters
-)
+AND ST_DWithin(p.location::geography, n.centroid::geography, 3000)  -- radius in meters
 ORDER BY distance_meters
 LIMIT 10;
 ```
 
 ### 3. Get POI Counts for All Categories
 ```sql
-SELECT
-  category,
-  COUNT(*) AS count
-FROM pois
-WHERE ST_Contains(
-  (SELECT boundary FROM neighborhoods WHERE id = 'gent-binnenstad'),
-  location
-)
-GROUP BY category;
+SELECT c.category, c.poi_count, ROUND(c.nearest_distance_m) AS nearest_distance_m
+FROM gis.mv_neighborhood_poi_counts c
+JOIN gis.neighborhoods n ON n.nis_code = c.nis_code
+WHERE n.id = '{neighborhood_id}'
+ORDER BY c.category;
 ```
 
 ### 4. Get Neighboring Neighborhoods
@@ -129,9 +63,9 @@ SELECT
   n2.id,
   n2.name,
   ST_Distance(n1.centroid::geography, n2.centroid::geography) AS distance_meters
-FROM neighborhoods n1
-CROSS JOIN neighborhoods n2
-WHERE n1.id = 'gent-binnenstad'
+FROM gis.neighborhoods n1
+CROSS JOIN gis.neighborhoods n2
+WHERE n1.id = '{neighborhood_id}'
 AND n2.id != n1.id
 AND n1.city = n2.city
 ORDER BY distance_meters
@@ -139,29 +73,44 @@ LIMIT 5;
 ```
 
 ### 5. Get Statistics for Neighborhood
+Population and house prices have different years. The price is for the whole municipality.
 ```sql
 SELECT
-  ns.population AS inhabitants,
-  ns.median_house_price,
-  ns.population_density
-FROM neighborhood_statistics ns
-WHERE ns.wijk_id = 'gent-binnenstad'
-AND ns.year = (SELECT MAX(year) FROM neighborhood_statistics WHERE wijk_id = 'gent-binnenstad');
+  pop.population AS inhabitants,
+  pop.population_density,
+  pop.year AS population_year,
+  price.median_house_price,
+  price.year AS house_price_year
+FROM gis.neighborhoods n
+LEFT JOIN LATERAL (
+  SELECT population, population_density, year
+  FROM gis.neighborhood_statistics
+  WHERE neighborhood_id = n.id AND population IS NOT NULL
+  ORDER BY year DESC LIMIT 1
+) pop ON true
+LEFT JOIN LATERAL (
+  SELECT median_house_price, year
+  FROM gis.neighborhood_statistics
+  WHERE neighborhood_id = n.id AND median_house_price IS NOT NULL
+  ORDER BY year DESC LIMIT 1
+) price ON true
+WHERE n.id = '{neighborhood_id}';
 ```
 
 ### 6. Count Neighborhoods in City
 ```sql
 SELECT COUNT(*) AS total_neighborhoods
-FROM neighborhoods
+FROM gis.neighborhoods
 WHERE city = 'Gent';
 ```
 
-### 7. Get Postal Code from Statistical Sectors
+### 7. Get Postal Code
+A neighborhood can have several postal codes. `is_main` marks the one that covers the largest area.
 ```sql
-SELECT DISTINCT postal_code
-FROM statistical_sectors
-WHERE neighborhood_id = 'gent-binnenstad'
-LIMIT 1;
+SELECT postal_code, area_share
+FROM gis.neighborhood_postal_codes
+WHERE neighborhood_id = '{neighborhood_id}'
+AND is_main;
 ```
 
 ---
@@ -179,8 +128,8 @@ SELECT
     WHEN area_km2 < 5 THEN 2000    -- Large: 2km
     ELSE 3000                       -- Very large/rural: 3km
   END AS base_radius_m
-FROM neighborhoods
-WHERE id = 'gent-binnenstad';
+FROM gis.neighborhoods
+WHERE id = '{neighborhood_id}';
 ```
 
 ### Category-Specific Radius Multipliers
@@ -205,7 +154,7 @@ Use this query to extract features with tag-based AND name-based inference:
 -- Extract dog park features with tag + name inference
 SELECT
   p.osm_id,
-  COALESCE(p.name, 'Unnamed') as name,
+  p.name,  -- NULL when OpenStreetMap has no name: keep it null
   ST_Y(p.location) AS lat,
   ST_X(p.location) AS lon,
   ROUND(ST_Distance(p.location::geography, n.centroid::geography)) AS distance_meters,
@@ -261,8 +210,8 @@ SELECT
   p.osm_tags->>'opening_hours' AS opening_hours,  -- 3% coverage
   CASE WHEN p.osm_tags->>'small_dog' IS NOT NULL THEN true END AS has_small_dog_area  -- 2% coverage
 
-FROM pois p
-CROSS JOIN (SELECT centroid FROM neighborhoods WHERE id = '{neighborhood_id}') n
+FROM gis.pois p
+CROSS JOIN (SELECT centroid FROM gis.neighborhoods WHERE id = '{neighborhood_id}') n
 WHERE p.category = 'dog_park'
 AND ST_DWithin(p.location::geography, n.centroid::geography, 3000)
 ORDER BY distance_meters

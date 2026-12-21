@@ -60,6 +60,7 @@ TestResult.xml
 nunit-*.xml
 
 # Data files
+/downloads/
 *.csv
 *.osm.pbf
 *.geojson

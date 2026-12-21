@@ -60,44 +60,38 @@ public class StatbelImportService : IStatbelImportService
         IProgress<string>? progress = null,
         CancellationToken cancellationToken = default)
     {
-        // Determine target year
-        int targetYear;
         if (year.HasValue)
-        {
-            targetYear = year.Value;
-            progress?.Report($"Using specified year: {targetYear}");
-        }
-        else
-        {
-            progress?.Report("Detecting latest population year...");
-            targetYear = await _downloader.DetectLatestPopulationYearAsync(cancellationToken);
-            progress?.Report($"Detected latest year: {targetYear}");
-        }
+            progress?.Report($"Using specified year: {year}");
 
         _logger.LogInformation("Starting Statbel import for year {Year}, dataset: {Dataset}, dryRun: {DryRun}",
-            targetYear, dataset ?? "all", dryRun);
+            year?.ToString() ?? "latest", dataset ?? "all", dryRun);
 
-        // Get current counts for comparison
-        var (currentPopCount, currentPriceCount) = await _repository.GetCurrentCountsAsync(targetYear, cancellationToken);
-        _logger.LogInformation("Current counts for year {Year}: population={PopCount}, prices={PriceCount}",
-            targetYear, currentPopCount, currentPriceCount);
-
+        int? populationYear = null;
+        int? housePriceYear = null;
         DatasetImportResult? populationResult = null;
         DatasetImportResult? housePriceResult = null;
 
         // Import population
         if (dataset is null or "population")
         {
-            populationResult = await ImportPopulationAsync(targetYear, dryRun, progress, cancellationToken);
+            populationYear = year;
+            if (populationYear is null)
+            {
+                progress?.Report("Detecting latest population year...");
+                populationYear = await _downloader.DetectLatestPopulationYearAsync(cancellationToken);
+                progress?.Report($"Detected latest year: {populationYear}");
+            }
+
+            populationResult = await ImportPopulationAsync(populationYear.Value, dryRun, progress, cancellationToken);
         }
 
         // Import house prices
         if (dataset is null or "house-prices")
         {
-            housePriceResult = await ImportHousePricesAsync(targetYear, dryRun, progress, cancellationToken);
+            (housePriceYear, housePriceResult) = await ImportHousePricesAsync(year, dryRun, progress, cancellationToken);
         }
 
-        var result = new StatbelImportResult(targetYear, populationResult, housePriceResult);
+        var result = new StatbelImportResult(populationYear, populationResult, housePriceYear, housePriceResult);
 
         if (dryRun)
         {
@@ -136,8 +130,8 @@ public class StatbelImportService : IStatbelImportService
         return result;
     }
 
-    private async Task<DatasetImportResult> ImportHousePricesAsync(
-        int year,
+    private async Task<(int Year, DatasetImportResult Result)> ImportHousePricesAsync(
+        int? requestedYear,
         bool dryRun,
         IProgress<string>? progress,
         CancellationToken cancellationToken)
@@ -146,12 +140,8 @@ public class StatbelImportService : IStatbelImportService
         var filePath = await _downloader.DownloadHousePricesAsync(progress, cancellationToken);
 
         progress?.Report("Parsing house price data...");
-        var (data, detectedYear) = _housePriceParser.Parse(filePath, year);
-
-        if (detectedYear != year)
-        {
-            progress?.Report($"Note: House price data uses year {detectedYear} (requested {year})");
-        }
+        var (data, year) = _housePriceParser.Parse(filePath, requestedYear);
+        progress?.Report($"House price year: {year}");
 
         if (data.Count > 0)
         {
@@ -163,7 +153,7 @@ public class StatbelImportService : IStatbelImportService
         if (dryRun)
         {
             progress?.Report("[DRY RUN] Would import house price data");
-            return new DatasetImportResult(data.Count, 0, 0, []);
+            return (year, new DatasetImportResult(data.Count, 0, 0, []));
         }
 
         progress?.Report("Merging house prices into database...");
@@ -171,6 +161,6 @@ public class StatbelImportService : IStatbelImportService
 
         progress?.Report($"House prices: {result.NeighborhoodsUpdated:N0} neighborhoods updated");
 
-        return result;
+        return (year, result);
     }
 }

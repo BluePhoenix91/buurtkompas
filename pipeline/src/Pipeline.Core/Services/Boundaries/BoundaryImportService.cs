@@ -1,4 +1,5 @@
 using Microsoft.Extensions.Logging;
+using Pipeline.Core.Data.Reference;
 
 namespace Pipeline.Core.Services.Boundaries;
 
@@ -94,23 +95,23 @@ public class BoundaryImportService(
 
         // 8. Aggregate sectors into neighborhoods (PostGIS ST_Union)
         progress?.Report($"Aggregating {sectors.Count:N0} sectors into {neighborhoodMetadata.Count:N0} neighborhoods (this may take a minute)...");
-        var neighborhoodsCreated = await repository.CreateAndPopulateNeighborhoodsAsync(neighborhoodSlugs, cancellationToken);
+        var neighborhoodsCreated = await repository.PopulateNeighborhoodsAsync(neighborhoodSlugs, cancellationToken);
 
         // 9. Apply municipality merger mapping
         progress?.Report("Applying 2025 municipality merger mapping...");
         await repository.ApplyMunicipalityMappingAsync(cancellationToken);
 
-        // 10. Compute sector slugs and create statistical_sectors table
+        // 10. Compute sector slugs and fill statistical_sectors
         progress?.Report("Computing sector slugs...");
         var sectorMetadata = await repository.GetSectorMetadataAsync(cancellationToken);
         var sectorSlugs = slugGenerator.GenerateSectorSlugs(sectorMetadata);
 
         progress?.Report($"Creating {sectorMetadata.Count:N0} statistical sectors with transformed geometries...");
-        var sectorsImported = await repository.CreateAndPopulateStatisticalSectorsAsync(sectorSlugs, cancellationToken);
+        var sectorsImported = await repository.PopulateStatisticalSectorsAsync(sectorSlugs, cancellationToken);
 
-        // 11. Create neighborhood_statistics table (empty, for O2)
-        progress?.Report("Ensuring neighborhood_statistics table exists...");
-        await repository.CreateNeighborhoodStatisticsTableAsync(cancellationToken);
+        // 11. Load postal codes per sector
+        progress?.Report("Loading postal codes per sector...");
+        await repository.PopulateSectorPostalCodesAsync(ReferenceData.ReadSectorPostalCodes(), cancellationToken);
 
         // 12. Clean up staging
         progress?.Report("Cleaning up staging table...");

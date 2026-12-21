@@ -27,10 +27,12 @@ public record DatasetImportResult(
 
 /// <summary>
 /// Result of the full Statbel import operation.
+/// Population and house prices each have their own year: Statbel publishes them at different times.
 /// </summary>
 public record StatbelImportResult(
-    int Year,
+    int? PopulationYear,
     DatasetImportResult? PopulationResult,
+    int? HousePriceYear,
     DatasetImportResult? HousePriceResult)
 {
     public bool HasWarnings =>

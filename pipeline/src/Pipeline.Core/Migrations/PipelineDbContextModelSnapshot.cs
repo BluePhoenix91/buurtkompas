@@ -3,6 +3,7 @@ using System;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
+using NetTopologySuite.Geometries;
 using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 using Pipeline.Core.Data;
 
@@ -178,6 +179,431 @@ namespace Pipeline.Core.Migrations
                             SortOrder = 6,
                             Title = "Openbaar vervoer"
                         });
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.Neighborhood", b =>
+                {
+                    b.Property<string>("Id")
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("id");
+
+                    b.Property<decimal?>("AreaKm2")
+                        .HasPrecision(10, 4)
+                        .HasColumnType("numeric(10,4)")
+                        .HasColumnName("area_km2");
+
+                    b.Property<MultiPolygon>("Boundary")
+                        .HasColumnType("geometry(MultiPolygon,4326)")
+                        .HasColumnName("boundary");
+
+                    b.Property<Point>("Centroid")
+                        .HasColumnType("geometry(Point,4326)")
+                        .HasColumnName("centroid");
+
+                    b.Property<string>("City")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("city");
+
+                    b.Property<DateTime?>("CreatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("created_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("character varying(255)")
+                        .HasColumnName("name");
+
+                    b.Property<string>("NisCode")
+                        .IsRequired()
+                        .HasMaxLength(7)
+                        .HasColumnType("character varying(7)")
+                        .HasColumnName("nis_code");
+
+                    b.Property<string>("Province")
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("province");
+
+                    b.Property<int?>("SectorCount")
+                        .HasColumnType("integer")
+                        .HasColumnName("sector_count");
+
+                    b.Property<string>("StatbelMunicipalityNis")
+                        .HasMaxLength(5)
+                        .HasColumnType("character varying(5)")
+                        .HasColumnName("statbel_municipality_nis");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("updated_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Boundary")
+                        .HasDatabaseName("idx_neighborhoods_boundary");
+
+                    NpgsqlIndexBuilderExtensions.HasMethod(b.HasIndex("Boundary"), "gist");
+
+                    b.HasIndex("Centroid")
+                        .HasDatabaseName("idx_neighborhoods_centroid");
+
+                    NpgsqlIndexBuilderExtensions.HasMethod(b.HasIndex("Centroid"), "gist");
+
+                    b.HasIndex("City")
+                        .HasDatabaseName("idx_neighborhoods_city");
+
+                    b.HasIndex("NisCode")
+                        .IsUnique()
+                        .HasDatabaseName("idx_neighborhoods_nis_code");
+
+                    b.HasIndex("StatbelMunicipalityNis")
+                        .HasDatabaseName("idx_neighborhoods_statbel_municipality");
+
+                    b.ToTable("neighborhoods", "gis");
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.NeighborhoodStatistic", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer")
+                        .HasColumnName("id");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<int?>("AvailableHomes")
+                        .HasColumnType("integer")
+                        .HasColumnName("available_homes");
+
+                    b.Property<decimal?>("AvgAge")
+                        .HasPrecision(4, 1)
+                        .HasColumnType("numeric(4,1)")
+                        .HasColumnName("avg_age");
+
+                    b.Property<DateTime?>("CreatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("created_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<decimal?>("GreenSpacePct")
+                        .HasPrecision(5, 2)
+                        .HasColumnType("numeric(5,2)")
+                        .HasColumnName("green_space_pct");
+
+                    b.Property<int?>("MedianHousePrice")
+                        .HasColumnType("integer")
+                        .HasColumnName("median_house_price");
+
+                    b.Property<int?>("MedianIncome")
+                        .HasColumnType("integer")
+                        .HasColumnName("median_income");
+
+                    b.Property<string>("NeighborhoodId")
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("neighborhood_id");
+
+                    b.Property<int?>("Population")
+                        .HasColumnType("integer")
+                        .HasColumnName("population");
+
+                    b.Property<decimal?>("PopulationDensity")
+                        .HasPrecision(10, 2)
+                        .HasColumnType("numeric(10,2)")
+                        .HasColumnName("population_density");
+
+                    b.Property<int?>("PricePerSqm")
+                        .HasColumnType("integer")
+                        .HasColumnName("price_per_sqm");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("updated_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<int>("Year")
+                        .HasColumnType("integer")
+                        .HasColumnName("year");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Year")
+                        .HasDatabaseName("idx_stats_year");
+
+                    b.HasIndex("NeighborhoodId", "Year")
+                        .IsUnique()
+                        .HasDatabaseName("idx_stats_neighborhood_year");
+
+                    b.ToTable("neighborhood_statistics", "gis");
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.Poi", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer")
+                        .HasColumnName("id");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Category")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)")
+                        .HasColumnName("category");
+
+                    b.Property<string>("City")
+                        .HasColumnType("text")
+                        .HasColumnName("city");
+
+                    b.Property<DateTime?>("CreatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("created_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("Domain")
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)")
+                        .HasColumnName("domain");
+
+                    b.Property<string>("HouseNumber")
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)")
+                        .HasColumnName("house_number");
+
+                    b.Property<Point>("Location")
+                        .IsRequired()
+                        .HasColumnType("geometry(Point,4326)")
+                        .HasColumnName("location");
+
+                    b.Property<string>("Name")
+                        .HasColumnType("text")
+                        .HasColumnName("name");
+
+                    b.Property<string>("OpeningHours")
+                        .HasColumnType("text")
+                        .HasColumnName("opening_hours");
+
+                    b.Property<long?>("OsmId")
+                        .HasColumnType("bigint")
+                        .HasColumnName("osm_id");
+
+                    b.Property<string>("OsmTags")
+                        .HasColumnType("jsonb")
+                        .HasColumnName("osm_tags");
+
+                    b.Property<string>("Phone")
+                        .HasColumnType("text")
+                        .HasColumnName("phone");
+
+                    b.Property<string>("PostalCode")
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)")
+                        .HasColumnName("postal_code");
+
+                    b.Property<string>("Street")
+                        .HasColumnType("text")
+                        .HasColumnName("street");
+
+                    b.Property<string>("Subcategory")
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)")
+                        .HasColumnName("subcategory");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("updated_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("Website")
+                        .HasColumnType("text")
+                        .HasColumnName("website");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Category")
+                        .HasDatabaseName("idx_pois_category");
+
+                    b.HasIndex("City")
+                        .HasDatabaseName("idx_pois_city");
+
+                    b.HasIndex("Domain")
+                        .HasDatabaseName("idx_pois_domain");
+
+                    b.HasIndex("Location")
+                        .HasDatabaseName("idx_pois_location");
+
+                    NpgsqlIndexBuilderExtensions.HasMethod(b.HasIndex("Location"), "gist");
+
+                    b.ToTable("pois", "gis");
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.PoiAddressFix", b =>
+                {
+                    b.Property<long>("OsmId")
+                        .HasColumnType("bigint")
+                        .HasColumnName("osm_id");
+
+                    b.Property<string>("City")
+                        .HasColumnType("text")
+                        .HasColumnName("city");
+
+                    b.Property<string>("HouseNumber")
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)")
+                        .HasColumnName("house_number");
+
+                    b.Property<string>("PostalCode")
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)")
+                        .HasColumnName("postal_code");
+
+                    b.Property<string>("Source")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)")
+                        .HasColumnName("source");
+
+                    b.Property<string>("Street")
+                        .HasColumnType("text")
+                        .HasColumnName("street");
+
+                    b.HasKey("OsmId");
+
+                    b.ToTable("poi_address_fixes", "gis");
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.SectorPostalCode", b =>
+                {
+                    b.Property<string>("NisCode")
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)")
+                        .HasColumnName("nis_code");
+
+                    b.Property<string>("PostalCode")
+                        .HasMaxLength(4)
+                        .HasColumnType("character varying(4)")
+                        .HasColumnName("postal_code");
+
+                    b.Property<string>("Source")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)")
+                        .HasColumnName("source");
+
+                    b.HasKey("NisCode", "PostalCode");
+
+                    b.ToTable("sector_postal_codes", "gis");
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.StatisticalSector", b =>
+                {
+                    b.Property<string>("Id")
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("id");
+
+                    b.Property<decimal?>("AreaKm2")
+                        .HasPrecision(10, 4)
+                        .HasColumnType("numeric(10,4)")
+                        .HasColumnName("area_km2");
+
+                    b.Property<MultiPolygon>("Boundary")
+                        .HasColumnType("geometry(MultiPolygon,4326)")
+                        .HasColumnName("boundary");
+
+                    b.Property<Point>("Centroid")
+                        .HasColumnType("geometry(Point,4326)")
+                        .HasColumnName("centroid");
+
+                    b.Property<string>("City")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("city");
+
+                    b.Property<DateTime?>("CreatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("created_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("character varying(255)")
+                        .HasColumnName("name");
+
+                    b.Property<string>("NeighborhoodId")
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("neighborhood_id");
+
+                    b.Property<string>("NisCode")
+                        .HasMaxLength(20)
+                        .HasColumnType("character varying(20)")
+                        .HasColumnName("nis_code");
+
+                    b.Property<string>("Province")
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)")
+                        .HasColumnName("province");
+
+                    b.Property<DateTime?>("UpdatedAt")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("timestamp without time zone")
+                        .HasColumnName("updated_at")
+                        .HasDefaultValueSql("now()");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Boundary")
+                        .HasDatabaseName("idx_statistical_sectors_boundary");
+
+                    NpgsqlIndexBuilderExtensions.HasMethod(b.HasIndex("Boundary"), "gist");
+
+                    b.HasIndex("Centroid")
+                        .HasDatabaseName("idx_statistical_sectors_centroid");
+
+                    NpgsqlIndexBuilderExtensions.HasMethod(b.HasIndex("Centroid"), "gist");
+
+                    b.HasIndex("City")
+                        .HasDatabaseName("idx_statistical_sectors_city");
+
+                    b.HasIndex("NeighborhoodId")
+                        .HasDatabaseName("idx_statistical_sectors_neighborhood");
+
+                    b.ToTable("statistical_sectors", "gis");
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.NeighborhoodStatistic", b =>
+                {
+                    b.HasOne("Pipeline.Core.Entities.Gis.Neighborhood", null)
+                        .WithMany()
+                        .HasForeignKey("NeighborhoodId")
+                        .OnDelete(DeleteBehavior.NoAction)
+                        .HasConstraintName("fk_neighborhood_statistics_neighborhood");
+                });
+
+            modelBuilder.Entity("Pipeline.Core.Entities.Gis.StatisticalSector", b =>
+                {
+                    b.HasOne("Pipeline.Core.Entities.Gis.Neighborhood", null)
+                        .WithMany()
+                        .HasForeignKey("NeighborhoodId")
+                        .OnDelete(DeleteBehavior.NoAction)
+                        .HasConstraintName("fk_statistical_sectors_neighborhood");
                 });
 #pragma warning restore 612, 618
         }

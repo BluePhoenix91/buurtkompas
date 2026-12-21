@@ -24,8 +24,8 @@ public interface IStatbelStagingRepository
         CancellationToken cancellationToken);
 
     /// <summary>
-    /// Merge house price data for a specific year.
-    /// Updates existing rows that were created by population merge.
+    /// Replace the house prices of a specific year.
+    /// Creates the rows for that year when there are none yet.
     /// </summary>
     Task<DatasetImportResult> MergeHousePricesAsync(
         int year,
@@ -218,15 +218,24 @@ public class StatbelStagingRepository : IStatbelStagingRepository
                 await writer.CompleteAsync(cancellationToken);
             }
 
-            // Update existing neighborhood_statistics rows
+            // Clear first, so a price that Statbel no longer publishes does not linger
+            await using var clearCmd = new NpgsqlCommand("""
+                UPDATE gis.neighborhood_statistics
+                SET median_house_price = NULL, updated_at = NOW()
+                WHERE year = @year AND median_house_price IS NOT NULL
+                """, conn, transaction);
+            clearCmd.Parameters.AddWithValue("year", year);
+            await clearCmd.ExecuteNonQueryAsync(cancellationToken);
+
             // Join via neighborhoods.statbel_municipality_nis to handle 2025 mergers
             await using var updateCmd = new NpgsqlCommand("""
-                UPDATE gis.neighborhood_statistics ns
-                SET median_house_price = ps.median_house_price,
-                    updated_at = NOW()
+                INSERT INTO gis.neighborhood_statistics (neighborhood_id, year, median_house_price, created_at, updated_at)
+                SELECT n.id, @year, ps.median_house_price, NOW(), NOW()
                 FROM price_staging ps
                 JOIN gis.neighborhoods n ON n.statbel_municipality_nis = ps.municipality_nis
-                WHERE ns.neighborhood_id = n.id AND ns.year = @year
+                ON CONFLICT (neighborhood_id, year) DO UPDATE SET
+                    median_house_price = EXCLUDED.median_house_price,
+                    updated_at = NOW()
                 """, conn, transaction);
             updateCmd.Parameters.AddWithValue("year", year);
             updated = await updateCmd.ExecuteNonQueryAsync(cancellationToken);
@@ -261,8 +270,10 @@ public class StatbelStagingRepository : IStatbelStagingRepository
             // Find neighborhoods without house prices (expected for some small municipalities)
             await using var missingCmd = new NpgsqlCommand("""
                 SELECT COUNT(*)
-                FROM gis.neighborhood_statistics ns
-                WHERE ns.year = @year AND ns.median_house_price IS NULL
+                FROM gis.neighborhoods n
+                WHERE NOT EXISTS (
+                    SELECT 1 FROM gis.neighborhood_statistics ns
+                    WHERE ns.neighborhood_id = n.id AND ns.year = @year AND ns.median_house_price IS NOT NULL)
                 """, conn, transaction);
             missingCmd.Parameters.AddWithValue("year", year);
             var missingCount = (long)(await missingCmd.ExecuteScalarAsync(cancellationToken))!;

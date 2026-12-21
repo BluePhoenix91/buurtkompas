@@ -115,10 +115,10 @@ public class OverpassClient(
     private async Task<OverpassResponse> ExecuteWithRetryAsync(
         string query,
         CancellationToken cancellationToken,
-        int maxAttempts = 3)
+        int maxAttempts = 5)
     {
         var attempt = 0;
-        var baseDelay = TimeSpan.FromSeconds(5);
+        var baseDelay = TimeSpan.FromMilliseconds(_options.RetryBaseDelayMs);
 
         while (true)
         {
@@ -126,11 +126,16 @@ public class OverpassClient(
 
             try
             {
-                var content = new FormUrlEncodedContent([new("data", query)]);
-                var response = await httpClient.PostAsync(_options.BaseUrl, content, cancellationToken);
+                using var request = new HttpRequestMessage(HttpMethod.Post, _options.BaseUrl);
+                request.Content = new FormUrlEncodedContent([new("data", query)]);
+                request.Headers.UserAgent.ParseAdd(_options.UserAgent);
+                using var response = await httpClient.SendAsync(request, cancellationToken);
 
-                if (response.StatusCode == System.Net.HttpStatusCode.TooManyRequests ||
-                    response.StatusCode == System.Net.HttpStatusCode.ServiceUnavailable)
+                // Overpass uses all four of these for "busy, try again later"
+                if (response.StatusCode is System.Net.HttpStatusCode.TooManyRequests
+                    or System.Net.HttpStatusCode.BadGateway
+                    or System.Net.HttpStatusCode.ServiceUnavailable
+                    or System.Net.HttpStatusCode.GatewayTimeout)
                 {
                     if (attempt >= maxAttempts)
                     {

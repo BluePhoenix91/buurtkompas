@@ -7,7 +7,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<PipelineDbContext>(options =>
     options.UseNpgsql(
         builder.Configuration.GetConnectionString("DefaultConnection"),
-        npgsql => npgsql.UseNetTopologySuite()
+        npgsql => npgsql
+            .UseNetTopologySuite()
+            // Fixed schema: otherwise the search_path decides, and EF loses track of applied migrations
+            .MigrationsHistoryTable("__EFMigrationsHistory", "gis")
     ));
 
 // Health checks

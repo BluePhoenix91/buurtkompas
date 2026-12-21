@@ -120,7 +120,7 @@ public class StatbelDownloader : IStatbelDownloader
 
     public async Task<string> DownloadHousePricesAsync(IProgress<string>? progress = null, CancellationToken cancellationToken = default)
     {
-        var fileName = "vastgoed_2010_9999.xlsx";
+        var fileName = Path.GetFileName(new Uri(_options.HousePricesUrl).LocalPath);
         var filePath = Path.Combine(_cacheDir, fileName);
 
         // Check cache

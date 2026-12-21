@@ -32,8 +32,11 @@
           "description": "City the neighborhood belongs to"
         },
         "postalCode": {
-          "type": "string",
-          "description": "Primary postal code"
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Primary postal code, null if unavailable"
         },
         "centerCoordinates": {
           "type": "object",
@@ -85,28 +88,43 @@
             "type": "object",
             "properties": {
               "name": {
-                "type": "string",
-                "description": "Name of the POI from OSM"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Name of the POI from OSM, null if OSM has none"
               },
               "street": {
-                "type": "string",
-                "description": "Street name"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Street name, null if OSM has none"
               },
               "streetNumber": {
-                "type": "string",
-                "description": "House number"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "House number, null if OSM has none"
               },
               "bus": {
                 "type": "string",
                 "description": "Bus/unit number if applicable"
               },
               "municipality": {
-                "type": "string",
+                "type": [
+                  "string",
+                  "null"
+                ],
                 "description": "Municipality name"
               },
               "postalCode": {
-                "type": "string",
-                "description": "Belgian postal code"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Belgian postal code, null if OSM has none"
               },
               "coordinates": {
                 "type": "object",
@@ -160,28 +178,43 @@
             "type": "object",
             "properties": {
               "name": {
-                "type": "string",
-                "description": "Name of the POI from OSM"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Name of the POI from OSM, null if OSM has none"
               },
               "street": {
-                "type": "string",
-                "description": "Street name"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Street name, null if OSM has none"
               },
               "streetNumber": {
-                "type": "string",
-                "description": "House number"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "House number, null if OSM has none"
               },
               "bus": {
                 "type": "string",
                 "description": "Bus/unit number if applicable"
               },
               "municipality": {
-                "type": "string",
+                "type": [
+                  "string",
+                  "null"
+                ],
                 "description": "Municipality name"
               },
               "postalCode": {
-                "type": "string",
-                "description": "Belgian postal code"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Belgian postal code, null if OSM has none"
               },
               "coordinates": {
                 "type": "object",
@@ -235,8 +268,11 @@
             "type": "object",
             "properties": {
               "name": {
-                "type": "string",
-                "description": "Name of the dog park or green space"
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Name of the dog park or green space, null if OSM has none"
               },
               "coordinates": {
                 "type": "object",
@@ -321,7 +357,10 @@
             "type": "object",
             "properties": {
               "name": {
-                "type": "string"
+                "type": [
+                  "string",
+                  "null"
+                ]
               },
               "coordinates": {
                 "type": "object",
@@ -428,8 +467,11 @@
               "description": "Price per square meter in euros, null if unavailable"
             },
             "availableHomes": {
-              "type": "number",
-              "description": "Number of homes currently for sale"
+              "type": [
+                "number",
+                "null"
+              ],
+              "description": "Number of homes currently for sale, null if unavailable"
             },
             "populationDensity": {
               "type": [

@@ -54,7 +54,7 @@ public class GisRepository : IGisRepository
         // Sum counts across all transit categories
         var result = await _db.Database
             .SqlQuery<int>($"""
-                SELECT COALESCE(SUM(poi_count), 0)::int
+                SELECT COALESCE(SUM(poi_count), 0)::int AS "Value"
                 FROM mv_neighborhood_poi_counts
                 WHERE nis_code = {nisCode}
                   AND category = ANY({transitCategories})
@@ -68,7 +68,7 @@ public class GisRepository : IGisRepository
     {
         var result = await _db.Database
             .SqlQuery<string>($"""
-                SELECT neighborhood_name
+                SELECT neighborhood_name AS "Value"
                 FROM get_poi_neighborhood({poiId})
                 """)
             .FirstOrDefaultAsync(cancellationToken);

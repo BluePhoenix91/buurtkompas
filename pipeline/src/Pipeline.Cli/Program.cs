@@ -25,7 +25,10 @@ var connectionString = builder.Configuration.GetConnectionString("DefaultConnect
 builder.Services.AddDbContext<PipelineDbContext>(options =>
     options.UseNpgsql(
         connectionString,
-        npgsql => npgsql.UseNetTopologySuite()
+        npgsql => npgsql
+            .UseNetTopologySuite()
+            // Fixed schema: otherwise the search_path decides, and EF loses track of applied migrations
+            .MigrationsHistoryTable("__EFMigrationsHistory", "gis")
     ));
 
 // Overpass API configuration (Story O1)
@@ -109,6 +112,9 @@ rootCommand.Add(RefreshViewsCommand.Create(host.Services));
 
 // Import OSM command (Story O1)
 rootCommand.Add(ImportOsmCommand.Create(host.Services));
+
+// Fill addresses command (part of import-osm, also available on its own)
+rootCommand.Add(FillAddressesCommand.Create(host.Services));
 
 // Import Statbel command (Story O2)
 rootCommand.Add(ImportStatbelCommand.Create(host.Services));

@@ -1,4 +1,5 @@
 using Microsoft.Extensions.Logging;
+using Pipeline.Core.Data.Reference;
 using Pipeline.Core.Services.PoiImport;
 
 namespace Pipeline.Core.Services;
@@ -82,15 +83,19 @@ public class PoiImportService(
             return new PoiImportResult(newTotal, previousTotal, newCounts, previousCounts, warnings.Count > 0, warnings);
         }
 
-        // Write to database using staging table + atomic swap
+        // Write to a staging table first, then replace gis.pois in one transaction
         progress?.Report("Creating staging table...");
         await repository.CreateStagingTableAsync(cancellationToken);
 
         progress?.Report($"Inserting {newTotal:N0} POIs into staging table...");
         await repository.BulkInsertAsync(pois, cancellationToken);
 
-        progress?.Report("Swapping tables...");
-        await repository.SwapTablesAsync(cancellationToken);
+        progress?.Report("Replacing existing POIs...");
+        await repository.ReplacePoisAsync(cancellationToken);
+
+        progress?.Report("Filling in addresses that OpenStreetMap lacks...");
+        var filled = await repository.FillAddressesAsync(ReferenceData.ReadPoiAddressFixes(), cancellationToken);
+        progress?.Report($"  {filled:N0} POIs changed");
 
         progress?.Report("Import complete.");
         return new PoiImportResult(newTotal, previousTotal, newCounts, previousCounts, warnings.Count > 0, warnings);

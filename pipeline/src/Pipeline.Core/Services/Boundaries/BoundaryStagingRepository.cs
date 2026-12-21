@@ -3,6 +3,8 @@ using NetTopologySuite.Geometries;
 using NetTopologySuite.IO;
 using Npgsql;
 using NpgsqlTypes;
+using Pipeline.Core.Entities.Gis;
+using Pipeline.Core.Enums;
 
 namespace Pipeline.Core.Services.Boundaries;
 
@@ -45,10 +47,10 @@ public interface IBoundaryStagingRepository
     Task<List<(string CdSector, string City, string Name)>> GetSectorMetadataAsync(CancellationToken cancellationToken);
 
     /// <summary>
-    /// Create the neighborhoods table and populate it by aggregating from staging.
+    /// Clear all boundary and statistics tables, then fill neighborhoods by aggregating from staging.
     /// Uses PostGIS ST_Transform + ST_Union for geometry aggregation.
     /// </summary>
-    Task<int> CreateAndPopulateNeighborhoodsAsync(
+    Task<int> PopulateNeighborhoodsAsync(
         Dictionary<string, string> slugMap,
         CancellationToken cancellationToken);
 
@@ -58,17 +60,21 @@ public interface IBoundaryStagingRepository
     Task ApplyMunicipalityMappingAsync(CancellationToken cancellationToken);
 
     /// <summary>
-    /// Create the statistical_sectors table and populate from staging with ST_Transform.
+    /// Fill the statistical_sectors table from staging with ST_Transform.
     /// Links to neighborhoods via NIS code prefix.
     /// </summary>
-    Task<int> CreateAndPopulateStatisticalSectorsAsync(
+    Task<int> PopulateStatisticalSectorsAsync(
         Dictionary<string, string> slugMap,
         CancellationToken cancellationToken);
 
     /// <summary>
-    /// Create the neighborhood_statistics table if it doesn't exist (empty, for O2).
+    /// Replace the postal codes per sector with the given list.
+    /// Sectors that are not in the list get the code of the nearest sector in the same municipality.
     /// </summary>
-    Task CreateNeighborhoodStatisticsTableAsync(CancellationToken cancellationToken);
+    /// <returns>The number of sectors that got their code from the nearest sector</returns>
+    Task<int> PopulateSectorPostalCodesAsync(
+        IReadOnlyCollection<SectorPostalCode> postalCodes,
+        CancellationToken cancellationToken);
 
     /// <summary>
     /// Clean up the staging table.
@@ -210,7 +216,7 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
         return result;
     }
 
-    public async Task<int> CreateAndPopulateNeighborhoodsAsync(
+    public async Task<int> PopulateNeighborhoodsAsync(
         Dictionary<string, string> slugMap,
         CancellationToken cancellationToken)
     {
@@ -219,33 +225,12 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
 
         try
         {
-            // Drop existing tables that depend on neighborhoods (cascade)
-            await using var dropSectorsCmd = new NpgsqlCommand(
-                "DROP TABLE IF EXISTS gis.statistical_sectors CASCADE", conn, transaction);
-            await dropSectorsCmd.ExecuteNonQueryAsync(cancellationToken);
-
-            await using var dropNeighborhoodsCmd = new NpgsqlCommand(
-                "DROP TABLE IF EXISTS gis.neighborhoods CASCADE", conn, transaction);
-            await dropNeighborhoodsCmd.ExecuteNonQueryAsync(cancellationToken);
-
-            // Create neighborhoods table
-            await using var createCmd = new NpgsqlCommand("""
-                CREATE TABLE gis.neighborhoods (
-                    id VARCHAR(100) PRIMARY KEY,
-                    name VARCHAR(255) NOT NULL,
-                    city VARCHAR(100) NOT NULL,
-                    province VARCHAR(100),
-                    nis_code VARCHAR(7) NOT NULL,
-                    statbel_municipality_nis VARCHAR(5),
-                    sector_count INTEGER,
-                    area_km2 DECIMAL(10, 4),
-                    centroid GEOMETRY(Point, 4326),
-                    boundary GEOMETRY(MultiPolygon, 4326),
-                    created_at TIMESTAMP DEFAULT NOW(),
-                    updated_at TIMESTAMP DEFAULT NOW()
-                )
-                """, conn, transaction);
-            await createCmd.ExecuteNonQueryAsync(cancellationToken);
+            // Clear the tables but keep them: dropping them would take the materialized views with them.
+            // Statistics reference neighborhoods, so they go too and need a new import-statbel.
+            await using var truncateCmd = new NpgsqlCommand(
+                "TRUNCATE gis.neighborhood_statistics, gis.statistical_sectors, gis.neighborhoods RESTART IDENTITY",
+                conn, transaction);
+            await truncateCmd.ExecuteNonQueryAsync(cancellationToken);
 
             // Upload slug mapping to a temp table for JOIN
             await using var createSlugCmd = new NpgsqlCommand("""
@@ -302,15 +287,6 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
             insertCmd.CommandTimeout = 300;
             var inserted = await insertCmd.ExecuteNonQueryAsync(cancellationToken);
 
-            // Create indexes
-            await using var indexCmd = new NpgsqlCommand("""
-                CREATE INDEX idx_neighborhoods_centroid ON gis.neighborhoods USING GIST (centroid);
-                CREATE INDEX idx_neighborhoods_boundary ON gis.neighborhoods USING GIST (boundary);
-                CREATE INDEX idx_neighborhoods_city ON gis.neighborhoods (city);
-                CREATE INDEX idx_neighborhoods_nis_code ON gis.neighborhoods (nis_code);
-                """, conn, transaction);
-            await indexCmd.ExecuteNonQueryAsync(cancellationToken);
-
             await transaction.CommitAsync(cancellationToken);
 
             _logger.LogInformation("Created {Count} neighborhoods", inserted);
@@ -359,12 +335,6 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
                 mergerCount += affected;
             }
 
-            // Create index on the mapping column
-            await using var indexCmd = new NpgsqlCommand(
-                "CREATE INDEX IF NOT EXISTS idx_neighborhoods_statbel_municipality ON gis.neighborhoods(statbel_municipality_nis)",
-                conn, transaction);
-            await indexCmd.ExecuteNonQueryAsync(cancellationToken);
-
             await transaction.CommitAsync(cancellationToken);
 
             _logger.LogInformation(
@@ -379,7 +349,7 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
         }
     }
 
-    public async Task<int> CreateAndPopulateStatisticalSectorsAsync(
+    public async Task<int> PopulateStatisticalSectorsAsync(
         Dictionary<string, string> slugMap,
         CancellationToken cancellationToken)
     {
@@ -388,26 +358,6 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
 
         try
         {
-            // Create statistical_sectors table
-            await using var createCmd = new NpgsqlCommand("""
-                CREATE TABLE IF NOT EXISTS gis.statistical_sectors (
-                    id VARCHAR(100) PRIMARY KEY,
-                    name VARCHAR(255) NOT NULL,
-                    city VARCHAR(100) NOT NULL,
-                    province VARCHAR(100),
-                    nis_code VARCHAR(20),
-                    neighborhood_id VARCHAR(100),
-                    area_km2 DECIMAL(10, 4),
-                    centroid GEOMETRY(Point, 4326),
-                    boundary GEOMETRY(MultiPolygon, 4326),
-                    created_at TIMESTAMP DEFAULT NOW(),
-                    updated_at TIMESTAMP DEFAULT NOW(),
-                    CONSTRAINT fk_statistical_sectors_neighborhood
-                        FOREIGN KEY (neighborhood_id) REFERENCES gis.neighborhoods(id)
-                )
-                """, conn, transaction);
-            await createCmd.ExecuteNonQueryAsync(cancellationToken);
-
             // Upload sector slug mapping to temp table
             await using var createSlugCmd = new NpgsqlCommand("""
                 CREATE TEMP TABLE sector_slug_mapping (
@@ -451,15 +401,6 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
             insertCmd.CommandTimeout = 300;
             var inserted = await insertCmd.ExecuteNonQueryAsync(cancellationToken);
 
-            // Create indexes
-            await using var indexCmd = new NpgsqlCommand("""
-                CREATE INDEX idx_statistical_sectors_centroid ON gis.statistical_sectors USING GIST (centroid);
-                CREATE INDEX idx_statistical_sectors_boundary ON gis.statistical_sectors USING GIST (boundary);
-                CREATE INDEX idx_statistical_sectors_city ON gis.statistical_sectors (city);
-                CREATE INDEX idx_statistical_sectors_neighborhood ON gis.statistical_sectors (neighborhood_id);
-                """, conn, transaction);
-            await indexCmd.ExecuteNonQueryAsync(cancellationToken);
-
             await transaction.CommitAsync(cancellationToken);
 
             _logger.LogInformation("Created {Count} statistical sectors", inserted);
@@ -473,37 +414,64 @@ public class BoundaryStagingRepository : IBoundaryStagingRepository
         }
     }
 
-    public async Task CreateNeighborhoodStatisticsTableAsync(CancellationToken cancellationToken)
+    public async Task<int> PopulateSectorPostalCodesAsync(
+        IReadOnlyCollection<SectorPostalCode> postalCodes,
+        CancellationToken cancellationToken)
     {
         await using var conn = await _dataSource.OpenConnectionAsync(cancellationToken);
 
-        await using var cmd = new NpgsqlCommand("""
-            CREATE TABLE IF NOT EXISTS gis.neighborhood_statistics (
-                id SERIAL PRIMARY KEY,
-                neighborhood_id VARCHAR(100) REFERENCES gis.neighborhoods(id),
-                year INTEGER NOT NULL,
-                median_house_price INTEGER,
-                price_per_sqm INTEGER,
-                available_homes INTEGER,
-                population INTEGER,
-                population_density DECIMAL(10, 2),
-                avg_age DECIMAL(4, 1),
-                median_income INTEGER,
-                green_space_pct DECIMAL(5, 2),
-                created_at TIMESTAMP DEFAULT NOW(),
-                updated_at TIMESTAMP DEFAULT NOW(),
-                UNIQUE(neighborhood_id, year)
-            )
-            """, conn);
-        await cmd.ExecuteNonQueryAsync(cancellationToken);
+        // Rolls back on dispose when anything below fails
+        await using var transaction = await conn.BeginTransactionAsync(cancellationToken);
 
-        await using var indexCmd = new NpgsqlCommand("""
-            CREATE INDEX IF NOT EXISTS idx_stats_neighborhood ON gis.neighborhood_statistics (neighborhood_id);
-            CREATE INDEX IF NOT EXISTS idx_stats_year ON gis.neighborhood_statistics (year);
-            """, conn);
-        await indexCmd.ExecuteNonQueryAsync(cancellationToken);
+        await using var truncateCmd = new NpgsqlCommand("TRUNCATE gis.sector_postal_codes", conn, transaction);
+        await truncateCmd.ExecuteNonQueryAsync(cancellationToken);
 
-        _logger.LogInformation("Ensured neighborhood_statistics table exists");
+        {
+            await using var writer = await conn.BeginBinaryImportAsync(
+                "COPY gis.sector_postal_codes (nis_code, postal_code, source) FROM STDIN (FORMAT BINARY)",
+                cancellationToken);
+
+            foreach (var row in postalCodes)
+            {
+                await writer.StartRowAsync(cancellationToken);
+                await writer.WriteAsync(row.NisCode, NpgsqlDbType.Varchar, cancellationToken);
+                await writer.WriteAsync(row.PostalCode, NpgsqlDbType.Varchar, cancellationToken);
+                await writer.WriteAsync(row.Source.ToString(), NpgsqlDbType.Varchar, cancellationToken);
+            }
+
+            await writer.CompleteAsync(cancellationToken);
+        }
+
+        // Only sectors with a single postal code can lend it: with several, picking one would be a guess.
+        await using var nearestCmd = new NpgsqlCommand("""
+            INSERT INTO gis.sector_postal_codes (nis_code, postal_code, source)
+            SELECT s.nis_code, nearest.postal_code, @source
+            FROM gis.statistical_sectors s
+            CROSS JOIN LATERAL (
+                SELECT pc.postal_code
+                FROM gis.statistical_sectors s2
+                JOIN (
+                    SELECT nis_code, MIN(postal_code) AS postal_code
+                    FROM gis.sector_postal_codes
+                    GROUP BY nis_code
+                    HAVING COUNT(*) = 1
+                ) pc ON pc.nis_code = s2.nis_code
+                WHERE s2.city = s.city
+                ORDER BY ST_Distance(s.boundary, s2.boundary), ST_DistanceSphere(s.centroid, s2.centroid), s2.nis_code
+                LIMIT 1
+            ) nearest
+            WHERE NOT EXISTS (SELECT 1 FROM gis.sector_postal_codes pc WHERE pc.nis_code = s.nis_code)
+            """, conn, transaction);
+        nearestCmd.Parameters.AddWithValue("source", nameof(PostalCodeSource.NearestSector));
+        nearestCmd.CommandTimeout = 300;
+        var fromNearest = await nearestCmd.ExecuteNonQueryAsync(cancellationToken);
+
+        await transaction.CommitAsync(cancellationToken);
+
+        _logger.LogInformation(
+            "Loaded {Count} sector postal codes, {Nearest} sectors got theirs from the nearest sector",
+            postalCodes.Count, fromNearest);
+        return fromNearest;
     }
 
     public async Task DropStagingTableAsync(CancellationToken cancellationToken)

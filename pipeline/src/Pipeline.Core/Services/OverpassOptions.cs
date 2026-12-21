@@ -26,4 +26,14 @@ public class OverpassOptions
     /// Delay between requests in milliseconds (rate limiting).
     /// </summary>
     public int DelayBetweenRequestsMs { get; set; } = 15000;
+
+    /// <summary>
+    /// Client name sent with every request. Overpass answers 406 when it is missing.
+    /// </summary>
+    public string UserAgent { get; set; } = "poi-import/1.0";
+
+    /// <summary>
+    /// Wait before the first retry in milliseconds. Doubles with every further retry.
+    /// </summary>
+    public int RetryBaseDelayMs { get; set; } = 5000;
 }

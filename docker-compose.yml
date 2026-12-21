@@ -1,0 +1,65 @@
+# Local development database for buurtkompas, and the .NET pipeline that fills it.
+#
+#   docker compose up -d --wait         start the database
+#   docker compose run --rm rebuild     build it up from nothing: migrations and all imports
+#   docker compose run --rm dotnet      shell for other dotnet commands
+#
+# The pipeline runs in a container because Smart App Control on Windows blocks
+# locally built, unsigned DLLs. Credentials match pipeline/src/*/appsettings*.json.
+# Local use only, so the port is bound to 127.0.0.1.
+name: buurtkompas
+
+services:
+  db:
+    image: postgis/postgis:18-3.6
+    container_name: buurtkompas-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: buurtkompas_dev
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: admin
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      # PostgreSQL 18 images keep data in /var/lib/postgresql/18/docker, so mount the
+      # parent directory. Mounting .../data (the pre-18 path) does not persist anything.
+      - buurtkompas-pgdata:/var/lib/postgresql
+    healthcheck:
+      # Over TCP: the temporary server used during first-time init only listens on the socket.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d buurtkompas_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  dotnet: &dotnet
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    profiles: [tools]  # only starts when asked for by name
+    depends_on:
+      db:
+        condition: service_healthy
+    # Shares the database's network, so "localhost:5432" in appsettings.json also works here.
+    network_mode: "service:db"
+    working_dir: /repo
+    command: bash
+    environment:
+      # Keeps Linux build output out of the bin/ and obj/ folders that Windows uses.
+      UseArtifactsOutput: "true"
+      ArtifactsPath: /artifacts
+      DOTNET_NOLOGO: "1"
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+    volumes:
+      - ./pipeline:/repo
+      - ./downloads:/downloads
+      - nuget:/root/.nuget
+      - artifacts:/artifacts
+
+  rebuild:
+    <<: *dotnet
+    entrypoint: ["bash", "/repo/rebuild-database.sh"]
+    command: []
+
+volumes:
+  buurtkompas-pgdata:
+    name: buurtkompas-pgdata
+  nuget:
+  artifacts:

@@ -13,7 +13,7 @@ public static class ImportStatbelCommand
     {
         var yearOption = new Option<int?>("--year")
         {
-            Description = "Target year (auto-detects latest if not specified)"
+            Description = "Target year for all datasets (latest of each dataset if not specified)"
         };
 
         var datasetOption = new Option<string?>("--dataset")
@@ -88,13 +88,13 @@ public static class ImportStatbelCommand
             // Summary
             Console.WriteLine();
             Console.WriteLine("=" + new string('=', 59));
-            Console.WriteLine($"Summary for year {result.Year}:");
+            Console.WriteLine("Summary:");
             Console.WriteLine("=" + new string('=', 59));
 
             if (result.PopulationResult != null)
             {
                 Console.WriteLine();
-                Console.WriteLine("Population:");
+                Console.WriteLine($"Population {result.PopulationYear}:");
                 Console.WriteLine($"  Rows processed:       {result.PopulationResult.RowsProcessed,8:N0}");
                 Console.WriteLine($"  Neighborhoods updated:{result.PopulationResult.NeighborhoodsUpdated,8:N0}");
                 if (result.PopulationResult.NeighborhoodsSkipped > 0)
@@ -106,7 +106,7 @@ public static class ImportStatbelCommand
             if (result.HousePriceResult != null)
             {
                 Console.WriteLine();
-                Console.WriteLine("House Prices:");
+                Console.WriteLine($"House Prices {result.HousePriceYear}:");
                 Console.WriteLine($"  Municipalities processed: {result.HousePriceResult.RowsProcessed,5:N0}");
                 Console.WriteLine($"  Neighborhoods updated:    {result.HousePriceResult.NeighborhoodsUpdated,5:N0}");
                 if (result.HousePriceResult.NeighborhoodsSkipped > 0)

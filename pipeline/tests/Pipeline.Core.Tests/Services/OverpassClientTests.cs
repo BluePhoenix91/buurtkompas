@@ -248,6 +248,23 @@ public class OverpassClientTests
         results.Should().ContainKey("green");
     }
 
+    [Theory]
+    [InlineData(HttpStatusCode.TooManyRequests)]
+    [InlineData(HttpStatusCode.BadGateway)]
+    [InlineData(HttpStatusCode.ServiceUnavailable)]
+    [InlineData(HttpStatusCode.GatewayTimeout)]
+    public async Task FetchDomainAsync_RetriesWhenServerIsBusy_AndSendsClientName(HttpStatusCode busy)
+    {
+        var handler = new BusyThenOkHandler(busy, busyResponses: 2);
+        var options = Options.Create(new OverpassOptions { DelayBetweenRequestsMs = 0, RetryBaseDelayMs = 0 });
+        var client = new OverpassClient(new HttpClient(handler), options, _logger);
+
+        var result = await client.FetchDomainAsync("pets");
+
+        result.Should().BeEmpty();
+        handler.UserAgents.Should().HaveCount(3).And.OnlyContain(ua => ua == "poi-import/1.0");
+    }
+
     [Fact]
     public async Task FetchDomainsAsync_FetchesOnlySpecifiedDomains()
     {
@@ -290,6 +307,19 @@ public class OverpassClientTests
                 Content = new StringContent(_responseJson, Encoding.UTF8, "application/json")
             };
             return Task.FromResult(response);
+        }
+    }
+
+    private class BusyThenOkHandler(HttpStatusCode busy, int busyResponses) : HttpMessageHandler
+    {
+        public List<string> UserAgents { get; } = [];
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            UserAgents.Add(request.Headers.UserAgent.ToString());
+            return Task.FromResult(UserAgents.Count <= busyResponses
+                ? new HttpResponseMessage(busy)
+                : new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("""{"elements":[]}""") });
         }
     }
 }

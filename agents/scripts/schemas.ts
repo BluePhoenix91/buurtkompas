@@ -27,12 +27,12 @@ const coordinatesSchema = z.object({
 // No prose, no icons, no presentation logic — pure data.
 
 const researcherPOISchema = z.object({
-  name: z.string().describe("Name of the POI from OSM"),
-  street: z.string().describe("Street name"),
-  streetNumber: z.string().describe("House number"),
+  name: z.string().nullable().describe("Name of the POI from OSM, null if OSM has none"),
+  street: z.string().nullable().describe("Street name, null if OSM has none"),
+  streetNumber: z.string().nullable().describe("House number, null if OSM has none"),
   bus: z.string().optional().describe("Bus/unit number if applicable"),
-  municipality: z.string().describe("Municipality name"),
-  postalCode: z.string().describe("Belgian postal code"),
+  municipality: z.string().nullable().describe("Municipality name"),
+  postalCode: z.string().nullable().describe("Belgian postal code, null if OSM has none"),
   coordinates: coordinatesSchema,
   distanceMeters: z.number().describe("Distance from neighborhood center in meters"),
   walkingTimeMinutes: z.number().describe("Estimated walking time in minutes"),
@@ -40,7 +40,7 @@ const researcherPOISchema = z.object({
 });
 
 const researcherDogParkSchema = z.object({
-  name: z.string().describe("Name of the dog park or green space"),
+  name: z.string().nullable().describe("Name of the dog park or green space, null if OSM has none"),
   coordinates: coordinatesSchema,
   distanceMeters: z.number().describe("Distance from neighborhood center in meters"),
   walkingTimeMinutes: z.number().describe("Estimated walking time in minutes"),
@@ -59,7 +59,7 @@ const researcherStatisticsSchema = z.object({
   inhabitants: z.number().describe("Number of inhabitants"),
   medianHousePrice: z.number().nullable().describe("Median house price in euros, null if unavailable"),
   pricePerSqm: z.number().nullable().describe("Price per square meter in euros, null if unavailable"),
-  availableHomes: z.number().describe("Number of homes currently for sale"),
+  availableHomes: z.number().nullable().describe("Number of homes currently for sale, null if unavailable"),
   populationDensity: z.number().nullable().describe("Population per km2"),
   source: z.string().describe("Data source reference, e.g., 'Statbel 2024-Q3'"),
 });
@@ -84,7 +84,7 @@ export const researcherOutputSchema = z.object({
   neighborhoodId: z.string().describe("Unique neighborhood identifier/slug"),
   neighborhoodName: z.string().describe("Official neighborhood name"),
   city: z.string().describe("City the neighborhood belongs to"),
-  postalCode: z.string().describe("Primary postal code"),
+  postalCode: z.string().nullable().describe("Primary postal code, null if unavailable"),
 
   // Geographic data
   centerCoordinates: coordinatesSchema.describe("Geographic center of the neighborhood"),
@@ -100,7 +100,7 @@ export const researcherOutputSchema = z.object({
   petStores: z.array(researcherPOISchema).describe("Pet stores within/near neighborhood"),
   dogParks: z.array(researcherDogParkSchema).describe("Dog parks and suitable green spaces"),
   parks: z.array(z.object({
-    name: z.string(),
+    name: z.string().nullable(),
     coordinates: coordinatesSchema,
     distanceMeters: z.number(),
     areaHectares: z.number().optional(),

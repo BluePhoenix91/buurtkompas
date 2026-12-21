@@ -17,6 +17,9 @@ public class MunicipalityMergerMappingTests
     [InlineData("23032A0", "23106")] // Herne → Pajottegem
     [InlineData("71022A0", "71072")] // Hasselt → Hasselt (absorbed Kortessem)
     [InlineData("73040A0", "71072")] // Kortessem → Hasselt
+    [InlineData("44001A0", "44084")] // Aalter → Aalter (2019, absorbed Knesselare)
+    [InlineData("44080A0", "44085")] // Zomergem → Lievegem (2019)
+    [InlineData("71047A0", "72042")] // Opglabbeek → Oudsbergen (2019)
     public void GetStatbelMunicipalityNis_MergedMunicipality_ReturnsNewCode(
         string nisCode, string expectedMunicipalityNis)
     {
@@ -40,8 +43,8 @@ public class MunicipalityMergerMappingTests
     {
         var groups = MunicipalityMergerMapping.GetMergerGroups();
 
-        // 13 distinct new NIS codes
-        groups.Should().HaveCount(13);
+        // 13 distinct new NIS codes from 2025, 7 from 2019
+        groups.Should().HaveCount(20);
 
         // Pajottegem should have 3 old codes
         groups["23106"].Should().HaveCount(3);

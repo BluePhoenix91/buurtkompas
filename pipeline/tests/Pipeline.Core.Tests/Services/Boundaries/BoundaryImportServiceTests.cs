@@ -1,6 +1,7 @@
 using FluentAssertions;
 using Microsoft.Extensions.Logging;
 using NSubstitute;
+using Pipeline.Core.Entities.Gis;
 using Pipeline.Core.Services.Boundaries;
 using Xunit;
 
@@ -80,15 +81,16 @@ public class BoundaryImportServiceTests
             Arg.Any<List<SectorFeature>>(), Arg.Any<CancellationToken>());
         await _repository.Received(1).GetNeighborhoodMetadataAsync(Arg.Any<CancellationToken>());
         _slugGenerator.Received(1).GenerateNeighborhoodSlugs(Arg.Any<IEnumerable<NeighborhoodMetadata>>());
-        await _repository.Received(1).CreateAndPopulateNeighborhoodsAsync(
+        await _repository.Received(1).PopulateNeighborhoodsAsync(
             Arg.Any<Dictionary<string, string>>(), Arg.Any<CancellationToken>());
         await _repository.Received(1).ApplyMunicipalityMappingAsync(Arg.Any<CancellationToken>());
         await _repository.Received(1).GetSectorMetadataAsync(Arg.Any<CancellationToken>());
         _slugGenerator.Received(1).GenerateSectorSlugs(
             Arg.Any<IEnumerable<(string, string, string)>>());
-        await _repository.Received(1).CreateAndPopulateStatisticalSectorsAsync(
+        await _repository.Received(1).PopulateStatisticalSectorsAsync(
             Arg.Any<Dictionary<string, string>>(), Arg.Any<CancellationToken>());
-        await _repository.Received(1).CreateNeighborhoodStatisticsTableAsync(Arg.Any<CancellationToken>());
+        await _repository.Received(1).PopulateSectorPostalCodesAsync(
+            Arg.Is<IReadOnlyCollection<SectorPostalCode>>(codes => codes.Count > 0), Arg.Any<CancellationToken>());
         await _repository.Received(1).DropStagingTableAsync(Arg.Any<CancellationToken>());
     }
 
@@ -171,10 +173,10 @@ public class BoundaryImportServiceTests
     {
         // Arrange
         SetupSuccessfulImport();
-        _repository.CreateAndPopulateNeighborhoodsAsync(
+        _repository.PopulateNeighborhoodsAsync(
                 Arg.Any<Dictionary<string, string>>(), Arg.Any<CancellationToken>())
             .Returns(2800);
-        _repository.CreateAndPopulateStatisticalSectorsAsync(
+        _repository.PopulateStatisticalSectorsAsync(
                 Arg.Any<Dictionary<string, string>>(), Arg.Any<CancellationToken>())
             .Returns(9900);
 
@@ -215,7 +217,7 @@ public class BoundaryImportServiceTests
         _slugGenerator.GenerateNeighborhoodSlugs(Arg.Any<IEnumerable<NeighborhoodMetadata>>())
             .Returns(new Dictionary<string, string> { ["44021A0"] = "gent-binnenstad" });
 
-        _repository.CreateAndPopulateNeighborhoodsAsync(
+        _repository.PopulateNeighborhoodsAsync(
                 Arg.Any<Dictionary<string, string>>(), Arg.Any<CancellationToken>())
             .Returns(1);
 
@@ -233,7 +235,7 @@ public class BoundaryImportServiceTests
                 ["44021A002"] = "gent-centrum",
             });
 
-        _repository.CreateAndPopulateStatisticalSectorsAsync(
+        _repository.PopulateStatisticalSectorsAsync(
                 Arg.Any<Dictionary<string, string>>(), Arg.Any<CancellationToken>())
             .Returns(2);
     }

@@ -8,17 +8,15 @@
 - **Report what the database says.** Do not interpret, embellish, or editorialize the data.
 
 ### 2. Query Behavior
-- **Use helper functions when available.** They are optimized and tested.
-- **Fall back to raw SQL only for edge cases** not covered by helpers.
+- **Use the queries from the prompt and `query-examples.md`.** They are tested against the current database.
 - **Limit result sets.** Never return more than 20 items per category.
 - **Order by distance.** Always sort POIs from nearest to farthest.
 
 ### 3. Handling Missing Data
 
 #### When no POIs found inside neighborhood:
-1. First, try the `get_nearest_pois_to_neighborhood` function
-2. If still empty, expand search using raw SQL with larger radius
-3. Maximum radius caps:
+1. Run the second query of Step 3, which searches within a radius around the centroid
+2. Maximum radius caps:
    - `vet`: 5km (people will drive for a vet)
    - `pet_store`: 3km
    - `dog_park`: 2km (needs to be walkable)
@@ -30,7 +28,8 @@
    - `train_station`: 5km
 
 #### When statistics unavailable:
-- Output `null` for nullable fields (medianHousePrice, pricePerSqm, populationDensity)
+- Output `null` for nullable fields (medianHousePrice, pricePerSqm, availableHomes, populationDensity)
+- Never output 0 for something that is unknown
 - Note the gap in dataSources coverage field
 
 ### 4. Output Requirements

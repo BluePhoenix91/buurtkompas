@@ -1,4 +1,5 @@
 using System.Data;
+using System.Globalization;
 using ExcelDataReader;
 using Microsoft.Extensions.Logging;
 
@@ -10,264 +11,129 @@ namespace Pipeline.Core.Services.Statbel;
 public interface IHousePriceDataParser
 {
     /// <summary>
-    /// Parse house price data from Excel file.
+    /// Parse the median price of all houses (2, 3, 4 or more facades, no apartments) per municipality.
+    /// Municipalities without a published median are left out.
     /// </summary>
-    (List<MunicipalityHousePrice> Prices, int DetectedYear) Parse(string filePath, int? year = null);
+    /// <param name="filePath">Path to Statbel's yearly file, NL_immo_statbel_jaar.xlsx</param>
+    /// <param name="year">Target year (latest in the file if null)</param>
+    /// <returns>The prices and the year they are for</returns>
+    /// <exception cref="InvalidOperationException">The file has another layout, or does not contain the year.</exception>
+    (List<MunicipalityHousePrice> Prices, int Year) Parse(string filePath, int? year = null);
 }
 
 /// <summary>
-/// Parses Statbel house price data from Excel files.
-/// Filters to municipality level and regular houses only.
+/// Parses Statbel's yearly house price file. Layout of the sheet "Per gemeente":
+/// a row with house types, below it a row with column names, below that one row per municipality per year.
 /// </summary>
 public class HousePriceDataParser(ILogger<HousePriceDataParser> logger) : IHousePriceDataParser
 {
+    private const string SheetName = "Per gemeente";
+    private const string HouseType = "Alle huizen";
+    private const string YearlyPeriod = "Y";
+
     // Required for ExcelDataReader to work on non-Windows platforms
     static HousePriceDataParser()
     {
         System.Text.Encoding.RegisterProvider(System.Text.CodePagesEncodingProvider.Instance);
     }
 
-    /// <summary>
-    /// Parse house price data from Excel file.
-    /// </summary>
-    /// <param name="filePath">Path to vastgoed_2010_9999.xlsx</param>
-    /// <param name="year">Target year (uses latest sheet if null)</param>
-    /// <returns>List of municipality house prices and the detected year</returns>
-    public (List<MunicipalityHousePrice> Prices, int DetectedYear) Parse(string filePath, int? year = null)
+    public (List<MunicipalityHousePrice> Prices, int Year) Parse(string filePath, int? year = null)
     {
         logger.LogInformation("Parsing house price data from {FilePath}", filePath);
 
         using var stream = File.Open(filePath, FileMode.Open, FileAccess.Read);
         using var reader = ExcelReaderFactory.CreateReader(stream);
+        var sheets = reader.AsDataSet().Tables.Cast<DataTable>().ToList();
 
-        var dataSet = reader.AsDataSet(new ExcelDataSetConfiguration
-        {
-            ConfigureDataTable = _ => new ExcelDataTableConfiguration
-            {
-                UseHeaderRow = true
-            }
-        });
+        var sheet = sheets.FirstOrDefault(t => t.TableName.Equals(SheetName, StringComparison.OrdinalIgnoreCase))
+            ?? throw new InvalidOperationException(
+                $"Could not find sheet '{SheetName}'. Available sheets: {string.Join(", ", sheets.Select(t => t.TableName))}");
 
-        // Find target sheet
-        var sheetNames = dataSet.Tables.Cast<DataTable>().Select(t => t.TableName).ToList();
-        logger.LogDebug("Available sheets: {Sheets}", string.Join(", ", sheetNames));
+        var columns = FindColumns(sheet);
 
-        var targetSheet = FindTargetSheet(dataSet, year);
-        if (targetSheet == null)
-        {
+        // Yearly rows only: the quarterly file has the same layout, but quarterly medians are not a yearly median.
+        var rows = sheet.Rows.Cast<DataRow>()
+            .Skip(columns.HeaderRow + 1)
+            .Where(row => Text(row[columns.Period]) == YearlyPeriod)
+            .Select(row => (
+                Nis: Text(row[columns.Nis]).PadLeft(5, '0'),
+                Year: int.Parse(Text(row[columns.Year]), CultureInfo.InvariantCulture),
+                Median: Text(row[columns.Median])))
+            .ToList();
+
+        if (rows.Count == 0)
+            throw new InvalidOperationException($"Could not find yearly rows (period '{YearlyPeriod}') in {Path.GetFileName(filePath)}");
+
+        var targetYear = year ?? rows.Max(r => r.Year);
+        var rowsForYear = rows.Where(r => r.Year == targetYear).ToList();
+
+        if (rowsForYear.Count == 0)
             throw new InvalidOperationException(
-                $"Could not find sheet for year {year}. Available sheets: {string.Join(", ", sheetNames)}");
-        }
+                $"Could not find house prices for {targetYear}. The file covers {rows.Min(r => r.Year)} to {rows.Max(r => r.Year)}.");
 
-        var detectedYear = int.Parse(targetSheet.TableName);
-        logger.LogInformation("Using sheet: {SheetName}", targetSheet.TableName);
-
-        // Find column indices dynamically
-        var columns = FindColumns(targetSheet);
-
-        // Parse and filter data
-        var prices = new List<MunicipalityHousePrice>();
-        var rowsProcessed = 0;
-        var rowsFiltered = 0;
-
-        foreach (DataRow row in targetSheet.Rows)
-        {
-            rowsProcessed++;
-
-            // Get NIS code
-            var nisCode = row[columns.NisCodeIndex]?.ToString()?.Trim();
-            if (string.IsNullOrWhiteSpace(nisCode))
-                continue;
-
-            // Normalize to 5 chars (pad with leading zeros if needed)
-            nisCode = nisCode.PadLeft(5, '0');
-
-            // Filter by geographic level (municipality = level 5 or NIS code length = 5)
-            if (columns.LevelIndex >= 0)
-            {
-                var levelStr = row[columns.LevelIndex]?.ToString();
-                if (!IsValidLevel(levelStr))
-                {
-                    rowsFiltered++;
-                    continue;
-                }
-            }
-            else if (nisCode.Length != 5)
-            {
-                rowsFiltered++;
-                continue;
-            }
-
-            // Filter by property type (regular houses, exclude apartments)
-            if (columns.TypeIndex >= 0)
-            {
-                var propertyType = row[columns.TypeIndex]?.ToString()?.ToLowerInvariant() ?? "";
-                if (!IsRegularHouse(propertyType))
-                {
-                    rowsFiltered++;
-                    continue;
-                }
-            }
-
-            // Get median price (Q50)
-            var priceStr = row[columns.Q50Index]?.ToString();
-            if (!TryParsePrice(priceStr, out var medianPrice))
-                continue;
-
-            prices.Add(new MunicipalityHousePrice(nisCode, medianPrice));
-        }
-
-        // Deduplicate (take first per municipality, shouldn't happen but be safe)
-        var dedupedPrices = prices
-            .GroupBy(p => p.MunicipalityNis)
-            .Select(g => g.First())
+        // An empty median means Statbel did not publish one, because there were too few sales.
+        var prices = rowsForYear
+            .Where(r => r.Median.Length > 0)
+            .Select(r => new MunicipalityHousePrice(r.Nis, ParsePrice(r.Median, r.Nis)))
             .ToList();
 
         logger.LogInformation(
-            "Parsed {RowCount} rows, filtered {FilteredCount}, result: {MunicipalityCount} municipalities",
-            rowsProcessed, rowsFiltered, dedupedPrices.Count);
+            "Parsed {Year}: {PriceCount} municipalities with a median, {EmptyCount} without",
+            targetYear, prices.Count, rowsForYear.Count - prices.Count);
 
-        if (dedupedPrices.Count > 0)
-        {
-            var minPrice = dedupedPrices.Min(p => p.MedianHousePrice);
-            var maxPrice = dedupedPrices.Max(p => p.MedianHousePrice);
-            logger.LogInformation("Price range: {MinPrice:N0} - {MaxPrice:N0} EUR", minPrice, maxPrice);
-        }
-
-        return (dedupedPrices, detectedYear);
+        return (prices, targetYear);
     }
 
-    /// <summary>
-    /// Detect the latest year available in the Excel file.
-    /// </summary>
-    public int DetectLatestYear(string filePath)
+    private record ColumnIndices(int HeaderRow, int Nis, int Year, int Period, int Median);
+
+    private static ColumnIndices FindColumns(DataTable sheet)
     {
-        using var stream = File.Open(filePath, FileMode.Open, FileAccess.Read);
-        using var reader = ExcelReaderFactory.CreateReader(stream);
+        var headerRow = Enumerable.Range(0, sheet.Rows.Count)
+            .FirstOrDefault(r => Enumerable.Range(0, sheet.Columns.Count).Any(c => IsHeader(sheet, r, c, "refnis")), -1);
 
-        var dataSet = reader.AsDataSet();
+        if (headerRow < 1)
+            throw new InvalidOperationException($"Could not find the header row with 'refnis' in sheet '{sheet.TableName}'");
 
-        var numericSheets = dataSet.Tables.Cast<DataTable>()
-            .Where(t => int.TryParse(t.TableName, out _))
-            .Select(t => int.Parse(t.TableName))
-            .OrderByDescending(y => y)
-            .ToList();
+        // The house type is written once, above the first column of its group.
+        var typeRow = sheet.Rows[headerRow - 1];
+        var groupStarts = Enumerable.Range(0, sheet.Columns.Count).Where(c => Text(typeRow[c]).Length > 0).ToList();
+        var groupStart = groupStarts.FirstOrDefault(
+            c => Text(typeRow[c]).StartsWith(HouseType, StringComparison.OrdinalIgnoreCase), -1);
 
-        if (numericSheets.Count == 0)
-            throw new InvalidOperationException("No year sheets found in Excel file");
-
-        return numericSheets.First();
-    }
-
-    private DataTable? FindTargetSheet(DataSet dataSet, int? year)
-    {
-        if (year.HasValue)
-        {
-            var exactMatch = dataSet.Tables.Cast<DataTable>()
-                .FirstOrDefault(t => t.TableName == year.Value.ToString());
-
-            if (exactMatch != null)
-                return exactMatch;
-        }
-
-        // Find latest numeric sheet
-        return dataSet.Tables.Cast<DataTable>()
-            .Where(t => int.TryParse(t.TableName, out _))
-            .OrderByDescending(t => int.Parse(t.TableName))
-            .FirstOrDefault();
-    }
-
-    private record ColumnIndices(int NisCodeIndex, int TypeIndex, int Q50Index, int LevelIndex);
-
-    private ColumnIndices FindColumns(DataTable table)
-    {
-        var columnNames = table.Columns.Cast<DataColumn>()
-            .Select((c, i) => (Name: c.ColumnName.ToUpperInvariant(), Index: i))
-            .ToList();
-
-        // Find NIS code column
-        var nisCodeIndex = columnNames
-            .FirstOrDefault(c => c.Name.Contains("REFNIS") || c.Name.Contains("NIS")).Index;
-
-        // Find property type column
-        var typeIndex = columnNames
-            .FirstOrDefault(c => c.Name.Contains("TYPE")).Index;
-
-        // Find Q50/median column
-        var q50Index = columnNames
-            .FirstOrDefault(c => c.Name.Contains("Q50") || c.Name.Contains("P_50") || c.Name.Contains("MEDIAN")).Index;
-
-        // Find geographic level column
-        var levelIndex = columnNames
-            .FirstOrDefault(c => c.Name.Contains("LEVEL") || c.Name.Contains("NIVEAU")).Index;
-
-        if (nisCodeIndex < 0 || q50Index < 0)
-        {
+        if (groupStart < 0)
             throw new InvalidOperationException(
-                $"Could not find required columns. Available: {string.Join(", ", table.Columns.Cast<DataColumn>().Select(c => c.ColumnName))}");
-        }
+                $"Could not find house type '{HouseType}'. Available: {string.Join("; ", groupStarts.Select(c => Text(typeRow[c])))}");
 
-        logger.LogDebug(
-            "Column indices: NIS={NisIndex}, Type={TypeIndex}, Q50={Q50Index}, Level={LevelIndex}",
-            nisCodeIndex, typeIndex, q50Index, levelIndex);
+        var groupEnd = groupStarts.FirstOrDefault(c => c > groupStart, sheet.Columns.Count);
 
-        return new ColumnIndices(nisCodeIndex, typeIndex, q50Index, levelIndex);
+        return new ColumnIndices(
+            headerRow,
+            Nis: FindColumn(sheet, headerRow, 0, groupStart, "refnis"),
+            Year: FindColumn(sheet, headerRow, 0, groupStart, "jaar"),
+            Period: FindColumn(sheet, headerRow, 0, groupStart, "periode"),
+            Median: FindColumn(sheet, headerRow, groupStart, groupEnd, "mediaan"));
     }
 
-    private static bool IsValidLevel(string? levelStr)
+    private static int FindColumn(DataTable sheet, int headerRow, int from, int to, string name)
     {
-        if (string.IsNullOrWhiteSpace(levelStr))
-            return false;
+        var index = Enumerable.Range(from, to - from).FirstOrDefault(c => IsHeader(sheet, headerRow, c, name), -1);
 
-        // Municipality level is typically 5 or "5" or "Gemeente"
-        if (levelStr == "5" || levelStr.Equals("gemeente", StringComparison.OrdinalIgnoreCase))
-            return true;
-
-        if (int.TryParse(levelStr, out var level))
-            return level == 5;
-
-        return false;
+        return index >= 0
+            ? index
+            : throw new InvalidOperationException($"Could not find column '{name}' in sheet '{sheet.TableName}'");
     }
 
-    private static bool IsRegularHouse(string propertyType)
+    private static bool IsHeader(DataTable sheet, int row, int column, string name) =>
+        Text(sheet.Rows[row][column]).StartsWith(name, StringComparison.OrdinalIgnoreCase);
+
+    private static string Text(object? cell) =>
+        Convert.ToString(cell, CultureInfo.InvariantCulture)?.Trim() ?? "";
+
+    private static int ParsePrice(string text, string nis)
     {
-        // Include: maison, huis, woning, house
-        // Exclude: appartement, apartment, flat
-        var isHouse = propertyType.Contains("maison") ||
-                      propertyType.Contains("huis") ||
-                      propertyType.Contains("woning") ||
-                      propertyType.Contains("house");
+        if (!decimal.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var price) || price <= 0)
+            throw new InvalidOperationException($"Could not find a valid price for municipality {nis}: '{text}'");
 
-        var isApartment = propertyType.Contains("appartement") ||
-                          propertyType.Contains("apartment") ||
-                          propertyType.Contains("flat");
-
-        return isHouse && !isApartment;
-    }
-
-    private static bool TryParsePrice(string? priceStr, out int price)
-    {
-        price = 0;
-
-        if (string.IsNullOrWhiteSpace(priceStr))
-            return false;
-
-        // Try direct parse
-        if (decimal.TryParse(priceStr, out var decimalPrice))
-        {
-            price = (int)Math.Round(decimalPrice);
-            return price > 0;
-        }
-
-        // Try with culture variations
-        var normalized = priceStr.Replace(",", ".").Replace(" ", "");
-        if (decimal.TryParse(normalized, System.Globalization.NumberStyles.Any,
-            System.Globalization.CultureInfo.InvariantCulture, out decimalPrice))
-        {
-            price = (int)Math.Round(decimalPrice);
-            return price > 0;
-        }
-
-        return false;
+        return (int)Math.Round(price, MidpointRounding.AwayFromZero);
     }
 }
